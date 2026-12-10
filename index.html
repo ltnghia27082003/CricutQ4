@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Q4 Hero Campaign Planner</title>
+<title>Q4 Cricut Hero Campaign Planner</title>
 <meta name="claude:search" content="A Christmas-themed Q4 2026 campaign planner for Cricut US new-user growth. Enter active users, a budget and a growth target, split buyers into spillover and trial-led, then let the model allocate four activities automatically or set the mix yourself. It builds the funnel, bottom-up budget, lifetime value and break-even, scores feasibility risk and recommends the best growth scenario. Looks like a pine-green cutting mat with paper-cut snowflakes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -32,7 +32,21 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
 <style>
 .hero{position:relative;background:var(--pine);color:#fff;overflow:hidden;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:28px 28px}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:28px;align-items:center}
-.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.02}.hero h1 em{font-style:normal;color:#f3cf6e}
+.hero .wrap{z-index:1}.aurora{position:absolute;inset:-40%;background:radial-gradient(40% 30% at 20% 30%,rgba(63,185,138,.35),transparent 70%),radial-gradient(35% 28% at 80% 20%,rgba(239,91,114,.22),transparent 70%),radial-gradient(30% 25% at 60% 80%,rgba(243,207,110,.18),transparent 70%);animation:aur 18s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate(6%,-4%) rotate(8deg)}}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px!important;font-size:13px;letter-spacing:.06em;text-transform:uppercase}.eyebrow span{color:#a9d3c3}.eyebrow b{background:#b5223a;color:#fff;padding:3px 10px;border-radius:999px;letter-spacing:.08em}
+.hero .tagline{font:600 clamp(19px,2.2vw,26px)/1.25 Outfit,sans-serif;color:#f3cf6e;margin-top:12px}
+.hero .lede{font-size:16px}
+.pillars{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:640px}
+.pillars li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px 10px;font-size:12px;line-height:1.35;color:#cfe5db}.pillars b{display:block;font:700 13px Outfit,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+@media(max-width:620px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scene .lt{animation:tw 1.6s ease-in-out infinite alternate}@keyframes tw{from{opacity:1}to{opacity:.25}}
+.scene .carriage{animation:cut 3.2s ease-in-out infinite alternate}@keyframes cut{from{transform:translateX(-105px)}to{transform:translateX(105px)}}
+.scene .card{animation:card 6.4s ease-in-out infinite}@keyframes card{0%,15%{transform:translateY(-24px);opacity:0}35%,85%{transform:translateY(6px);opacity:1}100%{transform:translateY(6px);opacity:0}}
+.scene .float{animation:fl 3.2s ease-out infinite}@keyframes fl{0%{transform:translateY(20px);opacity:0}30%{opacity:1}100%{transform:translateY(-70px);opacity:0}}
+.scene .beat{transform-box:fill-box;transform-origin:center;animation:beat 1.2s ease-in-out infinite}@keyframes beat{50%{transform:scale(1.25)}}
+.flakes .fall{animation:fall linear infinite}@keyframes fall{from{transform:translate(0,-300px)}50%{transform:translate(18px,0)}to{transform:translate(0,300px)}}
 .hero p{margin:10px 0 0;color:#d7ece3;max-width:56ch}.hero .how{font-size:14px;color:#a9d3c3}
 .flakes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .scene{width:100%;height:auto;display:block}
@@ -40,25 +54,30 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.scene{max-width:440px}}
 </style>
 <header class="hero band">
+  <div class="aurora" aria-hidden="true"></div>
   <svg class="flakes" id="flakes" aria-hidden="true"></svg>
   <div class="wrap">
-    <div><h1>Q4 Hero Campaign Planner</h1>
-    <p>Cricut US, Christmas 2026. Turn a growth target into buyers, trials, a bottom-up budget and lifetime value, then test whether budget A and growth B hold up.</p><p class="how">Set the target, split the buyers, choose how activities are allocated. Results update as you type.</p></div>
-    <svg class="scene" viewBox="0 0 520 270" role="img" aria-label="A smart cutting machine cutting a paper snowflake on a green mat, next to a tablet showing a Christmas design">
+    <div class="htxt">
+      <p class="eyebrow"><span>Cricut US · Christmas 2026</span><b>Made with Love</b></p>
+      <h1>Q4 Cricut <em>Hero Campaign</em> Planner</h1>
+      <p class="tagline">Make a little warmth. Share a little love.</p>
+      <p class="lede">Turning the love of a fandom into thousands of handmade moments of kindness. Plan the hands-on trials, new buyers and budget that make it happen, and test whether budget A and growth B hold up.</p>
+      <ul class="pillars"><li><b>Made</b>the joy of creating by hand</li><li><b>With love</b>the intention behind every card</li><li><b>A little warmth</b>creativity made simple</li><li><b>A little love</b>personal craft, shared kindness</li></ul>
+    </div>
+    <svg class="scene" viewBox="0 0 520 270" role="img" aria-label="Animated scene: a smart cutting machine cuts a handmade card with a heart, next to a tablet showing a Christmas design, under twinkling lights">
       <path d="M10 26 Q130 70 260 34 T510 30" fill="none" stroke="#0a3b2c" stroke-width="2"/>
-      <g><circle cx="40" cy="41" r="5" fill="#d9a521"/><circle cx="90" cy="52" r="5" fill="#ffffff"/><circle cx="140" cy="55" r="5" fill="#ef5b72"/><circle cx="190" cy="50" r="5" fill="#d9a521"/><circle cx="240" cy="42" r="5" fill="#ffffff"/><circle cx="290" cy="35" r="5" fill="#ef5b72"/><circle cx="340" cy="30" r="5" fill="#d9a521"/><circle cx="390" cy="29" r="5" fill="#ffffff"/><circle cx="440" cy="31" r="5" fill="#ef5b72"/><circle cx="490" cy="34" r="5" fill="#d9a521"/></g>
+      <g><circle class="lt" style="animation-delay:0.00s" cx="40" cy="41" r="5" fill="#d9a521"/><circle class="lt" style="animation-delay:0.23s" cx="90" cy="52" r="5" fill="#ffffff"/><circle class="lt" style="animation-delay:0.46s" cx="140" cy="55" r="5" fill="#ef5b72"/><circle class="lt" style="animation-delay:0.69s" cx="190" cy="50" r="5" fill="#d9a521"/><circle class="lt" style="animation-delay:0.92s" cx="240" cy="42" r="5" fill="#ffffff"/><circle class="lt" style="animation-delay:1.15s" cx="290" cy="35" r="5" fill="#ef5b72"/><circle class="lt" style="animation-delay:1.38s" cx="340" cy="30" r="5" fill="#d9a521"/><circle class="lt" style="animation-delay:1.61s" cx="390" cy="29" r="5" fill="#ffffff"/><circle class="lt" style="animation-delay:1.84s" cx="440" cy="31" r="5" fill="#ef5b72"/><circle class="lt" style="animation-delay:2.07s" cx="490" cy="34" r="5" fill="#d9a521"/></g>
       <rect x="0" y="214" width="520" height="56" rx="10" fill="#0a3b2c"/>
       <ellipse cx="205" cy="222" rx="180" ry="10" fill="#062a1f"/>
       <rect x="64" y="186" width="282" height="56" rx="6" fill="#1b8a63"/>
       <path d="M64 200H346M64 214H346M64 228H346M92 186V242M120 186V242M148 186V242M176 186V242M204 186V242M232 186V242M260 186V242M288 186V242M316 186V242" stroke="#14694c" stroke-width="1"/>
-      <rect x="150" y="190" width="110" height="48" rx="2" fill="#b5223a"/>
-      <use href="#flake" transform="translate(205 214) scale(.5)"/>
+      <g class="card"><rect x="168" y="190" width="74" height="48" rx="3" fill="#fff7f0" stroke="#e9d9c9"/><path d="M0 -3C0 -9 8 -9 8 -3C8 -9 16 -9 16 -3C16 4 8 8 8 11C8 8 0 4 0 -3Z" transform="translate(193 212) scale(1.5)" fill="#d33d55"/></g>
+      <g class="float"><path d="M0 -3C0 -9 8 -9 8 -3C8 -9 16 -9 16 -3C16 4 8 8 8 11C8 8 0 4 0 -3Z" transform="translate(199 170) scale(.8)" fill="#ef5b72"/></g>
       <rect x="30" y="112" width="350" height="82" rx="26" fill="#f4f1ec"/>
       <path d="M30 160 H380 V168 A26 26 0 0 1 354 194 H56 A26 26 0 0 1 30 168Z" fill="#d9d3c9"/>
       <rect x="60" y="128" width="290" height="14" rx="7" fill="#2b3a34"/>
-      <rect x="176" y="118" width="46" height="40" rx="9" fill="#b5223a"/><rect x="176" y="118" width="46" height="12" rx="6" fill="#d33d55"/>
-      <path d="M195 158h8l-4 10z" fill="#d9a521"/>
-      <circle cx="356" cy="134" r="7" fill="#d9a521"/><circle cx="54" cy="134" r="5" fill="#9aa8a2"/>
+      <g class="carriage"><rect x="176" y="118" width="46" height="40" rx="9" fill="#b5223a"/><rect x="176" y="118" width="46" height="12" rx="6" fill="#d33d55"/><path d="M195 158h8l-4 10z" fill="#d9a521"/></g>
+      <circle class="lt" style="animation-delay:.4s" cx="356" cy="134" r="7" fill="#d9a521"/><circle cx="54" cy="134" r="5" fill="#9aa8a2"/>
       <rect x="58" y="176" width="294" height="8" rx="4" fill="#bfb7aa"/>
       <rect x="392" y="58" width="118" height="168" rx="14" fill="#13231d"/>
       <rect x="400" y="68" width="102" height="148" rx="6" fill="#ffffff"/>
@@ -67,9 +86,9 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
       <rect x="404" y="92" width="12" height="90" rx="3" fill="#eef3f0"/><rect x="406" y="96" width="8" height="8" rx="2" fill="#b5223a"/><rect x="406" y="108" width="8" height="8" rx="2" fill="#1b8a63"/><rect x="406" y="120" width="8" height="8" rx="2" fill="#d9a521"/>
       <rect x="420" y="92" width="78" height="92" rx="3" fill="#f6f8f7" stroke="#d6e2dc"/>
       <polygon points="446,104 462,128 430,128" fill="#1b8a63"/><polygon points="446,116 466,146 426,146" fill="#1b8a63"/><rect x="442" y="146" width="8" height="8" fill="#8a5a2b"/>
-      <polygon points="446,97 448,102 453,102 449,105 451,110 446,107 441,110 443,105 439,102 444,102" fill="#d9a521"/>
-      <circle cx="478" cy="112" r="6" fill="#b5223a"/><rect x="470" y="150" width="20" height="14" rx="2" fill="#d9a521"/><rect x="478" y="150" width="4" height="14" fill="#b5223a"/>
-      <circle cx="440" cy="124" r="2.5" fill="#b5223a"/><circle cx="452" cy="138" r="2.5" fill="#fff"/>
+      <polygon class="lt" points="446,97 448,102 453,102 449,105 451,110 446,107 441,110 443,105 439,102 444,102" fill="#d9a521"/>
+      <g class="beat"><path d="M0 -3C0 -9 8 -9 8 -3C8 -9 16 -9 16 -3C16 4 8 8 8 11C8 8 0 4 0 -3Z" transform="translate(470 112) scale(.75)" fill="#b5223a"/></g><rect x="470" y="150" width="20" height="14" rx="2" fill="#d9a521"/><rect x="478" y="150" width="4" height="14" fill="#b5223a"/>
+      <circle class="lt" style="animation-delay:.9s" cx="440" cy="124" r="2.5" fill="#b5223a"/><circle class="lt" style="animation-delay:1.3s" cx="452" cy="138" r="2.5" fill="#d9a521"/>
       <rect x="430" y="192" width="62" height="16" rx="8" fill="#b5223a"/><rect x="446" y="198" width="30" height="4" rx="2" fill="#fff"/>
       <rect x="440" y="226" width="22" height="18" rx="3" fill="#d9a521"/><rect x="449" y="226" width="4" height="18" fill="#b5223a"/><rect x="440" y="232" width="22" height="4" fill="#b5223a"/>
     </svg>
@@ -93,9 +112,11 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
 .mix label{display:flex;gap:8px;align-items:center}
 .sw{width:12px;height:12px;border-radius:3px;flex:none;display:inline-block}
 .auto4{text-align:right;font-weight:600;padding-right:12px}
-.warn{color:var(--r);font-weight:600;font-size:14px}.hint{color:var(--mute);font-size:13px;margin:0}
+.warn{color:var(--r);font-weight:600;font-size:14px}
+.step{position:relative;overflow:hidden;padding-top:24px;box-shadow:0 6px 18px rgba(13,77,58,.08)}.step::before{content:"";position:absolute;inset:0 0 auto 0;height:7px;background:repeating-linear-gradient(135deg,var(--berry) 0 10px,#fff 10px 20px)}.hint{color:var(--mute);font-size:13px;margin:0}
 @media(max-width:960px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
+<div class="jukebox" role="group" aria-label="Christmas music"><button type="button" id="mPlay" aria-pressed="false" aria-label="Play Christmas music"><span aria-hidden="true">▶</span></button><span class="mt"><small>Christmas music</small><b id="mName">Jingle Bells</b></span><button type="button" id="mNext" aria-label="Next song"><span aria-hidden="true">⏭</span></button></div>
 <main>
 <section class="band"><div class="wrap steps">
   <div class="step">
@@ -128,7 +149,7 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
 <style>
 .tabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--line);margin-bottom:24px}
 .tabs button{border:0;border-radius:10px 10px 0 0;background:transparent;font-size:16px;padding:0 18px;margin-bottom:-2px;border-bottom:3px solid transparent}
-.tabs button[aria-selected=true]{border-bottom-color:var(--berry);color:var(--berry)}
+.tabs button[aria-selected=true]{border-bottom-color:var(--berry);color:var(--berry);background:color-mix(in srgb,var(--berry) 9%,transparent)}
 .verdict{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin:18px 0 26px;padding:30px 26px 24px;border-radius:20px;border:4px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,repeating-linear-gradient(135deg,var(--berry) 0 18px,#fff 18px 24px,var(--green) 24px 42px,#fff 42px 48px) border-box;box-shadow:0 10px 28px color-mix(in srgb,var(--berry) 22%,transparent)}
 .vtag{position:absolute;top:-16px;left:22px;background:var(--berry);color:#fff;font:600 14px Outfit,sans-serif;padding:6px 14px 6px 12px;border-radius:999px;display:flex;gap:8px;align-items:center;box-shadow:0 3px 0 #8e1a2d}
 .vtag svg{width:18px;height:18px}
@@ -142,7 +163,20 @@ button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radi
 .kg h4{font:600 17px Outfit,sans-serif;margin:0 0 6px}
 .kr{display:grid;grid-template-columns:minmax(84px,.75fr) minmax(0,1.25fr);gap:2px 12px;padding:8px 0;border-top:1px solid var(--line)}
 .kr span{font-size:14px;color:var(--mute)}.kr b{font:600 22px/1.15 Outfit,sans-serif;text-align:right;text-wrap:balance}.kr em{grid-column:1/-1;font-style:normal;font-size:13px;text-align:right}
-.blk{margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}
+.blk{margin-top:36px;padding-top:26px;border-top:1px dashed color-mix(in srgb,var(--berry) 35%,var(--line))}
+#p_overview h3,#p_model h3,section>.wrap>h3{display:flex;align-items:center;gap:10px}
+#p_overview h3:not(#mdT)::before,section>.wrap>h3::before{content:"";flex:none;width:14px;height:16px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:radial-gradient(circle at 35% 35%,#fff8 0 2px,transparent 3px),var(--berry);box-shadow:0 -4px 0 -2px var(--gold)}
+.cap{overflow-wrap:anywhere;margin:10px 0 0;padding:10px 14px 10px 44px;position:relative;border-radius:12px;background:color-mix(in srgb,var(--gold) 9%,var(--panel));border:1px solid color-mix(in srgb,var(--gold) 32%,transparent);font-size:14px;line-height:1.5;color:var(--ink)}
+.cap::before{content:"i";position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#13231d;font:700 13px/22px Outfit,sans-serif;text-align:center}
+.cap p{margin:0}.cap p+p{margin-top:4px}.cap .sm{font-size:13px;color:var(--mute)}
+.lgk{display:flex;flex-wrap:wrap;gap:6px 16px}.lgk span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.sw2{display:inline-block;width:18px;height:6px;border-radius:3px}.sw2.dash{background:repeating-linear-gradient(90deg,var(--berry) 0 5px,transparent 5px 8px)}.sw2.dot{width:10px;height:10px;border-radius:50%;background:var(--gold)}.sw2.vl2{width:2px;height:14px;border-radius:0;background:repeating-linear-gradient(var(--mute) 0 2px,transparent 2px 4px)}
+.jukebox{position:fixed;left:14px;bottom:14px;z-index:40;display:flex;align-items:center;gap:8px;padding:6px 8px 6px 6px;border-radius:999px;background:#0d4d3a;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);border:2px solid #d9a521}
+.jukebox button{min-height:40px;width:40px;padding:0;border:0;border-radius:50%;background:#b5223a;color:#fff;font-size:14px;display:grid;place-items:center}.jukebox #mNext{background:rgba(255,255,255,.14)}
+.jukebox .mt{display:flex;flex-direction:column;line-height:1.15;min-width:0;max-width:170px}.jukebox small{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#a9d3c3}.jukebox b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:560px){.jukebox small{display:none}.jukebox .mt{max-width:120px}}
+.jukebox.on{animation:glow 1.4s ease-in-out infinite alternate}@keyframes glow{to{box-shadow:0 8px 28px rgba(217,165,33,.55)}}
+.foot{text-align:center;padding:26px 16px 80px;background:var(--pine);color:#d7ece3;font-size:14px}.foot b{color:#f3cf6e;font-family:Outfit,sans-serif;font-size:18px;display:block}
 .kpi{border-top:3px solid var(--green);padding:10px 2px 0}
 .kpi span{display:block;font-size:13px;color:var(--mute)}.kpi b{font:600 clamp(22px,2.6vw,28px) Outfit,sans-serif;white-space:nowrap}.kpi em{display:block;font-style:normal;font-size:13px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
@@ -191,48 +225,178 @@ tr.best td{background:color-mix(in srgb,var(--green) 12%,transparent)}tr.cur td:
 #sheets{display:grid;grid-template-columns:1fr 1fr;border-radius:16px}
 .hrow{grid-template-columns:92px minmax(0,1fr) 56px}table{font-size:13px}th,td{padding:6px 5px}}
 </style>
+<style>
+.top4{grid-template-columns:200px minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:16px}
+.risk{border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:4px;font:inherit;transition:transform .15s}
+.risk:hover{transform:translateY(-2px)}.risk .why{font-size:12px;opacity:.95;text-decoration:underline;text-underline-offset:3px}
+.kpi3{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.kpi3 .kl{font-size:14px;color:var(--mute);font-weight:600}
+.kv{all:unset;cursor:pointer;font:700 clamp(28px,3.2vw,40px)/1.05 Outfit,sans-serif;width:max-content;border-bottom:2px dotted transparent}
+.kv:hover,.kv:focus-visible{border-bottom-color:currentColor}
+.kobj{font-size:13px;color:var(--mute)}
+.trialk{border:3px solid var(--gold);background:color-mix(in srgb,var(--gold) 10%,var(--bg))}
+.trialk .kv{font-size:clamp(36px,4.4vw,54px);color:light-dark(#8a5d00,#f2c14e)}
+.tmix{display:flex;height:10px;border-radius:5px;overflow:hidden;margin-top:6px}
+.mv{cursor:pointer}
+.bl2{display:grid;grid-template-columns:minmax(0,30fr) minmax(0,70fr);gap:28px;align-items:start}
+.bt{width:100%;border-collapse:collapse;font-size:15px}
+.bt th{font:600 13px Inter,sans-serif;text-align:left;color:var(--mute);border-bottom:2px solid var(--ink);padding:10px 4px 6px}
+.bt td{padding:7px 4px;border-bottom:1px solid var(--line)}.bt td:last-child{text-align:right}
+.bt button{all:unset;cursor:pointer;font:600 16px Outfit,sans-serif;white-space:nowrap;border-bottom:1px dotted var(--mute)}
+.fig{position:relative}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#beFig{height:340px}
+.tower{display:grid;gap:0;justify-items:center}
+.tw{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tnode{border-radius:12px;padding:10px 16px;text-align:center;background:var(--panel);border:1px solid var(--line);min-width:150px}
+.tnode small{display:block;font-size:13px;color:var(--mute)}.tnode button{all:unset;cursor:pointer;font:700 22px Outfit,sans-serif;border-bottom:1px dotted var(--mute)}
+.tnode.in button{font-size:18px}.tnode.main{border:2px solid var(--green)}.tnode.tl{border:2px solid var(--berry)}
+.vl{width:2px;height:22px;background:var(--mute)}
+.hl{height:2px;background:var(--mute);width:75%;margin:0 auto}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%}
+.actc{border-radius:14px;border:1px solid var(--line);background:var(--panel);padding:0 0 12px;position:relative;border-top:6px solid var(--c)}
+.actc:before{content:"";position:absolute;top:-30px;left:50%;width:2px;height:24px;background:var(--mute)}
+.acth{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:12px 14px 8px}
+.acth b{display:block;font:600 17px/1.2 Outfit,sans-serif}.acth span{font-size:13px;color:var(--mute)}
+.acth .shr{display:block;margin-top:6px}.acth .pc{display:inline;font:700 30px/1 Outfit,sans-serif;color:var(--c);margin-right:4px}
+.acost .rv{color:var(--green);font-weight:700}.acost button.rv{border-bottom-color:var(--green)}
+.whyb{border-left:5px solid var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-radius:10px;padding:10px 14px;margin:8px 0 12px}.whyb p{margin:4px 0 0;font-size:15px}
+.tcap{margin:4px 0;font-size:13px;color:var(--mute);text-align:center}.tnode i{display:block;font-style:normal;font-size:11.5px;color:var(--mute)}
+.tnode.fx{border:2px solid #d9a521}.tnode.vr{border:2px solid #2fae7f}.tnode.cost{border:2px solid var(--berry);padding:12px 26px}.tnode.cost button{font-size:28px}.tnode.rev{border:2px solid var(--green)}
+.mixb{all:unset;cursor:pointer;display:inline-block;margin-top:4px;padding:3px 12px;border-radius:999px;font-weight:700;font-size:13px;color:#fff;background:var(--berry)}.mixb:hover,.mixb:focus-visible{filter:brightness(1.15)}
+.mixl{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}.mixl li{border-left:5px solid var(--c);padding:6px 12px;border-radius:8px;background:color-mix(in srgb,var(--c) 9%,transparent)}.mixl b{display:block}.mixl em{font-style:normal;font-size:12px;font-weight:600;color:var(--mute);margin-left:6px}.mixl span{font-size:14px}
+.mixo{margin:4px 0 0;padding-left:20px;font-size:14.5px;line-height:1.6}
+#tip .tw2{margin-top:4px;color:#f3e2b0}
+.pl{width:min(760px,100%);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.pl h4{margin:0;padding:10px 16px;font:600 15px Outfit,sans-serif;color:#fff;background:linear-gradient(90deg,#0d4d3a,#1b8a63)}
+.pr{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 16px;border-top:1px solid var(--line);font-size:15px}
+.pr .sg2{font:700 18px Outfit,sans-serif;color:var(--mute);text-align:center}.pr small{display:block;color:var(--mute);font-size:12px}
+.pr button{all:unset;cursor:pointer;font:600 17px Outfit,sans-serif;white-space:nowrap;border-bottom:1px dotted var(--mute)}
+.pr.sub{background:color-mix(in srgb,var(--ink) 6%,transparent)}.pr.sub span{font-weight:700}
+.pr.note{padding-top:4px;padding-bottom:6px;border-top-style:dashed}.pr.note span,.pr.note button{font-size:13px;color:var(--mute)}
+.pr.res span{font:700 17px Outfit,sans-serif}.pr.res button{font-size:23px;font-weight:700;padding:2px 10px;border-radius:999px;border:0}
+.pr.res.neg{background:color-mix(in srgb,var(--r) 12%,transparent)}.pr.res.neg button{background:color-mix(in srgb,var(--r) 26%,transparent)}
+.pr.res.pos{background:color-mix(in srgb,var(--g) 12%,transparent)}.pr.res.pos button{background:color-mix(in srgb,var(--g) 26%,transparent)}
+.btw{display:flex;flex-direction:column;gap:14px}
+.bcard{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.bcard h4{margin:0;padding:10px 14px;font:600 15px Outfit,sans-serif;letter-spacing:.03em;color:#fff;background:linear-gradient(90deg,#0d4d3a,#1b8a63)}.bcard.lv h4{background:linear-gradient(90deg,#7a4f00,#c99316)}
+.br{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid var(--line);font-size:14.5px}.br span{display:flex;align-items:center;gap:8px}.br small{color:var(--mute);font-size:11.5px}
+.br button{all:unset;cursor:pointer;font:600 16px Outfit,sans-serif;white-space:nowrap;border-bottom:1px dotted var(--mute)}
+.br.a0 button{font-size:18px}.br.big{background:color-mix(in srgb,var(--green) 12%,transparent)}.bcard.lv .br.big{background:color-mix(in srgb,var(--gold) 14%,transparent)}.br.big span{font-weight:700}.br.big button{font-size:20px}
+.bd{width:10px;height:10px;border-radius:3px;flex:none}
+.pill{padding:2px 10px!important;border-radius:999px;border-bottom:0!important}.pill.g{background:color-mix(in srgb,var(--g) 24%,transparent)}.pill.a{background:color-mix(in srgb,var(--a) 30%,transparent)}.pill.r{background:color-mix(in srgb,var(--r) 26%,transparent)}
+.bbar{position:relative;display:flex;height:12px;margin:2px 14px 10px;border-radius:6px;background:var(--line)}.bbar i{display:block;height:100%;cursor:pointer}.bbar i:first-child{border-radius:6px 0 0 6px}
+.bmark{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px solid var(--ink)}
+.acth:hover b,.acth:focus-visible b{text-decoration:underline}
+.stg{display:grid;grid-template-columns:minmax(0,1fr) auto 74px;gap:2px 8px;padding:4px 14px;align-items:center;font-size:13px}
+.stg i{grid-column:1/-1;height:8px;border-radius:4px;background:color-mix(in srgb,var(--c) 55%,transparent)}
+.stg button{all:unset;cursor:pointer;font:600 14px Inter,sans-serif;font-variant-numeric:tabular-nums;border-bottom:1px dotted var(--mute)}
+.stg.trial{background:color-mix(in srgb,var(--gold) 16%,transparent);margin:2px 8px;border-radius:8px;padding:6px}.stg.trial i{background:var(--gold)}
+.stg.trial span,.stg.trial button{font-weight:700}
+.stg em,.acost em{font-style:normal;font-size:12px;color:var(--mute)}
+.stg.sh{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding-top:8px}.stg.sh span:nth-child(2){text-align:right}
+.acost{margin:8px 14px 0;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;display:grid;grid-template-columns:minmax(0,1fr) auto 60px;gap:4px 8px;align-items:center}.acost .dt{font-weight:700;padding-top:4px;border-top:1px solid var(--line)}
+.acost button{all:unset;cursor:pointer;font-weight:600;border-bottom:1px dotted var(--mute)}
+.ttot{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pie{height:360px}
+.scale{height:150px;margin:8px 0 16px}
+.scards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sc{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:14px 16px}
+.sc.best{border:2px solid var(--green);box-shadow:0 6px 18px color-mix(in srgb,var(--green) 18%,transparent)}
+.sc h4{font:600 17px Outfit,sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.sc .bv{font:700 30px Outfit,sans-serif}.sc .bv input{font:700 26px Outfit,sans-serif;width:110px;text-align:right;min-height:44px}
+.sc dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin:10px 0 0;font-size:14px}
+.sc dt{color:var(--mute)}.sc dd{margin:0;text-align:right;font-weight:600;white-space:nowrap}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;color:#fff}
+.ov{position:fixed;inset:0;z-index:60;background:rgba(4,14,10,.6);display:grid;place-items:center;padding:16px}
+.md{width:min(780px,100%);max-height:min(88vh,920px);overflow:auto;background:var(--bg);color:var(--ink);border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.mh{position:sticky;top:0;background:var(--bg);display:flex;gap:10px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);z-index:1}
+.mhint{flex:1;font-size:13px;color:var(--mute)}
+.tn{border-bottom:1px solid var(--line)}
+.tr{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:8px 4px;font-size:15px}
+.tr:hover{background:var(--panel)}.tr:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
+.tr i{font-style:normal;display:grid;place-items:center;width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line);font-weight:700;font-size:15px;line-height:1}
+.tr.inp i{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 22%,transparent)}
+.tr b{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}.tr b small{font-weight:400;color:var(--mute);font-size:12px}
+.tk{margin:0 0 6px 10px;padding:6px 0 4px 14px;border-left:2px solid var(--line)}.tk .fxl{font-size:14px;line-height:2}
+.tag{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:8px;vertical-align:1px;white-space:nowrap}
+.tag.v{background:#d7efe3;color:#125a3e}.tag.f{background:#f6e3bd;color:#6b4a07}
+.md .sub{margin:10px 0 2px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.srcc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:6px 0;font-size:14px;line-height:1.5}.srcc p{margin:6px 0}
+.ev{margin:8px 0;padding-top:8px;border-top:1px dashed var(--line)}.ev small{color:var(--mute)}.ev a,.facts a,.basis a{font-weight:600;white-space:nowrap}
+.rng{display:block;padding:6px 10px;border-radius:8px;font-size:13px;margin-top:6px}.rng.ok{background:color-mix(in srgb,var(--g) 14%,transparent)}.rng.warn{background:color-mix(in srgb,var(--a) 22%,transparent)}.rng.bad{background:color-mix(in srgb,var(--r) 18%,transparent)}
+#tip .tr2{margin-top:4px;padding:3px 6px;border-radius:6px}#tip .tr2.ok{background:#1d4a37}#tip .tr2.warn{background:#5a4510}#tip .tr2.bad{background:#5e1b25}
+.aud{padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--gold) 15%,transparent)}
+.cls{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:12px;color:#fff}.cls.ca{background:#1b6e8a}.cls.cv{background:#1b8a63}.cls.ce{background:#b07a12}.cls.cp{background:#6b7a73}
+#tip{position:fixed;z-index:70;max-width:340px;pointer-events:none;background:#12241d;color:#eef5f1;border:1px solid #2c4a3e;border-radius:10px;padding:9px 12px;font-size:13px;line-height:1.45;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+#tip b{display:block;font-size:14px}#tip .tv{font:700 19px Outfit,sans-serif;color:#f3cf6e;margin:1px 0}#tip .tv small{font:400 12px Inter,sans-serif;color:#bcd0c6}
+#tip .tf{color:#cfe0d8;margin-top:3px}#tip .th{color:#8fae9f;font-size:12px;margin-top:6px}
+.sg{border:1px solid var(--line);border-radius:14px;margin:0 0 12px;background:var(--bg);overflow:hidden}
+.sgh{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:12px 14px;background:var(--panel);font:600 16px Outfit,sans-serif}
+.sgh:hover{background:color-mix(in srgb,var(--gold) 12%,var(--panel))}.sgh:focus-visible{outline:2px solid var(--green);outline-offset:-2px}
+.sgh i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:7px;border:1.5px solid var(--mute);font-weight:700}
+.sgh b{font:700 18px Outfit,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.sgh b small{font:400 12px Inter,sans-serif;color:var(--mute)}
+.sgb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;padding:8px 14px 14px}.sgb[hidden]{display:none}
+.sgt{margin:6px 0 4px;font-size:13px;font-weight:600;color:var(--mute)}
+@media(max-width:900px){.sgb{grid-template-columns:minmax(0,1fr)}}
+.hv{fill:var(--gold);fill-opacity:0;cursor:pointer}.hv:hover{fill-opacity:.16}
+.sl{cursor:pointer;transition:opacity .15s}.sl:hover,.sl:focus-visible{opacity:.75;outline:none}
+.mh .x{min-height:40px;padding:0 14px}
+.mb{padding:16px 20px 22px}.mb h3{font-size:24px;margin:0 0 4px}
+.mbig{font:700 34px Outfit,sans-serif;margin:4px 0 12px}
+.fxl{font-size:15px;line-height:2.2;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.ref{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:baseline;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:1px 8px;margin:2px 1px;line-height:1.6}
+.ref span{font-size:13px;color:var(--mute)}.ref b{font-weight:700}.ref.inp{border-color:var(--gold)}
+.ref:hover,.ref:focus-visible{border-color:var(--green);box-shadow:0 0 0 2px color-mix(in srgb,var(--green) 30%,transparent)}
+.srcb{display:inline-block;margin:6px 0;padding:4px 10px;border-radius:999px;background:var(--gold);color:#13231d;font-weight:700;font-size:13px}
+.mt{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:14px}.mt td{padding:7px 6px;border-bottom:1px solid var(--line)}.mt td:last-child{text-align:right}
+.mt button{all:unset;cursor:pointer;font-weight:700;border-bottom:1px dotted var(--mute);white-space:nowrap}
+.mt tr.tot td{font-weight:700;border-top:2px solid var(--ink)}
+.md h4{font:600 18px Outfit,sans-serif;margin:16px 0 6px}
+@media(max-width:1000px){.top4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.top4 .risk,.top4 .trialk{grid-column:1/-1}.bl2{grid-template-columns:minmax(0,1fr)}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.actc:before,.hl{display:none}.scards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.top4{grid-template-columns:minmax(0,1fr)}.acts{grid-template-columns:minmax(0,1fr)}.md{max-height:92vh}.mb{padding:14px}}
+</style>
 <section class="band" style="padding-top:0"><div class="wrap">
   <div class="tabs" role="tablist"><button role="tab" id="t_overview" aria-controls="p_overview">Overview & assessment</button><button role="tab" id="t_model" aria-controls="p_model">Detailed model</button></div>
   <div id="errs" class="warn" role="alert"></div>
 
   <div id="p_overview" role="tabpanel" aria-labelledby="t_overview">
-    <div class="verdict" role="region" aria-label="Key takeaway">
-      <span class="vtag"><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,1 12.4,7 19,7 13.7,11 15.8,18 10,14 4.2,18 6.3,11 1,7 7.6,7" fill="#d9a521"/></svg>Key takeaway for Cricut</span>
+    <div class="verdict top4" role="region" aria-label="Key results">
+      <span class="vtag"><svg viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,1 12.4,7 19,7 13.7,11 15.8,18 10,14 4.2,18 6.3,11 1,7 7.6,7" fill="#d9a521"/></svg>Key results for Cricut</span>
       <svg class="vbow" viewBox="0 0 64 40" aria-hidden="true"><path d="M32 20C22 4 6 4 8 16s18 8 24 4z" fill="#b5223a"/><path d="M32 20c10-16 26-16 24-4s-18 8-24 4z" fill="#b5223a"/><path d="M32 20l-10 18 6-2 4 4zM32 20l10 18-6-2-4 4z" fill="#8e1a2d"/><circle cx="32" cy="20" r="6" fill="#d9a521"/></svg>
-      <div class="risk" id="riskBox"><small>Feasibility risk</small><b id="riskLvl">–</b></div><p id="verdictTxt"></p></div>
-    <div class="kgroups" id="kpis"></div>
-
-    <div class="blk"><h3>Why this risk level</h3><p class="hint" style="margin:-4px 0 12px;max-width:85ch">Critical if any deal-breaker fails: budget above 55% of US Q4 advertising, a buyer gap above 15% of target or scale beyond Michaels' store count (or 3× plan), CLV/CAC below 1.0×, growth beyond Cricut's record. High if any other test is red. Otherwise the ambers add up: 3 or more is Moderate.</p><ul class="checks" id="checks"></ul></div>
-
-    <div class="blk two">
-      <div><h3>Where the buyers come from</h3><div class="barwrap"><div class="bar" id="buyBar"></div></div><ul class="legend" id="buyLeg"></ul></div>
-      <div><h3>Bottom-up cost against budget A</h3><div class="barwrap"><div class="bar" id="costBar"></div><div class="cut" id="cutA"><span></span></div></div><ul class="legend" id="costLeg"></ul></div>
+      <button type="button" class="risk" id="riskBox" aria-haspopup="dialog"><small>Feasibility risk</small><b id="riskLvl">–</b><span class="why">Why? Tap for reasons</span></button>
+      <div class="kpi3 trialk"><span class="kl">Hands-on trials</span><button type="button" class="kv mv" data-x="trials" id="k_trials">–</button><span class="kobj">Primary objective: close the hands-on experience gap</span><div class="tmix" id="k_tmix"></div></div>
+      <div class="kpi3"><span class="kl">New buyers</span><button type="button" class="kv mv" data-x="buyers" id="k_buyers">–</button><span class="kobj">Second objective</span></div>
+      <div class="kpi3"><span class="kl">Incremental Q4 revenue</span><button type="button" class="kv mv" data-x="incRev" id="k_rev">–</button><span class="kobj">Third objective</span></div>
     </div>
 
-    <div class="blk"><h3>Activity plan</h3><div class="scroll"><table class="cards">
-      <thead><tr><th>Activity</th><th class="num">Buyers</th><th class="num">Share</th><th class="num">Unique trials</th><th class="num">Direct cost</th><th class="num">Cost / buyer</th><th>Scale needed</th><th>Status</th></tr></thead>
-      <tbody id="actT"></tbody></table></div>
-      <p class="note">Cost per buyer uses each activity's direct cost only; shared costs (stage C, media, Laufey, creative, PR, management) sit in the blended CAC.</p></div>
+    <div class="blk bl2">
+      <div><h3>Budget and lifetime value</h3><div class="btw" id="bt"></div></div>
+      <div><h3 id="beTitle">When does the campaign pay back?</h3><div class="fig" id="beFig"><svg id="beSvg" role="img" aria-label="Cumulative lifetime gross profit of the new buyers against campaign cost, by year"></svg></div><div class="cap" id="beNote"></div></div>
+    </div>
+
+    <div class="blk"><h3>From budget to trials: the campaign funnel</h3>
+      <div class="cap"><p><b>How to read:</b> top to bottom, budget and growth become buyers, buyers are split across four activities, and the campaign P&amp;L closes at the bottom.</p><p class="sm">Hover any number for a summary; click it to open the formula down to its source. Click an activity name for its funnel and costing.</p></div>
+      <div class="tower" id="tower"></div>
+    </div>
 
     <div class="blk two">
-      <div><h3>Is growth B realistic?</h3><div id="gDetail" class="gbox"></div></div>
-      <div><h3>Cricut's quarterly active-user change</h3><div class="hist" id="hist"></div>
-        <p class="note">Global Active Users, Cricut investor data sheet and Q2/Q3 2026 releases. Your target is US-only, so this is a ceiling check, not a like-for-like comparison.</p></div>
+      <div><h3>Where the buyers come from</h3><div class="fig pie" id="pieB"><svg role="img" aria-label="Pie chart of new buyers by source"></svg></div><div class="cap"><p><b>Spillover</b> = buyers reached by ads, Laufey and PR without a hands-on trial; the four colours are trial-led buyers.</p><p class="sm">Click a slice for that activity's funnel and costing.</p></div></div>
+      <div><h3>Where budget A goes</h3><div class="fig pie" id="pieC"><svg role="img" aria-label="Pie chart of campaign cost against budget A"></svg></div><div class="cap"><p><b>Shared &amp; media</b> = Laufey, creative, PR, paid media, first-project support, management and contingency; <b>Unallocated</b> = budget A not needed.</p><p class="sm">Click a slice for its costing.</p></div></div>
     </div>
 
     <div class="blk">
-      <h3>Which growth target fits best?</h3>
-      <p class="hint" style="max-width:80ch">Option 1 scenarios rerun the cost-optimal allocation for each target, so a target above planned capacity shows as a gap. Option 2 scenarios scale your mix to each target. Edit the four growth rates to compare.</p>
-      <div class="scen" id="scenIn"></div>
-      <div class="scroll"><table class="cards"><thead><tr><th>Growth B</th><th>Band</th><th class="num">New users</th><th class="num">Bottom-up cost</th><th class="num">vs A</th><th class="num">Share of Q4 ads</th><th>CLV / CAC</th><th class="num">Payback</th><th>Capacity</th><th>Verdict</th></tr></thead><tbody id="scenT"></tbody></table></div>
+      <h3>Which growth target is realistic?</h3>
+      <div class="cap"><p><b>Benchmark:</b> Cricut's best Q3→Q4 active-user gain is +2.84% (2022, pandemic-era crafting). Each target is read as a share of that peak.</p><p class="lgk"><span><i class="sw2" style="background:#9aa8a2"></i>Organic</span><span><i class="sw2" style="background:var(--g)"></i>Achievable ≤ 36%</span><span><i class="sw2" style="background:var(--a)"></i>Stretch ≤ 55%</span><span><i class="sw2" style="background:#e0884a"></i>Aggressive ≤ 100%</span><span><i class="sw2" style="background:var(--r)"></i>Beyond record</span></p></div>
+      <div class="fig scale" id="gScale"><svg role="img" aria-label="Growth scale from 0 to 3.2 percent with bands and the three scenarios"></svg></div>
+      <div class="scards" id="scards"></div>
       <div class="reco" id="reco"></div>
     </div>
   </div>
 
   <div id="p_model" role="tabpanel" aria-labelledby="t_model" hidden>
     <div class="seg" role="group" aria-label="Model sheet" id="sheets" style="max-width:640px;margin-bottom:18px"></div>
-    <p class="hint" id="sheetHint" style="margin-bottom:12px"></p>
-    <div class="scroll"><table id="sheetT"></table></div>
+    <div class="cap" id="sheetHint" style="margin-bottom:12px"></div>
+    <div class="scroll"><table id="sheetT"></table></div><div id="sheetG"></div>
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button type="button" id="resetBtn">Reset all inputs to the Excel defaults</button></div>
   </div>
 </div></section>
@@ -247,9 +411,10 @@ tr.best td{background:color-mix(in srgb,var(--green) 12%,transparent)}tr.cur td:
 <section class="band" style="background:var(--panel);border-top:1px solid var(--line)"><div class="wrap">
   <h3>Cricut reality check, reported data</h3>
   <div class="scroll"><table class="facts cards"><thead><tr><th>Metric</th><th class="num">Value</th><th>Source</th></tr></thead><tbody id="facts"></tbody></table></div>
-  <p class="note">Model inputs and their references come from the team's Excel model (Cricut_Q4_2026_Integrated_Campaign_Model_2.xlsx); references there are carried forward, not newly verified.</p>
+  <p class="cap">Model inputs and their references come from the team's Excel model (Cricut_Q4_2026_Integrated_Campaign_Model_2.xlsx); references there are carried forward, not newly verified.</p>
 </div></section>
 </main>
+<div class="ribbon"></div><footer class="foot"><b>Made with Love · Make a little warmth. Share a little love.</b>Q4 Cricut Hero Campaign Planner · Christmas 2026</footer>
 
 <script>
 {
@@ -266,7 +431,7 @@ const SPEC=[
 ["bau","Net active change without campaign","users",0,"n","Negative = net churn; positive = organic net growth."],
 ["dup","Stage B duplicate-trial rate","%",0,"p","Uniform deduction from B3/B4/B5; Stage A assumed unique."],
 ["minScale","Minimum scale per activity (Option 1)","% of planned capacity",0.4,"p","All four activities always run; World Kindness Day events carry Cricut's brand role even when they are not the cheapest channel. Team assumption."],
-["michaels","Michaels stores in the US (ceiling)","stores",1237,"n","LocationsCloud store count, April 2026. Used only as a capacity ceiling."],
+["michaels","Michaels stores in the US (ceiling)","stores",1237,"n","US-only store count used as a capacity ceiling (LocationsCloud, April 2026)."],
 ["A / Community and peer-led activation"],
 ["hostRate","Host recruitment rate","%",0.004,"p","Team planning assumption; validate before execution."],
 ["hostAct","Host activation rate","%",0.8,"p","Team planning assumption."],
@@ -275,7 +440,7 @@ const SPEC=[
 ["invToTrial","Invitation to qualified trial","%",0.625,"p","Team planning assumption."],
 ["pA","Trial to purchase – Stage A","%",0.25,"p","Stretch assumption per model notes."],
 ["B3 / In-store demos"],
-["dStores","Participating Michaels stores – demo","stores",600,"n","Team planning assumption."],
+["dStores","Participating Michaels stores – demo","stores",500,"n","Team planning assumption (latest model: 500 demo stores)."],
 ["dDays","Activation days per store","days",30,"n","Team planning assumption."],
 ["footfall","Daily store footfall","visits",100,"n","Team planning assumption."],
 ["trafInv","Traffic to invitation","%",0.125,"p","Team planning assumption."],
@@ -283,7 +448,7 @@ const SPEC=[
 ["partTrial","Participation to qualified trial","%",0.8,"p","Team planning assumption."],
 ["p3","Trial to purchase – B3","%",0.13,"p","Team planning assumption."],
 ["B4 / Card-making workshops"],
-["wStores","Participating Michaels stores – workshop","stores",500,"n","Team planning assumption."],
+["wStores","Participating Michaels stores – workshop","stores",600,"n","Team planning assumption (latest model: 600 workshop stores)."],
 ["wPerStore","Workshops per store","sessions",10,"n","Team planning assumption."],
 ["regPerWs","Registrations per workshop","people",25,"n","Team planning assumption."],
 ["capPerWs","Attendee capacity per workshop","people",15,"n","Team planning assumption."],
@@ -382,7 +547,7 @@ function compute(I,mode,shares){
   // consolidated
   r.trials=r.trialsA+r.trials3+r.trials4+r.trials5;
   r.buyers=r.buyersA+r.buyers3+r.buyers4+r.buyers5+r.spill;
-  r.shortfall=Math.max(0,r.reqBuyers-r.buyers);r.netChange=r.buyers*I.realize+I.bau;r.projGrowth=r.netChange/I.users;
+  r.shortfall=r.reqBuyers-r.buyers>0.5?r.reqBuyers-r.buyers:0;r.netChange=r.buyers*I.realize+I.bau;r.projGrowth=r.netChange/I.users;
   r.trialImpr=r.impr4+r.impr5;r.totalImpr=r.trialImpr+I.amplImpr;
   // budget
   r.kits=r.activated*I.hostKit;r.ship=r.activated*I.hostShip;r.incent=r.activated*I.hostInc;r.recruit=r.activated>0?I.recruitFixed:0;r.costA=r.kits+r.ship+r.incent+r.recruit;
@@ -428,11 +593,12 @@ function spendBand(x){return x<=.35?{l:"g",k:"ok",name:"Normal range",txt:"withi
 function spendShare(v,r){return v/r.q4Ad}
 function econLevel(x){return x<1?"r":x<1.2?"a":"g"}
 function budgetLevel(over){return over>.10?"r":over>.05?"a":over<-.35?"a":"g"}
-function growthBand(g){return g<=.005?{l:"g",name:"Conservative",txt:"Close to what Cricut has delivered organically; low execution risk, but it may leave campaign capacity unused."}
-  :g<=.01?{l:"g",name:"Stretch",txt:"Needs a clear campaign lift over the recent run-rate; achievable if the funnel converts as planned."}
-  :g<=.02?{l:"a",name:"Ambitious, with precedent",txt:"Of the Q3→Q4 seasons shown (2022–2025), only 2022 reached this level; feasible only if conversion and capacity assumptions hold, so pilot early and track weekly."}
-  :g<=Q4_2022?{l:"a",name:"Very ambitious",txt:"Near Cricut's best Q4 on record; treat as an upside case."}
-  :{l:"r",name:"Beyond Cricut's record",txt:"Above any quarter in the reported series; not a planning base case."}}
+function growthBand(g){const sh=g/(5834/5673-1);
+  return g<=Math.max(...[[5929,5935],[5894,5892],[5874,5871],[5969,5989]].map(h=>h[1]/h[0]-1))?{l:"g",k:"org",name:"Organic run-rate",txt:"no more than Cricut has delivered without a campaign since 2023"}
+  :sh<=.36?{l:"g",k:"ach",name:"Achievable",txt:"up to about a third of the 2022 peak (≈1.0%), reachable with a funded campaign"}
+  :sh<=.55?{l:"a",k:"str",name:"Stretch",txt:"around half of the 2022 peak; it needs every activity to convert as planned, so pilot early and track weekly"}
+  :sh<=1?{l:"r",k:"agg",name:"Aggressive",txt:"close to the 2022 peak, which relied on pandemic-era at-home crafting; not a base case"}
+  :{l:"r",k:"nf",name:"Beyond record",txt:"above any quarter in Cricut's reported series"}}
 const FACTS=[["Advertising expense (global), FY2023 → FY2025","$32.2M → $46.8M → $59.8M","Cricut 10-K FY2025, Note 2"],["Sales & marketing expense, FY2025","$159.4M","Cricut 10-K FY2025 (Q4 ≈ $49M: FY less Q1–Q3)"],["Operating income, Q4 2025","$13.9M","Q4 2025 results"],["Revenue, Q3 2026","$188.6M","Cricut Q3 2026 results"],["Sales & marketing expense, Q3 2026","$41.2M","Form 10-Q, quarter ended Sep 30, 2026"],["Cash and marketable securities","$272.7M","Q3 2026 earnings call; debt-free"],["Active Users (global), Q3 2026","5,989k","Up ~2% YoY; 5,969k in Q2 2026"],["90-Day Engaged Users","3.5M","Flat YoY"],["Paid subscribers","3.07M","Up ~2% YoY, down sequentially (seasonal)"],["Platform ARPU","$56.70","Q3 2026, up ~3% YoY"],["Q4 outlook","Growth","Management expects Q4 platform revenue and paid subscribers to grow; Q4 is Cricut's most promotional quarter"],["Michaels US stores","1,237","LocationsCloud, April 2026"],["Michaels 'Cut with Cricut' class","$30","Michaels in-store class listing"]];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -442,7 +608,7 @@ const SKIND=Object.fromEntries(SPEC.filter(s=>s.length>1).map(s=>[s[0],s[4]]));
 
 let S;try{S=JSON.parse(localStorage.getItem("q4planner"))}catch(e){}
 if(!S||!S.I||!Array.isArray(S.shares))S={I:{...DEFAULTS},mode:"auto",shares:[59.3,17.4,22.3],sheet:"inputs"};
-S.I={...DEFAULTS,...S.I};if(!Array.isArray(S.scen)||S.scen.length!==4)S.scen=[1.0,1.2,1.5,1.6];
+S.I={...DEFAULTS,...S.I};if(!Array.isArray(S.scen)||S.scen.length!==2)S.scen=[1.0,1.5];
 let R,ERR=[],mixBuilt=null,sheetBuilt=null;
 
 function sharesFrac(){const s=S.shares.map(Number),last=100-s[0]-s[1]-s[2];return{all:[...s,last],ok:s.every(x=>x>=0)&&last>=-1e-9,last}}
@@ -462,14 +628,33 @@ function unitCosts(I){
 }
 // buyers each activity can deliver at the scale planned in Inputs (same volumes as the Excel model)
 function capsOf(I){const a=compute(I,"auto");return[a.buyersA,a.buyers3,a.buyers4,I.events*I.capPerEvent*I.attTrial5*(1-I.dup)*I.p5]}
-// shortcut: greedy by unit cost is exact for linear costs; fixed costs (recruitment, POSM, machine pool) are left out of the ranking
+/* Option 1 · all four shares are solved together (a small linear programme), not one activity after another:
+   maximise hands-on trials (the primary objective) subject to
+   buyers from the four activities = trial-led target, minimum ≤ buyers ≤ planned capacity for each, bottom-up cost ≤ budget A.
+   Ties go to the lower cost. With two linking constraints an optimum has at most two activities strictly between their
+   bounds, so checking every such vertex is exact. If no mix fits A, the cost-minimising mix is used and flagged. */
 function optimise(I){
-  const T=compute(I,"manual",[0,0,0,0]).trialLed,uc=unitCosts(I),caps=capsOf(I),order=[0,1,2,3].sort((a,b)=>uc[a]-uc[b]),alloc=[0,0,0,0];
-  // floors first so every activity runs; scaled down together if the target is smaller than the floors
-  const fl=caps.map(c=>c*Math.min(1,Math.max(0,I.minScale))),fs=fl.reduce((t,x)=>t+x,0),k=fs>T&&fs>0?T/fs:1;
-  fl.forEach((f,i)=>alloc[i]=f*k);
-  let left=T-alloc.reduce((t,x)=>t+x,0);for(const i of order){const add=Math.min(caps[i]-alloc[i],left);alloc[i]+=add;left-=add}
-  const r=compute(I,"manual",T>0?alloc.map(x=>x/T):[0,0,0,0]);r.opt={uc,caps,order,alloc,floors:fl.map(f=>f*k)};return r;
+  const T=compute(I,"manual",[0,0,0,0]).trialLed,uc=unitCosts(I),caps=capsOf(I),order=[0,1,2,3].sort((a,b)=>uc[a]-uc[b]);
+  const tpb=[I.pA,I.p3,I.p4,I.p5].map(p=>p>0?1/p:0),sum=a=>a.reduce((t,x)=>t+x,0),dot=(a,b)=>sum(a.map((x,i)=>x*b[i]));
+  const fl=caps.map(c=>c*Math.min(1,Math.max(0,I.minScale))),fs=sum(fl),k=fs>T&&fs>0?T/fs:1,lo=fl.map(f=>f*k),hi=caps.map((c,i)=>Math.max(c,lo[i]));
+  const run=x=>compute(I,"manual",T>0?x.map(v=>v/T):[0,0,0,0]);
+  // cost-minimising mix: minimums first, then cheapest cost per buyer
+  const xMin=[...lo];let left=T-sum(xMin);for(const i of order){const a=Math.min(hi[i]-xMin[i],left);xMin[i]+=a;left-=a}
+  const r0=run(xMin),beta=1+I.central+I.contingency,alpha=r0.total-beta*dot(uc,xMin),bud=(I.envelope-alpha)/beta;
+  let best=xMin,binding=left>0.5?"capacity":"none";
+  if(left<=0.5&&T>0){
+    const cands=[],ok=x=>x.every((v,i)=>v>=lo[i]-1e-6&&v<=hi[i]+1e-6)&&Math.abs(sum(x)-T)<0.5&&dot(uc,x)<=bud+1e-6;
+    for(let m=0;m<81;m++){const st=[0,1,2,3].map(i=>Math.floor(m/3**i)%3),F=[0,1,2,3].filter(i=>st[i]===2),x=st.map((t,i)=>t===0?lo[i]:t===1?hi[i]:0),rest=T-sum(x);
+      if(F.length===1)x[F[0]]=rest;
+      else if(F.length===2){const[a,b]=F,cr=bud-dot(uc,x);if(Math.abs(uc[a]-uc[b])<1e-9)continue;x[a]=(cr-uc[b]*rest)/(uc[a]-uc[b]);x[b]=rest-x[a]}
+      else if(F.length>2)continue;
+      if(ok(x))cands.push(x)}
+    cands.sort((a,b)=>dot(tpb,b)-dot(tpb,a)||dot(uc,a)-dot(uc,b));
+    for(const x of cands){const r=run(x);if(r.total<=I.envelope+1){best=x;binding=r.total>=I.envelope-1?"budget":"capacity";break}}
+    if(best===xMin&&r0.total>I.envelope+1)binding="over";
+  }
+  const r=best===xMin?r0:run(best);
+  r.opt={uc,caps,order,tpb,alloc:best,floors:lo,binding,minCost:{total:r0.total,trials:r0.trials,alloc:xMin}};return r;
 }
 // highest growth the budget can fund with the cost-optimal mix, never above what capacity allows
 function affordable(I){
@@ -480,51 +665,6 @@ function affordable(I){
   return{g:lo,by:"budget",gCap};
 }
 function runPlan(I,shares){return S.mode==="auto"?optimise(I):compute(I,"manual",shares)}
-
-/* ---------- detail sheets ---------- */
-function rowsFor(r,I){
-  const M=r.mode==="manual",o=[];const sec=t=>o.push([t]);const add=(l,v,f,fx)=>o.push([l,v,f,fx]);
-  return{funnel:()=>{
-    if(r.opt){sec("Option 1 · cost-optimal allocation (minimum for every activity, then cheapest first)");
-      r.opt.order.forEach((i,k)=>{add(`${k+1}. ${ACT_NAMES[i]} – cost per new buyer`,r.opt.uc[i],"$2","direct variable cost ÷ buyers (per-event costs spread over a full event; recruitment media included)");add(`   planned capacity`,r.opt.caps[i],"n","buyers deliverable at the Inputs scale");add(`   minimum (always runs)`,r.opt.floors[i],"n",`capacity × minimum scale ${F(I.minScale,"p")}`);add(`   allocated buyers`,r.opt.alloc[i],"n","minimum + MIN(capacity − minimum, buyers still unallocated after cheaper activities)")});
-      if(R&&R.aff&&r===R)add("Highest growth budget A can fund",R.aff.g,"p2",R.aff.by==="capacity"?"capacity-bound: A covers every buyer the planned capacity can deliver":R.aff.by==="fixed"?"A does not cover the fixed campaign costs":"largest B whose cost-optimal plan costs ≤ A (bisection)")}
-    sec("Target & spillover");
-    add("Target net incremental active users",r.target,"n","ROUND(US active users × growth B)");
-    add("Required campaign buyers",r.reqBuyers,"n","MAX(0, (target − organic net change) ÷ realization)");
-    add("Spillover buyers",r.spill,"n","required buyers × spillover share");
-    add("Required trial-led buyers",r.trialLed,"n","required buyers − spillover buyers");
-    sec("A / Community and peer-led");
-    if(!M){add("Recruited hosts",r.recruited,"n","ROUND(US active users × host recruitment rate)");add("Activated hosts",r.activated,"n","ROUND(recruited × activation rate)");add("Hosting sessions",r.sessions,"n","activated hosts × sessions per host");add("Non-owner invitations",r.inv,"n","sessions × invitations per session");add("Qualified unique trials – A",r.trialsA,"n","invitations × invitation-to-trial");add("New buyers – A",r.buyersA,"n","trials × trial-to-purchase A")}
-    else{add("New buyers – A",r.buyersA,"n",`trial-led buyers × ${F(r.sA,"p")}`);add("Qualified unique trials – A",r.trialsA,"n","buyers ÷ trial-to-purchase A");add("Non-owner invitations",r.inv,"n","trials ÷ invitation-to-trial");add("Hosting sessions",r.sessions,"n","invitations ÷ invitations per session");add("Activated hosts",r.activated,"n","sessions ÷ sessions per host");add("Recruited hosts",r.recruited,"n","activated ÷ activation rate");add("Implied host recruitment rate",r.impliedHostRate,"p3",`recruited ÷ US active users (plan ${F(I.hostRate,"p3")})`)}
-    sec("B3 / Michaels in-store demo");
-    if(!M){add("Store visits",r.visits,"n","stores × activation days × daily footfall");add("Demo invitations",r.dInv,"n","visits × traffic-to-invitation");add("Demo participants",r.part,"n","invitations × invitation-to-participation");add("Participants per store per day",r.partPerDay,"d","participants ÷ (stores × days)");add("Gross qualified trials",r.gross3,"n","participants × participation-to-trial");add("Additional unique trials – B3",r.trials3,"n","gross × (1 − duplicate rate)");add("New buyers – B3",r.buyers3,"n","unique trials × trial-to-purchase B3")}
-    else{add("New buyers – B3",r.buyers3,"n",`trial-led buyers × ${F(r.s3,"p")}`);add("Additional unique trials – B3",r.trials3,"n","buyers ÷ trial-to-purchase B3");add("Gross qualified trials",r.gross3,"n","unique ÷ (1 − duplicate rate)");add("Demo participants",r.part,"n","gross ÷ participation-to-trial");add("Demo invitations",r.dInv,"n","participants ÷ invitation-to-participation");add("Store visits",r.visits,"n","invitations ÷ traffic-to-invitation");add("Store-days needed",r.storeDays,"n","visits ÷ daily footfall");add("Stores needed",r.stores3,"n1",`store-days ÷ activation days (plan ${F(I.dStores)}, US total ${F(I.michaels)})`);add("Participants per store per day",r.partPerDay,"d","participants ÷ store-days")}
-    sec("B4 / Michaels workshops");
-    if(!M){add("Total workshops",r.ws,"n","stores × workshops per store");add("Registrations",r.reg4,"n","workshops × registrations per workshop");add("Clicks required",r.clicks4,"n","registrations ÷ click-to-registration");add("Impressions required",r.impr4,"n","clicks ÷ impression-to-click");add("Attendance capacity",r.attCap4,"n","workshops × attendee capacity");add("Projected attendance (capped)",r.att4,"n","MIN(registrations × registration-to-attendance, capacity)");add("Gross qualified trials",r.gross4,"n","attendance × attendance-to-trial");add("Additional unique trials – B4",r.trials4,"n","gross × (1 − duplicate rate)");add("New buyers – B4",r.buyers4,"n","unique trials × trial-to-purchase B4")}
-    else{add("New buyers – B4",r.buyers4,"n",`trial-led buyers × ${F(r.s4,"p")}`);add("Additional unique trials – B4",r.trials4,"n","buyers ÷ trial-to-purchase B4");add("Gross qualified trials",r.gross4,"n","unique ÷ (1 − duplicate rate)");add("Attendance needed",r.att4,"n","gross ÷ attendance-to-trial");add("Attendees per workshop",r.perWs,"n1","MIN(registrations × registration-to-attendance, capacity)");add("Workshops needed",r.ws,"n","attendance ÷ attendees per workshop");add("Stores needed",r.stores4,"n1",`workshops ÷ workshops per store (plan ${F(I.wStores)}, US total ${F(I.michaels)})`);add("Registrations",r.reg4,"n","workshops × registrations per workshop");add("Clicks required",r.clicks4,"n","registrations ÷ click-to-registration");add("Impressions required",r.impr4,"n","clicks ÷ impression-to-click")}
-    sec(M?"B5 / Special events":"B5 / Special events (back-solved)");
-    if(!M){add("Remaining buyers required",r.remaining5,"n","MAX(0, trial-led − A − B3 − B4)");add("Required attendance",r.reqAtt5,"n","remaining ÷ (trial-to-purchase B5 × attendance-to-trial × (1 − duplicate))");add("Required attendees per event",r.perEvent,"n","ROUNDUP(required attendance ÷ planned events)");add("Maximum event attendance",r.maxAtt5,"n","events × capacity per event");add("Planned attendance (capacity capped)",r.att5,"n","MIN(required, maximum)")}
-    else{add("Buyers target – B5",r.buyers5Target,"n",`trial-led buyers × ${F(r.s5,"p")}`);add("Required attendance",r.reqAtt5,"n","buyers ÷ (trial-to-purchase B5 × attendance-to-trial × (1 − duplicate))");add("Events needed",r.nEvents,"n",`ROUNDUP(attendance ÷ capacity per event) (plan ${I.events})`);add("Attendees per event",r.perEvent,"n","ROUNDUP(attendance ÷ events)")}
-    add("Registrations required",r.reg5,"n","attendance ÷ registration-to-attendance");add("Clicks required",r.clicks5,"n","registrations ÷ click-to-registration");add("Impressions required",r.impr5,"n","clicks ÷ impression-to-click");add("Gross qualified trials",r.gross5,"n","attendance × attendance-to-trial");add("Additional unique trials – B5",r.trials5,"n","gross × (1 − duplicate rate)");add("New buyers – B5",r.buyers5,"n","unique trials × trial-to-purchase B5");
-    sec("Consolidated acquisition");
-    add("Total unique trials",r.trials,"n","A + B3 + B4 + B5 trials");add("Total projected new buyers",r.buyers,"n","A + B3 + B4 + B5 + spillover");add("Buyer shortfall",r.shortfall,"n","MAX(0, required − projected)");add("Projected net active-user change",r.netChange,"n","buyers × realization + organic change");add("Projected QoQ active growth",r.projGrowth,"p2","net change ÷ US active users");add("Trial recruitment impressions",r.trialImpr,"n","B4 + B5 impressions");add("Total paid impressions",r.totalImpr,"n","trial impressions + amplification impressions");
-    return o},
-  budget:()=>{
-    sec("A / Community and peer-led");add("Host kits",r.kits,"$","activated hosts × host kit");add("Shipping & packing",r.ship,"$","activated hosts × shipping");add("Host incentives",r.incent,"$","activated hosts × incentive");add("Recruitment & training",r.recruit,"$","fixed (if hosts > 0)");add("Stage A total",r.costA,"$","SUM");
-    sec("B3 / In-store demo");add("Retail staff",r.staff3,"$","store-days × staff hours × loaded hourly cost");add("Demo materials",r.mat3,"$","participants × materials per participant");add("Demo tools & POSM",r.posm3,"$","stores × POSM per store");add("B3 total",r.cost3,"$","SUM");
-    sec("B4 / Card-making workshops");add("Instructors",r.instr,"$","workshops × instructor hours × hourly cost");add("Workshop materials",r.mat4,"$","attendance × materials per attendee");add("Tools & setup",r.tools4,"$","stores × tools per store");add("B4 total",r.cost4,"$","SUM");
-    sec("B5 / Special events");add("Venue",r.venue,"$","events × venue");add("Stage, AV & decoration",r.stageAV,"$","events × stage/AV");add("Furniture",r.furn,"$","events × tables and chairs");add("Logistics",r.logis,"$","events × logistics");add("Local management / permits",r.mgmt,"$","events × management");add("External event staff",r.evStaffCost,"$","events × staff × hours × rate");add("Event materials",r.mat5,"$","attendance × materials per attendee");add("Machine pool",r.poolCost,"$","fixed if events > 0");add("B5 total",r.cost5,"$","SUM");
-    sec("C / First-project success");add("Starter materials",r.starterCost,"$","projected buyers × starter materials");add("Expert video consultations",r.consult,"$","buyers × take-up × minutes ÷ 60 × hourly cost");add("Return handling provision",r.returns,"$","buyers × return rate × handling cost");add("App onboarding",r.onboard,"$","fixed");add("Stage C total",r.costC,"$","SUM");
-    sec("Shared campaign costs");add("Workshop recruitment media",r.media4,"$","B4 impressions × CPM ÷ 1,000");add("Special-event recruitment media",r.media5,"$","B5 impressions × CPM ÷ 1,000");add("Amplification media",r.ampl,"$","amplification impressions × CPM ÷ 1,000");add("Total paid media",r.media,"$","SUM");add("Laufey partnership",I.laufey,"$","input");add("Creative production",I.creative,"$","input");add("PR / influencers / UGC",I.pr,"$","input");
-    sec("Total campaign investment");add("Direct cost subtotal",r.direct,"$","A + B3 + B4 + B5 + C + media + Laufey + creative + PR");add("Central campaign management",r.centralCost,"$","direct × central management %");add("Contingency reserve",r.contCost,"$","direct × contingency %");add("Total bottom-up cost",r.total,"$","direct + management + contingency");add("Budget envelope (A)",I.envelope,"$","input");add("Remaining envelope / (overrun)",r.remaining,"$","A − total bottom-up cost");
-    return o},
-  fin:()=>{
-    sec("Q4 revenue and advertising");add("Projected new buyers",r.buyers,"n","from Funnel");add("Incremental machine revenue",r.machineRevTot,"$","buyers × net machine revenue");add("Incremental platform revenue",r.platRev,"$","buyers × platform ARPU × revenue months ÷ 12");add("Potential Q4 materials revenue (excluded)",r.matRev,"$","buyers × materials ARPU × months ÷ 12");add("Incremental Q4 revenue",r.incRev,"$","machine + platform");add("Projected total US Q4 revenue",r.totalQ4Rev,"$","US Q4 baseline + incremental");add("Incremental Q4 gross profit",r.incGP,"$","machine × products GM + platform × platform GM");add("Incremental advertising allowance",r.incAd,"$","incremental revenue × ad intensity");add("Estimated Q4 US advertising",r.q4Ad,"$","baseline advertising + allowance");add("Budget envelope / advertising estimate",r.envToAd,"p","A ÷ Q4 advertising estimate");add("Q4 revenue / bottom-up cost",r.revToCost,"x","incremental revenue ÷ total cost");add("Q4 gross profit less bottom-up cost",r.gpLessCost,"$","incremental GP − total cost");
-    sec("Gross-profit CLV inputs and unit economics");add("One-time machine gross profit",r.machineGP,"$2","machine revenue × products GM");add("Annual recurring gross profit",r.recGP,"$2","platform ARPU × platform GM + materials ARPU × products GM");add("First-year undiscounted gross profit",r.firstYearGP,"$2","machine GP + recurring GP");add("CAC – budget envelope",r.cacEnv,"$2","A ÷ projected buyers");add("CAC – bottom-up cost",r.cacBU,"$2","total cost ÷ projected buyers");
-    sec("Discounted CLV by year");r.clvYears.forEach((v,i)=>add(`Year ${i+1} cumulative CLV`,v,"$2",i?`year ${i} + recurring GP × retention^${i} ÷ (1 + discount)^${i+1}`:"machine GP + recurring GP ÷ (1 + discount)"));
-    sec("Lifetime value, break-even and evaluation");add("Discounted CLV at selected horizon",r.clv,"$2",`CLV year ${Math.round(I.horizon)}`);add("CLV / CAC – budget envelope",r.ratioEnv,"x","CLV ÷ CAC envelope");add("CLV / CAC – bottom-up cost",r.ratioBU,"x","CLV ÷ CAC bottom-up (break-even = 1.0×)");add("Discounted payback – bottom-up",typeof r.payback==="number"?r.payback:r.payback,"y","first year cumulative CLV ≥ CAC");add("Break-even CAC",r.breakEvenCac,"$2","= discounted CLV");add("Break-even buyers (lifetime)",r.breakEvenBuyers,"n","total cost ÷ discounted CLV");add("Total discounted cohort value",r.cohortValue,"$","CLV × projected buyers");add("Lifetime value less bottom-up cost",r.lifetimeLessCost,"$","cohort value − total cost");add("Maximum budget at break-even",r.cohortValue,"$","= cohort value (CLV × buyers)");
-    return o}};
-}
 
 /* ---------- assessment ---------- */
 function statusOf(r,I,i){
@@ -551,7 +691,7 @@ function assess(r,I){
   const bl=budgetLevel(over);
   add(bl,"Budget A vs bottom-up cost",over>.10?`Warning: the plan costs ${F(r.total,"$M")}, ${F(over,"p")} more than A (${F(I.envelope,"$M")}). Beyond the 10% line, cut scale or raise A.`:over>.05?`Caution: the plan costs ${F(over,"p")} more than A (${F(r.total,"$M")} vs ${F(I.envelope,"$M")}), past the 5% rounding tolerance.`:over>0?`Within tolerance: the plan costs ${F(over,"p")} more than A (${F(r.total-I.envelope,"$M")}), inside the 5% rounding band.`:`A covers the plan with ${F(-r.remaining,"$M")} (${F(-over,"p")}) unallocated${over<-.2?"; that much slack suggests A is set higher than this funnel needs":""}.`);
   const gb=growthBand(I.growth);
-  add(gb.l,`Growth B: ${gb.name}`,`+${F(I.growth,"p2")} QoQ is ${(I.growth/BEST).toFixed(1)}× Cricut's best quarter since 2023 and ${F(I.growth/YOY,"p")} of its whole trailing-year growth, but ${I.growth<=Q4_2022?"inside":"above"} the +2.84% Q3→Q4 2022 precedent. ${gb.txt}`,"growth target is beyond anything in Cricut's reported record");
+  add(gb.l,`Growth B: ${gb.name}`,`+${F(I.growth,"p2")} QoQ is ${F(I.growth/Q4_2022,"p")} of Cricut's best Q3→Q4 gain on record (+2.84% in 2022, which the team attributes to pandemic-era at-home crafting) and ${(I.growth/BEST).toFixed(1)}× its best quarter since 2023 (+${F(BEST,"p2")}): ${gb.txt}.`,gb.k==="nf"?"growth target is beyond anything in Cricut's reported record":"");
   const dv=deliv(r,I);add(dv.l,"Delivery capacity",dv.txt,dv.ko?(r.shortfall>0?`planned capacity misses the target by more than 15%`:`the mix needs more stores, hosts or events than exist or than is plausible`):"");
   add(econLevel(r.ratioBU),"Lifetime economics",`CLV ${F(r.clv,"$2")} vs bottom-up CAC ${F(r.cacBU,"$2")}: ${F(r.ratioBU,"x")}, so each dollar returns ${F(r.ratioBU,"d")} in discounted gross profit. Break-even needs ${F(r.breakEvenBuyers)} buyers (${F(r.breakEvenBuyers/r.buyers,"p")} of projected)${r.ratioBU<1.2&&r.ratioBU>=1?"; the margin is thin":""}.`,"lifetime value does not cover acquisition cost (CLV/CAC below 1.0×)");
   add(r.payback===0||r.payback<=2?"g":r.payback<=3?"a":"r","Payback",`Discounted payback in ${r.payback===0?"the first purchase":r.payback+" years"} at ${F(I.retention,"p")} annual retention (a scenario, not cohort data).`);
@@ -572,7 +712,7 @@ function assess(r,I){
 function syncInputs(){document.querySelectorAll("input[data-k]").forEach(el=>{if(el===document.activeElement)return;const k=el.dataset.k,v=S.I[k];el.value=SKIND[k]==="p"?+(v*100).toFixed(6):v})}
 function renderMix(){
   const A=S.mode==="auto";$("m_auto").setAttribute("aria-pressed",A);$("m_manual").setAttribute("aria-pressed",!A);
-  $("mixHint").textContent=A?(R&&R.opt?`Cost-optimal mix for budget A: every activity first gets at least ${F(S.I.minScale,"p")} of its planned capacity (all four stay in the plan), then the remaining buyers go to the lowest cost per new buyer (${R.opt.order.map(i=>ACT_NAMES[i].split(" · ")[1].replace("Michaels ","")+" "+F(R.opt.uc[i],"$")).join(" → ")}), each up to its planned capacity.`:"Cost-optimal mix: cheapest activity per new buyer first, each up to its planned capacity."):"Enter the share of trial-led buyers for the first three activities; the fourth fills to 100%.";
+  $("mixHint").innerHTML=(A?"All four shares are solved together for the most trials within budget A. ":"Enter the first three shares; the fourth fills to 100%. ")+(R?`<button type="button" class="mixb" data-mix data-tip="${esc("Why this mix?\n"+[0,1,2,3].map(i=>ACT_NAMES[i].split(" · ")[1]+": "+F(R.trialLed?R.actBuyers[i]/R.trialLed:0,"p")+" · "+mixStatus(i)).join("\n"))}">Why this mix? ›</button>`:"");
   const sf=sharesFrac();
   if(mixBuilt===S.mode){ACT_NAMES.forEach((n,i)=>{const el=$("sh"+i);if(A)el.textContent=R&&R.trialLed?F(R.actBuyers[i]/R.trialLed,"p"):"–";else if(i===3)el.textContent=sf.last.toFixed(1)+"%"});}
   else{mixBuilt=S.mode;$("mix").innerHTML=ACT_NAMES.map((n,i)=>{const lab=`<label for="sh${i}"><span class="sw" style="background:${COL[i]}"></span>${n}</label>`;
@@ -591,7 +731,7 @@ function takeaway(r,I,lvl,ko,c){
   const fix=t=>t.startsWith("Budget realism")?`bring spend under 45% of estimated US Q4 advertising (about ${F(.45*r.q4Ad,"$M")}) and size A to the plan, about ${F(r.total*1.075,"$M")}`
     :t.startsWith("Delivery")?(r.shortfall>0?`lower B${isFinite(aff.gCap)?` to about ${F(aff.gCap,"p2")}, the most planned capacity can deliver,`:""} or add stores and events for the ${F(r.shortfall)}-buyer gap`:`cut the activity that exceeds realistic scale and rebalance the mix`)
     :t.startsWith("Lifetime")?"rework conversion rates or cost per activity until each buyer is worth more than they cost"
-    :t.startsWith("Growth")?"keep B below the +2.84% Q4 2022 record"
+    :t.startsWith("Growth")?"bring B down to the achievable or stretch band, at most about 1.5% (55% of the +2.84% Q4 2022 peak)"
     :t.startsWith("Budget A")?`raise A to about ${F(r.total*1.05,"$M")} or lower B${isFinite(aff.g)?` to about ${F(aff.g,"p2")}`:""}`
     :t.startsWith("Payback")?"improve retention or cut cost per buyer to bring payback within three years"
     :"fix the red test below";
@@ -603,29 +743,6 @@ function takeaway(r,I,lvl,ko,c){
   const stretch=[I.pA,I.p3,I.p4,I.p5].some(p=>p>=.25);
   const s2=r.gpLessCost<0?` Pitch it as a long-term investment, not a Q4 profit driver: Q4 profit falls by about ${F(-r.gpLessCost,"$M")}, payback comes ${r.payback===0?"immediately":"in year "+r.payback}, and the case rests on ${stretch?"25% trial-to-purchase rates holding in early pilots":"the funnel converting as planned"}.`:` It pays back within Q4.`;
   return s1+s2;
-}
-function renderOverview(){
-  const r=R,I=S.I,{c,lvl,ko}=assess(r,I);
-  const rc={Low:"var(--g)",Moderate:"var(--a)",High:"var(--r)",Critical:"#6e0e1d"}[lvl];$("riskBox").style.background=rc;$("riskLvl").textContent=lvl==="Critical"?"Critical · not feasible":lvl;
-  const over=r.total-I.envelope;
-  $("verdictTxt").textContent=takeaway(r,I,lvl,ko,c);
-  const gb=growthBand(I.growth),ol=budgetLevel(over/I.envelope);
-  const G=[["Growth",[["Target new active users",F(r.target),`${F(I.growth,"p2")} × ${F(I.users)} US users`],["Projected buyers",F(r.buyers),r.shortfall>0?`<span class="st r">short by ${F(r.shortfall)}</span>`:`<span class="st g">covers the ${F(r.reqBuyers)} required</span>`],["Growth band",gb.name,`<span class="st ${gb.l}">${(I.growth/BEST).toFixed(1)}× Cricut's best quarter since 2023</span>`]]],
-    ["Budget",[["Bottom-up cost",F(r.total,"$M"),`<span class="st ${spendBand(spendShare(r.total,r)).l}">${F(spendShare(r.total,r),"p")} of est. US Q4 advertising</span> · A ${F(I.envelope,"$M")} = ${F(spendShare(I.envelope,r),"p")}`],["Gap vs A",(over>0?"+":"")+F(over/I.envelope,"p"),`<span class="st ${ol}">${over>0?F(over,"$M")+" over":F(-over,"$M")+" under"}${Math.abs(over/I.envelope)<=.05&&over>0?", within 5% tolerance":""}</span>`],["CAC (bottom-up)",F(r.cacBU,"$2"),`envelope CAC ${F(r.cacEnv,"$2")}`]]],
-    ["Lifetime value",[["Discounted CLV",F(r.clv,"$2"),`${Math.round(I.horizon)} years at ${F(I.retention,"p")} retention`],["CLV / CAC",F(r.ratioBU,"x"),`<span class="st ${econLevel(r.ratioBU)}">break-even 1.0× · payback ${r.payback===0?"immediate":r.payback+" yrs"}</span>`],["Lifetime net value",F(r.lifetimeLessCost,"$M"),`Q4 alone ${F(r.gpLessCost,"$M")}`]]]];
-  $("kpis").innerHTML=G.map(g=>`<div class="kg"><h4>${g[0]}</h4>${g[1].map(k=>`<div class="kr"><span>${k[0]}</span><b>${k[1]}</b><em>${k[2]}</em></div>`).join("")}</div>`).join("");
-  const parts=[["Spillover",r.spill,SPILL],...ACT_NAMES.map((n,i)=>[n,r.actBuyers[i],COL[i]])],tb=r.buyers||1;
-  $("buyBar").innerHTML=parts.map(p=>`<div style="width:${p[1]/tb*100}%;background:${p[2]}" title="${esc(p[0])}"></div>`).join("");
-  $("buyLeg").innerHTML=parts.map((p,i)=>`<li><span class="sw" style="background:${p[2]}"></span>${esc(p[0])}<b>${F(p[1])} · ${F(p[1]/(i?r.trialLed||1:tb),"p")}</b></li>`).join("")+`<li style="grid-column:1/-1;color:var(--mute);font-size:13px">Spillover % is of all buyers; activity % is of trial-led buyers.</li>`;
-  const shared=r.costC+r.media+I.laufey+I.creative+I.pr+r.centralCost+r.contCost;
-  const cp=[...ACT_NAMES.map((n,i)=>[n,r.actCost[i],COL[i]]),["Shared: stage C, media, Laufey, creative, PR, mgmt",shared,"#5b6e66"]],mx=Math.max(r.total,I.envelope)*1.04;
-  $("costBar").innerHTML=cp.map(p=>`<div style="width:${p[1]/mx*100}%;background:${p[2]}" title="${esc(p[0])}"></div>`).join("");
-  const cut=$("cutA");cut.style.left=I.envelope/mx*100+"%";cut.className="cut"+(I.envelope/mx>.6?" r":"");cut.firstChild.textContent=`A ${F(I.envelope,"$M")}`;
-  $("costLeg").innerHTML=cp.map(p=>`<li><span class="sw" style="background:${p[2]}"></span>${esc(p[0])}<b>${F(p[1],"$M")}</b></li>`).join("");
-  $("actT").innerHTML=ACT_NAMES.map((n,i)=>{const[l,t,ko]=statusOf(r,I,i);const b=r.actBuyers[i];return`<tr><td><span class="sw" style="background:${COL[i]};margin-right:8px"></span>${n}</td><td class="num">${F(b)}</td><td class="num">${F(r.trialLed?b/r.trialLed:0,"p")}</td><td class="num">${F(r.actTrials[i])}</td><td class="num">${F(r.actCost[i])}</td><td class="num">${b?F(r.actCost[i]/b,"$2"):"–"}</td><td>${t}</td><td class="st ${l}">${ko?"Not feasible":{g:"OK",a:"Stretch",r:"Gap"}[l]}</td></tr>`}).join("")+`<tr><td>Spillover</td><td class="num">${F(r.spill)}</td><td></td><td class="num">0</td><td class="num">$0</td><td></td><td>non-trial buyers</td><td></td></tr>`;
-  $("checks").innerHTML=c.map(x=>`<li><span class="dot ${x.l}"></span><span><b>${x.ko?"Deal-breaker · ":""}${x.t}</b>${x.x}</span></li>`).join("");
-  const rows=[...HIST.map(h=>[h[0],h[2]/h[1]-1,"var(--mute)"]),["Your target B",I.growth,"var(--berry)"]],hm=Math.max(.03,...rows.map(x=>Math.abs(x[1])))*1.1,z=Math.min(...rows.map(x=>x[1]))<0?20:0,sc=(100-z)/hm;
-  $("hist").innerHTML=rows.map(x=>{const w=Math.abs(x[1])*sc,l=x[1]>=0?z:z-w;return`<div class="hrow"><span>${x[0]}</span><div class="htrack"><div class="hzero" style="left:${z}%"></div><div class="hbar" style="left:${l}%;width:${Math.max(w,.6)}%;background:${x[2]}"></div></div><span class="num">${x[1]>=0?"+":""}${F(x[1],"p2")}</span></div>`}).join("");
 }
 function evalScen(r,I){
   const dv=deliv(r,I),over=(r.total-I.envelope)/I.envelope,gb=growthBand(I.growth);
@@ -643,46 +760,445 @@ function recommend(sc){
   const pool=t1.length?t1:t2.length?t2:ok;
   return{best:pool[pool.length-1],ok};
 }
+/* ---------- formula registry: every number traces back to a source input ---------- */
+/* sources: Benchmark Source Book crosswalk + evidence register + our audit */
+const SRC={"users":["Estimate","Q10,F08,F09,F10"],"growth":["Team decision","B11"],"envelope":["Team decision","B15,F06"],"spill":["Planning assumption","C06"],"realize":["Planning assumption",""],"bau":["Planning assumption","B11"],"dup":["Planning assumption",""],"hostRate":["Planning assumption","C06,C16,C17,B03"],"hostAct":["Planning assumption",""],"sessPerHost":["Planning assumption",""],"invPerSess":["Planning assumption","B02"],"invToTrial":["Planning assumption","M04"],"pA":["Planning assumption","M06,B01,B03,B04,B05"],"dStores":["Planning assumption","C11,C12"],"dDays":["Planning assumption","B23"],"footfall":["Planning assumption","B14,B06,B23"],"trafInv":["Planning assumption",""],"invPart":["Planning assumption",""],"partTrial":["Planning assumption","M05"],"p3":["Planning assumption","M06,B06,B07"],"wStores":["Planning assumption","C11,C12,C13"],"wPerStore":["Planning assumption",""],"regPerWs":["Planning assumption",""],"capPerWs":["Planning assumption",""],"ctr4":["Verified reference","M01,M02"],"clickReg4":["Verified reference","M03"],"regAtt4":["Verified reference","M04"],"attTrial4":["Planning assumption","M05"],"p4":["Planning assumption","M06,B10,B09"],"events":["Planning assumption",""],"capPerEvent":["Planning assumption",""],"ctr5":["Verified reference","M01,M02"],"clickReg5":["Verified reference","M03"],"regAtt5":["Verified reference","M04"],"attTrial5":["Planning assumption","M05"],"p5":["Planning assumption","M06,B08,B09"],"hostKit":["Planning assumption","K04"],"hostShip":["Planning assumption","B20"],"hostInc":["Planning assumption",""],"recruitFixed":["Planning assumption",""],"demoHrs":["Planning assumption",""],"retailRate":["Planning assumption","K01"],"demoMat":["Planning assumption","K04"],"demoPosm":["Planning assumption",""],"instrHrs":["Planning assumption",""],"instrRate":["Planning assumption","B16"],"wsMat":["Planning assumption","K04"],"wsTools":["Planning assumption",""],"venue":["Planning assumption","B21"],"stage":["Planning assumption","B22"],"tables":["Planning assumption","B22"],"evStaff":["Planning assumption",""],"evHrs":["Planning assumption",""],"evRate":["Planning assumption","K02,K03"],"evMat":["Planning assumption","K04"],"evLog":["Planning assumption",""],"evMgmt":["Planning assumption",""],"pool":["Planning assumption","B12"],"starter":["Planning assumption","K04"],"consultTake":["Planning assumption",""],"consultMin":["Planning assumption",""],"expertRate":["Planning assumption","B17"],"returnRate":["Planning assumption","B18,B19"],"returnCost":["Planning assumption","B18"],"onboarding":["Planning assumption",""],"cpm":["Planning assumption","T1,M07,M08"],"amplImpr":["Planning assumption",""],"laufey":["Planning assumption","K05"],"creative":["Planning assumption",""],"pr":["Planning assumption",""],"central":["Planning assumption",""],"contingency":["Planning assumption",""],"machineRev":["Planning assumption","B12"],"platArpu":["Company actual","F02"],"matArpu":["Derived proxy","F03,B13"],"prodGM":["Company actual","F04"],"platGM":["Company actual","F05"],"revMonths":["Planning assumption",""],"usQ4Rev":["Estimate","F08,F09,F10,F11"],"usQ4Ad":["Estimate","F06,F11"],"adIntensity":["Derived proxy","F06,F07"],"retention":["Planning assumption","B11,B05"],"discount":["Planning assumption",""],"horizon":["Planning assumption",""],"michaels":["Verified reference","C11,LC,SH"],"minScale":["Planning rule",""]};
+const EV={"F01":["Global active users (year-end)","5.871M","FY2025 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Active in past 365 days; not new buyers.","Company actual"],"F02":["Platform ARPU","$55.77/year","FY2025 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","System-wide average, not new-customer cohort.","Company actual"],"F03":["Materials & accessories revenue","$188.9M","FY2025 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Divide by 5.871M year-end users; not cohort ARPU.","Company actual"],"F04":["Products gross margin","26%","FY2025 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Rounded segment average; not machine or material-specific margin.","Company actual"],"F05":["Platform gross margin","89%","FY2025 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Rounded segment average.","Company actual"],"F06":["Annual advertising expenses","$32.2M / $46.8M / $59.8M","FY2023/24/25 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Quarterly US advertising not disclosed.","Company actual"],"F07":["Annual total revenue","$765.147M / $712.538M / $708.780M","FY2023/24/25 / global","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Historical data is not a forecast.","Company actual"],"F08":["Q3 2026 revenue","$188.6M","Q3 2026 / global","Cricut Q3 release","https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/","US revenue estimated separately.","Company actual"],"F09":["Q3 North America revenue","$135.797M","Q3 2026 / North America","Cricut 10-Q","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000058/crct-20260930.htm","Apply US/NA annual ratio; not actual US revenue.","Company actual"],"F10":["US share of North American revenue","96% (rounded)","FY2025 / North America","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Revenue share is not user share.","Carried-forward source"],"F11":["Historical quarterly revenue and S&M","See Financial History","2023–25 / global","Cricut quarterly results","https://investor.cricut.com/financial-information/quarterly-results/","Exact rows carried forward from previous workbook.","Carried-forward source"],"C06":["New users first heard via friends/family","35%","FY2025 / new users","Cricut 10-K","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","Discovery share, not referral purchase conversion.","Company actual"],"C11":["Michaels footprint","1,300+ stores; 49 US states + Canada","North America","Michaels pressroom","https://www.michaelspressroom.com/about","Not confirmed Cricut distribution or campaign participation.","Verified reference"],"C12":["US store count","1,236 dataset locations","2026 snapshot","ScrapeHero","https://www.scrapehero.com/store/product/michaels-store-locations-in-the-usa/","Prior discussion cited 1,238; count varies by snapshot.","Verified reference"],"C13":["Cricut beginner classes","Existing class format","US retailer","Michaels class page","https://www.michaels.com/class/cricut-crafting-vinyl-project-for-beginners-7206122840461862112-144643228063584","Link retained from original benchmark workbook; not a capacity confirmation.","Carried-forward source"],"C16":["Hershey House of Bliss","10,200 home parties","2008 / US","Chief Marketer","https://www.chiefmarketer.com/hersheys-promotes-bliss-via-experiential-party/","Low-cost FMCG sampling differs from machine demos.","Verified reference"],"C17":["Windows 7 launch parties","40,000+ parties / 12 countries","2009 / global","House Party release republished","https://menewswire.blogspot.com/2010/11/house-party-receives-acclaimed-industry.html","Earlier 60K hosts / 14 countries not verified; counts differ.","Verified reference"],"M01":["Facebook traffic CTR","1.93%","2026 / cross-industry","WordStream","https://www.wordstream.com/blog/facebook-ads-benchmarks-2026","Traffic objective, not necessarily qualified site visits.","Verified reference"],"M02":["Shopping, collectibles & gifts traffic CTR","1.88%","2026 / category","WordStream","https://www.wordstream.com/blog/facebook-ads-benchmarks-2026","Category proxy, not Cricut historical CTR.","Verified reference"],"M03":["Visit → registration","21.5%","2026 report / 2025 event portfolios","Bizzabo","https://www.bizzabo.com/blog/event-program-benchmarks-2026","Visit denominator, not clicks; assumes clicks become visits.","Verified reference"],"M04":["Registration → attendance","52%","2026 report / 2025 event portfolios","Bizzabo","https://www.bizzabo.com/blog/event-program-benchmarks-2026","Mature multi-event organizations; not crafting workshops.","Verified reference"],"M05":["Demo participation","80%","Harrods / Therabody case","Stellar","https://stellar.global/case-studies/therabody-shop-in-shop/","Participation is not non-owner qualification.","Verified reference"],"M06":["Retail sales conversion","33%","Harrods / Therabody case","Stellar","https://stellar.global/case-studies/therabody-shop-in-shop/","Denominator not established as demo participants; not benchmark for 13–25%.","Verified reference"],"M07":["Meta Toys, Art & Collectibles CPM","$12.98","2026 / commerce brands","Triple Whale","https://www.triplewhale.com/blog/facebook-ads-benchmarks","Rolling data changes; not specifically US Q4.","Verified reference"],"M08":["TikTok Toys, Art & Collectibles CPM","$4.61","2026 / commerce brands","Triple Whale","https://triplewhale.com/blog/tiktok-benchmarks","Rolling data; prior $4.56 snapshot not confirmed.","Verified reference"],"K01":["Retail salesperson median hourly wage","$17.03/hr","May 2025 / US","US BLS","https://www.bls.gov/ooh/sales/retail-sales-workers.htm","Wage excludes employer overhead; $25 is planning.","Verified reference"],"K02":["Brand ambassador staffing rate","$48.50/hr","2026 / US","TempGuru","https://tempguru.co/state-of-event-staffing-2026","Vendor-reported rate, varies by city and shifts.","Verified reference"],"K03":["Agency staffing tiers","$50–60 / $60–75 / $75+ per hour","2026 / US","TSM Agency","https://tsmagency.com/blog/brand-ambassador-costs/","Four-hour minimum; obtain quotes.","Verified reference"],"K04":["Cricut insert cards pack","$19.99 / 30 cards (~$0.67/card)","US retail listing","Cricut store","https://cricut.com/en-us/cutting-machines/cricut-maker/materials/insert-cards-sensei-sampler---r40-30-ct/2009469.html","Retail MSRP not bulk procurement cost; excludes other tools.","Verified reference"],"K05":["Laufey indicative booking range","$999,999–$1,499,000","Booking intermediary","Celebrity Talent International","https://www.celebritytalent.net/sampletalent/29138/laufey/","Performance estimate, NOT endorsement, rights or concert quote.","Verified reference"],"T1":["Meta CPM, all industries","$15.06","Aug 2025–Jul 2026 / commerce brands","Triple Whale","https://www.triplewhale.com/blog/facebook-ads-benchmarks","Rolling data; all categories, not US Q4 only.","Verified reference"],"LC":["Michaels US store locations","1,237","April 2026","LocationsCloud","https://www.locationscloud.com/intelligence-reports/michaels-usa/","Third-party dataset; counts vary by snapshot.","Verified reference"],"SH":["Michaels US store locations","1,239","Oct 15, 2025","ScrapeHero location report","https://www.scrapehero.com/location-reports/Michaels-USA/","Third-party dataset; counts vary by snapshot.","Verified reference"],"Q10":["Active users (global)","5,989k","Q3 2026 / global","Cricut 10-Q","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000058/crct-20260930.htm","Global users; US share estimated.","Company actual"],"B01":["Thermomix demo-to-sale expectation","1 in 4 demos → sale for a new Advisor","2026 / UK","Vorwerk UK (Thermomix Advisor earnings)","https://www.vorwerk.com/gb/en/c/home/footer/blog/thermomix-advisor-earnings-uk","Per demo (a host plus guests), not per guest; machine ≈ £1,400.","Verified reference"],"B02":["Thermomix host demo format","Host invites 3+ friends from different households","2026","Thermomix UAE","https://uae.thermomix.com/purchase/","Minimum guest rule, not an average party size.","Verified reference"],"B03":["Direct-selling close rate and party sales","Reps sell to 3 of 5 prospects approached; $452 retail sales per party","2019 / US","Direct Selling Association National Salesforce Study","https://www.dsa.org/forms/uploadFiles/66AF4A0000016F.toc.DSA_2019_National_Salesforce_Study_Report_TOC.pdf","Self-reported by representatives; mixed product categories.","Verified reference"],"B04":["Referral conversion by industry","15.8% apparel; 17.1% auto (conversions ÷ referral clicks)","2025 / US platforms","Extole benchmarks","https://docs.extole.com/guides/dashboards-and-reporting/extole-dashboards-and-metrics/how-to-measure-and-benchmark-your-referral-program-success","Online referral links, not in-person trials.","Verified reference"],"B05":["Referred vs non-referred conversion","Referred customers convert 3–5× better; 37% better retention","2026 compilation","Rivo referral statistics","https://rivo.io/blog/referral-program-statistics","Secondary compilation of vendor studies.","Verified reference"],"B06":["Physical-store conversion by format","Specialty retail 15–30%; big-box 10–20%","2026","TruRating (via Shopify)","https://www.shopify.com/id/blog/retail-conversion-rate","Any purchase by any visitor, not a $129–$349 machine.","Verified reference"],"B07":["In-store sampling sales lift","+124% item sales on demo day; +29% over the next 4 weeks","2009 / US","Walmart via Supermarket News","https://www.supermarketnews.com/grocery-marketing/wal-mart-samples-spur-large-sales-lift","Grocery sampling; lift vs baseline, not a conversion rate.","Verified reference"],"B08":["Purchase intent after brand events","61% of consumers more inclined to purchase after an event","2026 / US","EventTrack 2026 (Event Marketer)","https://eventmarketer.com/eventtrack26","Stated intent, not measured purchases.","Verified reference"],"B09":["Purchases at and after events","65% bought the promoted product at the event; 87% bought later","2015 / US","EventTrack 2015 consumer report","https://www.eventmarketer.com/wp-content/uploads/2016/01/EventTrack2015_Consumer.pdf","Self-reported by attendees of events they chose to attend; older data.","Verified reference"],"B10":["Workshop-to-purchase conversion","Free workshop 2–10%; $19 paid workshop 11%","2023 / online","Maven experiment","https://maven.com/resources/effectiveness-one-day-workshops-maven","Online courses, not physical products.","Verified reference"],"B11":["Cricut active users, year-end","5,834k (2022) · 5,935k (2023) · 5,892k (2024) · 5,871k (2025)","FY2022–25 / global","Cricut 10-K FY2024 and FY2025","https://www.sec.gov/Archives/edgar/data/1828962/000182896225000039/crct-20241231.htm","Global; Q3→Q4 pairs used in the growth bands.","Company actual"],"B12":["Cricut machine prices, Black Friday 2025","Joy Xtra $129 (was $179); Explore 4 $199; Maker 4 $349","Nov 2025 / US","Popular Science; Digital Citizen","https://popsci.com/gear/cricut-sticker-cutting-machine-supplies-black-friday-amazon-deals","Retail prices; Cricut net revenue per machine is lower when sold through retailers.","Verified reference"],"B13":["Q4 2025 product trends","Connected machines −4%, accessories & materials −13% YoY","Q4 2025","Cricut Q4 2025 earnings call (Motley Fool transcript)","https://www.fool.com/earnings/call-transcripts/2026/03/03/cricut-crct-q4-2025-earnings-call-transcript/","Management commentary.","Company actual"],"B14":["Michaels sales and store count","$5.27B net sales; 1,252 stores","FY2020 (last public year)","Michaels Companies results","https://www.businesswire.com/news/home/20210304005255/en/The-Michaels-Companies-Announces-Fourth-Quarter-and-Full-Year-Fiscal-2020-Results","Pandemic-year sales; Michaels is private since 2021.","Company actual"],"B15":["Marketing budget benchmark","Average 7.7% of company revenue (consumer goods 9.7%)","2025","Gartner CMO Spend Survey","https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue.","Mostly $1B+ companies; whole marketing budget, not one campaign.","Verified reference"],"B16":["Self-enrichment teachers wage","Median $21.79/hr; 75th percentile $29.91/hr","May 2023 / US","US BLS OEWS","https://www.bls.gov/oes/2023/May/oes253021.htm","Wage only, before payroll costs.","Verified reference"],"B17":["Customer service representatives wage","Median $21.53/hr","May 2025 / US","US BLS OOH","https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm","Wage only; specialist craft experts cost more.","Verified reference"],"B18":["Consumer electronics returns","10–11% online return rate; $30–65 processing cost per unit","2026","Eightx (Statista, Capital One data)","https://eightx.co/blog/average-electronics-return-rate-benchmarks","Online channel; secondary compilation.","Verified reference"],"B19":["US retail return rate","15.8% of sales (2025 forecast)","2025 / US","NRF & Happy Returns","https://nrf.com/media-center/press-releases/consumers-expected-to-return-nearly-850-billion-in-merchandise-in-2025","All categories.","Verified reference"],"B20":["USPS Ground Advantage starting price","$7.30 → about $7.90 after the 2026 increase","2026 / US","AARP (USPS changes)","https://www.aarp.org/money/personal-finance/new-at-usps-updates/","Starting retail rate; heavier kits cost more, commercial rates less.","Verified reference"],"B21":["Large event venue rental","$5,000–$20,000 per event for 150+ guests","2025 / US","DojoBusiness venue pricing guide","https://dojobusiness.com/blogs/news/event-venue-pricing-guide","Secondary guide; city and date drive the price.","Verified reference"],"B22":["Event equipment and décor","AV/furniture $500–2,000; décor & ancillary $500–3,000 per event; staff $20–25/hr","2025 / US","DojoBusiness venue economics","https://dojobusiness.com/blogs/news/event-venue-profit-margin","Venue-side averages for ordinary events, not a branded stage.","Verified reference"],"B23":["Michaels holiday foot traffic","Visits up YoY in the 2025 holiday season after JOANN and Party City closed","2025–26","Placer.ai","https://www.placer.ai/anchor/articles/younger-shoppers-consolidation-boost-holiday-traffic-to-michaels-hobby-lobby","Direction only; per-store visits are behind a login.","Verified reference"]};
+// why each value was chosen, and the range the evidence supports [low, high, why too low, why too high]
+const WHY={"users":"Cricut reports users globally only, so the US is estimated: 5,989k global users × the North America share of Q3 revenue × the 96% US share of North America ≈ 4.14M.","growth":"1.5% means 62,100 extra active users in one quarter. Cricut added +0.10% (2023), −0.03% (2024) and −0.05% (2025) in Q4 without a campaign; its record was +2.84% in Q4 2022. 1.5% is about half that record: ambitious but not unprecedented, and it is the highest target whose cost still fits inside $6M at about $97 per new buyer, with CLV/CAC ≈ 1.8×.","envelope":"$6M is about 39% of estimated US Q4 advertising ($15.3M), 12% of Cricut's Q4 2025 global sales & marketing ($49.4M), 3.8% of FY2025 S&M ($159.4M) and 0.85% of FY2025 revenue. Cricut already spends ~22% of revenue on S&M, far above Gartner's 7.7% average, so $6M is an incremental hero budget, not a new marketing line.","spill":"Some buyers buy after seeing ads, Laufey or PR without a hands-on trial. 10% keeps the campaign trial-led: 35% of new Cricut users first hear of it from friends or family, so paid exposure alone is the weaker route.","realize":"Each campaign buyer is counted as one new Active User (a user who cuts at least once in 365 days). Returns (≈10% for electronics) and gifts left unopened mean the real figure is likely 85–95%; 100% is a simplification the team accepts.","bau":"Cricut's Q4 user change without a campaign has been about zero for three years (+6k, −2k, −3k), so the baseline is set to 0.","dup":"Assumes a person is counted in only one activity. Some shoppers will try a demo and then join a workshop; 0–5% overlap is plausible, so 0% slightly overstates unique trials.","minScale":"Each activity runs at ≥40% of its planned capacity so every channel produces enough volume to measure, and World Kindness Day keeps its brand role even though it is not the cheapest route.","michaels":"Ceiling only: no plan may use more Michaels stores than exist in the US.","hostRate":"0.4% of 4.14M users = 16,560 recruited hosts. Precedents: Hershey ran 10,200 house parties (2008) and Windows 7 40,000+ launch parties (2009). 13–17k Cricut hosts sits between them, and 35% of new users already hear of Cricut from friends or family.","hostAct":"80% of recruited hosts actually host once the kit and incentive arrive; the rest drop out. No published benchmark; kit-based programmes keep drop-out low because hosts opted in.","sessPerHost":"The host kit (16 cards) is sized for two sessions; a second session reuses the same machine and practice.","invPerSess":"8 non-owner guests per session: Thermomix requires at least 3 friends from different households per demo, and a typical house party is 6–10 people.","invToTrial":"5 of 8 invited friends (62.5%) turn up and complete a hands-on cut. Personal invitations from friends beat the 52% attendance Bizzabo reports for strangers registering online.","pA":"25% of friends who try a Cricut at a friend's home buy in Q4. Thermomix expects 1 in 4 home demos to end in a sale for a ~£1,400 machine; referred customers convert 3–5× better than paid leads; online referral conversion runs 16–17%. A Q4 price of $129–$199 and a trusted host make 25% an upper-middle (stretch) case.","dStores":"500 of 1,237 US Michaels stores (40%). Assumes the high-traffic half of the estate; needs a signed Michaels agreement.","dDays":"30 demo days per store ≈ every weekend day from November to Christmas plus Black Friday week, when craft-store traffic peaks.","footfall":"100 shoppers a day pass the demo table. A Michaels store sells about $11.5k a day ($5.27B ÷ 1,252 stores ÷ 365), i.e. several hundred transactions and roughly 1,000+ visitors, so 100 is a conservative 5–10% of visitors reaching the table.","trafInv":"1 in 8 passers-by is invited (≈12 invitations per store-day). With 2 staff hours a day this keeps the table busy without queues.","invPart":"Half of those invited accept a hands-on demo; free hands-on trials are an easy yes, but many shoppers are in a hurry.","partTrial":"80% of participants are non-owners who finish a cut, counted as a qualified trial; the rest are owners or leave early.","p3":"13% of walk-in demo triers buy in Q4. This sits below the 15–30% specialty-store conversion for any purchase, because a $129–$349 machine is a bigger decision; Walmart found demos roughly double same-day sales, which supports a meaningful but not huge lift. Walk-ins have the lowest intent of the four routes, so they get the lowest rate.","wStores":"600 of 1,237 US Michaels stores (49%). Michaels already lists Cricut beginner classes, so the format exists; capacity needs confirmation.","wPerStore":"10 classes per store ≈ 1–2 a week over the 8 holiday weeks.","regPerWs":"25 registrations per class so that 52% show-up fills the 15 seats (25 × 52% = 13).","capPerWs":"15 seats per class matches a Michaels classroom table with shared machines.","attTrial4":"80% of attendees complete their own project; the class is hands-on by design.","p4":"20% of workshop attendees buy in Q4. They chose to register (Michaels charges $30 for its Cricut class), so intent is higher than walk-in demos (13%) but lower than a friend's recommendation (25%). Free online workshops convert 2–10% and a $19 paid workshop 11%; EventTrack finds 87% of event-goers later buy the product they saw (self-reported). 20% is therefore upper-middle.","events":"8 events, one per major US region around World Kindness Day (13 Nov). The model only runs as many as the buyer allocation needs.","capPerEvent":"900 visitors per drop-in event over a day in a mid-size venue.","attTrial5":"80% of visitors try a machine at a station; needs enough machines (see machine pool).","p5":"25% of event visitors who tried a machine buy in Q4. EventTrack finds 61% are more inclined to buy after a brand event and 65% buy on-site; 25% assumes about 4 in 10 of the inclined act within Q4. Same as Stage A, so treat it as a stretch.","hostKit":"16 Cricut insert cards for 2 sessions × 8 guests at $0.67 each ≈ $11, plus envelopes ≈ $12.","hostShip":"USPS Ground Advantage starts at about $7.90 in 2026; a 1 lb kit ≈ $8.","hostInc":"A $15 thank-you voucher; hosts are owners already, so the reward is recognition plus materials, not commission.","recruitFixed":"One community manager, training videos and host support for ~13k hosts ≈ $7.50 per active host.","demoHrs":"About 6 participants a day × 15–20 minutes ≈ 2 staff hours per store-day.","retailRate":"BLS median retail wage $17.03/hr plus ~47% for payroll taxes, benefits and scheduling cover.","demoMat":"About 2 insert cards ($0.67 each) per participant.","demoPosm":"Table signage and display per store, reused all season.","instrHrs":"A 90-minute class plus setup ≈ 2 hours.","instrRate":"BLS self-enrichment teachers: median $21.79/hr, 75th percentile $29.91/hr; $30 buys an experienced Cricut instructor.","wsMat":"About 3 insert cards per attendee.","wsTools":"Mats, blades and weeding tools per store for 10 classes.","venue":"Large event venues cost $5,000–$20,000 per event; $8,000 is the low-middle for a one-day community venue.","stage":"Venue AV/furniture rental runs $500–2,000 and décor $500–3,000 per event; $5,000 covers a branded stage at the top of that.","tables":"Furniture for ~100 seats and 30 machine stations; at the top of the $500–2,000 rental range because of the number of stations.","evStaff":"30 staff for 900 visitors (1 per 30) to run machine stations, registration and queues.","evHrs":"An 8-hour event day including setup and teardown.","evRate":"Brand ambassadors cost $48.50/hr (TempGuru); agencies quote $50–75/hr.","evMat":"About 3 insert cards per visitor.","evLog":"Transport of machines and materials per event; unverified, get a quote.","evMgmt":"Local permits, security and coordinator per event; unverified, get a quote.","pool":"$20,000 buys about 150 Joy Xtra machines at the $129 holiday price, reused across events.","starter":"A welcome pack of ~4 cards per new buyer so the first project succeeds.","consultTake":"20% of new buyers book a free 20-minute video session; Cricut reports new users stall on perceived complexity.","consultMin":"One short guided first project.","expertRate":"BLS median customer service wage $21.53/hr; $35 covers a trained craft expert plus overhead.","returnRate":"Consumer electronics are returned at 10–11% online, below the 15.8% all-retail rate.","returnCost":"Handling only. Electronics returns cost $30–65 per unit to process, so $25 is optimistic.","onboarding":"App flow automation for first-project guidance; one-off build cost.","cpm":"Blended Meta/TikTok CPM. Triple Whale: Meta $15.06 overall, $12.98 for toys/art/collectibles; TikTok $4.61. Q4 auctions run higher, so $15 is a fair middle.","amplImpr":"15M extra impressions (≈3.6 per US active user) to support the Laufey content and spillover buyers.","laufey":"Mid-point of a booking intermediary's $1.0–1.5M performance range; usage rights would cost more.","creative":"Campaign films, key visuals and social assets ≈ 4% of A.","pr":"PR agency, creator seeding and UGC ≈ 2.5% of A.","central":"10% of direct cost for campaign management and coordination.","contingency":"0% leaves no buffer; the source book flags this. 5–10% is prudent for a first-time event programme.","machineRev":"Cricut's net revenue per machine. Holiday retail prices were $129 (Joy Xtra), $199 (Explore 4) and $349 (Maker 4); most machines are sold through retailers, so about 60% of the entry price reaches Cricut ≈ $80.","platArpu":"Cricut FY2025 platform ARPU (subscriptions and services per active user).","matArpu":"FY2025 materials & accessories revenue ÷ year-end users. These sales fell 13% in Q4 2025, so treat it as an upper value.","prodGM":"Cricut FY2025 products gross margin.","platGM":"Cricut FY2025 platform gross margin.","revMonths":"Buyers arrive through Q4, on average mid-November, so each earns about 1.5 months of platform revenue in Q4.","usQ4Rev":"2025 US Q4 revenue estimate ($148.7M) × 1.10.","usQ4Ad":"2025 US Q4 advertising estimate ($13.53M) × 1.10.","adIntensity":"FY2025 advertising ÷ revenue.","retention":"80% of new buyers still active each following year. Cricut's active base held at 5.8–5.9M from 2022 to 2025 while new machines kept selling, and referred customers retain better; no cohort data is published, so this is a scenario.","discount":"10% reflects a typical cost of capital for a small-cap consumer tech company.","horizon":"5 years ≈ a cutting-machine upgrade cycle; values beyond year 5 are shown but not counted.","ctr4":"1.93% is WordStream's 2026 median traffic CTR for US Facebook campaigns (1.88% for shopping, collectibles & gifts); used for paid-social recruitment.","ctr5":"1.93% is WordStream's 2026 median traffic CTR for US Facebook campaigns (1.88% for shopping, collectibles & gifts); used for paid-social recruitment.","clickReg4":"21.5% of visitors register (Bizzabo 2026 event benchmarks); assumes each ad click becomes a site visit, so it is slightly optimistic.","clickReg5":"21.5% of visitors register (Bizzabo 2026 event benchmarks); assumes each ad click becomes a site visit, so it is slightly optimistic.","regAtt4":"52% of registrants attend (Bizzabo 2026). Free events often see lower show-up, so this is a mid-to-upper case.","regAtt5":"52% of registrants attend (Bizzabo 2026). Free events often see lower show-up, so this is a mid-to-upper case."};
+const RNG={"spill":[0.05,0.2,"it implies almost every buyer needs a hands-on trial, which overstates trial cost.","media alone would carry a large share of the target with no model behind it."],"realize":[0.8,1,"it means a large share of buyers would never cut, which would contradict the onboarding plan.","more than one active user per buyer is impossible."],"dup":[0,0.15,"negative overlap is impossible.","overlap that high means the channels target the same shoppers; redesign instead."],"minScale":[0.2,0.6,"some activities would be too small to measure or to deliver their brand role.","the optimiser loses the freedom to favour the best channels."],"hostRate":[0.002,0.01,"too few hosts for Stage A to matter.","more hosts than any documented house-party programme (Windows 7: 40,000+ parties)."],"hostAct":[0.6,0.9,"most recruited hosts would drop out; fix recruitment instead.","near-perfect activation has no precedent."],"sessPerHost":[1,3,"below one session per host.","the kit and incentive cover only two sessions."],"invPerSess":[3,10,"below Thermomix's 3-guest minimum.","beyond a normal home gathering."],"invToTrial":[0.4,0.75,"friends' invitations would perform worse than strangers' event attendance.","above any attendance benchmark found."],"pA":[0.1,0.3,"too low for a friend's recommendation (online referrals already convert 16–17%).","above Thermomix's 1-in-4 demo-to-sale expectation, the strongest home-demo benchmark found."],"dDays":[10,45,"too few days to justify setup.","more days than the holiday season has weekends and peak days."],"footfall":[50,300,"below the traffic a Michaels store gets in a quiet hour.","more than the demo table can physically reach."],"trafInv":[0.05,0.25,"too few invitations to keep staff busy.","staff could not approach that many shoppers in 2 hours."],"invPart":[0.3,0.8,"below typical free-sampling acceptance.","above the (unverified) 80% Stellar case."],"partTrial":[0.6,0.9,"most participants would be owners; the targeting is wrong.","assumes almost no owners stop by."],"p3":[0.05,0.2,"demos would add almost nothing to normal store conversion.","above what walk-in shoppers buy a $129–$349 machine at; 15–30% is specialty-store conversion for any item."],"wPerStore":[4,16,"too few classes to fill the season.","more than two classes a week strains store staff."],"regPerWs":[15,30,"classes would run half-empty at 52% show-up.","too many registrants for 15 seats."],"capPerWs":[8,20,"too small to be efficient.","beyond a Michaels classroom."],"attTrial4":[0.7,0.95,"a hands-on class where most do not make anything is a poor class.","above 95% is unrealistic."],"p4":[0.08,0.25,"below what a paid online workshop converts (11%).","above the stated home-demo benchmark."],"events":[4,12,"too few regions covered for a national moment.","more events than the team can staff in one month."],"capPerEvent":[300,1500,"too small to justify a venue and stage.","beyond a one-day drop-in venue."],"attTrial5":[0.5,0.9,"most visitors would only watch.","needs more machines than the pool buys."],"p5":[0.08,0.25,"events would barely add buyers.","above the strongest event benchmark; 25% is already a stretch."],"hostKit":[6,20,"fewer than 16 cards for two sessions.","more than the materials needed."],"hostShip":[5,15,"below USPS ground rates.","above a 1–2 lb ground parcel."],"retailRate":[17.03,35,"below the BLS median wage before any payroll cost.","above a loaded retail rate."],"instrRate":[21.79,45,"below the BLS median for self-enrichment teachers.","above the 90th percentile."],"venue":[3000,20000,"below a large-venue day rate.","above the large-venue range."],"evRate":[40,75,"below brand-ambassador market rates.","above agency rates."],"returnRate":[0.05,0.16,"below the electronics return rate.","above the all-retail rate."],"returnCost":[15,65,"below handling cost.","above the electronics processing range."],"cpm":[8,25,"below observed Meta CPMs.","above Q4 peaks for this category."],"contingency":[0.05,0.15,"no buffer for a first-time event programme.","padding hides weak estimates."],"machineRev":[60,200,"below Cricut's net on an entry machine.","above Cricut's net on a mid-range machine sold via retailers."],"retention":[0.6,0.85,"buyers would lapse faster than Cricut's stable active base suggests.","above what any subscription base keeps without cohort evidence."],"discount":[0.08,0.14,"too low for a small-cap.","too punitive."],"horizon":[3,7,"too short for a machine that lasts years.","beyond a typical upgrade cycle."],"ctr4":[0.008,0.03,"below typical paid-social click rates.","above observed Meta traffic CTRs."],"ctr5":[0.008,0.03,"below typical paid-social click rates.","above observed Meta traffic CTRs."],"clickReg4":[0.08,0.3,"the landing page would be failing.","above event-registration benchmarks."],"clickReg5":[0.08,0.3,"the landing page would be failing.","above event-registration benchmarks."],"regAtt4":[0.3,0.7,"show-up would be too low to fill classes.","free sign-ups rarely attend at that rate."],"regAtt5":[0.3,0.7,"show-up would be too low to fill classes.","free sign-ups rarely attend at that rate."]};
+const AUD={"users":"Derived: 5,989k global active users (Q3 2026) × North America revenue share ($135.8M ÷ $188.6M) × 96% US share of North America ≈ 4.14M. Revenue share stands in for user share, which Cricut does not report; reasonable, but an estimate.","ctr4":"Checked: WordStream 2026 gives a 1.93% median traffic CTR across US Facebook campaigns (1.88% for shopping, collectibles & gifts). Sensible for paid-social recruitment.","ctr5":"Checked: WordStream 2026 gives a 1.93% median traffic CTR across US Facebook campaigns (1.88% for shopping, collectibles & gifts). Sensible for paid-social recruitment.","clickReg4":"Checked: Bizzabo 2026 reports 21.5% visit → registration. Built on B2B event portfolios and assumes every click becomes a site visit, so it is optimistic for a free craft class.","clickReg5":"Checked: Bizzabo 2026 reports 21.5% visit → registration. Built on B2B event portfolios and assumes every click becomes a site visit, so it is optimistic for a free event.","regAtt4":"Checked: Bizzabo 2026 reports 52% average attendance. Free events usually show lower turn-up, so this is a mid-to-upper case.","regAtt5":"Checked: Bizzabo 2026 reports 52% average attendance. Free events usually show lower turn-up, so this is a mid-to-upper case.","partTrial":"Not re-verified: searches for the Stellar / Therabody case only found a Harrods window activation, not the 80% / 33% figures. Treat the link as directional; the rate stays a team assumption to test in a pilot.","attTrial4":"Not re-verified: the Stellar / Therabody 80% participation figure could not be confirmed. Directional only; test in a pilot.","attTrial5":"Not re-verified: the Stellar / Therabody 80% participation figure could not be confirmed. Directional only; test in a pilot.","pA":"Not re-verified: the Stellar 33% retail conversion could not be confirmed, and its denominator is not demo participants. The buyer rate is a team assumption; the main sensitivity in the model.","p3":"Not re-verified: the Stellar 33% retail conversion could not be confirmed, and its denominator is not demo participants. The buyer rate is a team assumption; the main sensitivity in the model.","p4":"Not re-verified: the Stellar 33% retail conversion could not be confirmed, and its denominator is not demo participants. The buyer rate is a team assumption; the main sensitivity in the model.","p5":"Not re-verified: the Stellar 33% retail conversion could not be confirmed, and its denominator is not demo participants. The buyer rate is a team assumption; the main sensitivity in the model.","cpm":"Checked: Triple Whale reports a $15.06 overall Meta CPM (Aug 2025–Jul 2026), in line with the $15 used. Toys, Art & Collectibles is cheaper ($12.98) and Q4 auctions cost more, so $15 is a fair middle.","michaels":"Checked: Michaels says 1,300+ stores across 49 states and Canada; US-only datasets count 1,237 (LocationsCloud, Apr 2026) and 1,239 (ScrapeHero, Oct 2025). 1,237 is a sound ceiling.","dStores":"500 demo stores ≈ 40% of Michaels US stores. Michaels footprint is verified, but no Cricut participation agreement is: needs a retail partner commitment.","wStores":"600 workshop stores ≈ 49% of Michaels US stores. Michaels already lists Cricut beginner classes, but capacity is not confirmed: needs a retail partner commitment.","retailRate":"Checked: BLS median wage $17.03/hr (May 2025). The planning rate adds payroll taxes, benefits and scheduling cover (~+47% at $25), which is reasonable for a loaded cost.","evRate":"Checked: TempGuru reports $48.50/hr for brand ambassadors; agencies quote $50–75/hr with 4-hour minimums. Obtain quotes before committing.","hostRate":"These sources are scale precedents (35% of new users hear of Cricut from friends/family; Hershey 10,200 and Windows 7 40,000+ house parties), not a host recruitment rate. The rate itself is a team assumption.","laufey":"Booking-intermediary range ($1.0–1.5M) for a performance, NOT a quote; an endorsement with usage rights usually costs more.","hostKit":"Cricut insert cards retail at $19.99 / 30 (~$0.67 each). Retail MSRP, so internal bulk cost should be lower: the materials lines are conservative.","demoMat":"Cricut insert cards retail at $19.99 / 30 (~$0.67 each). Retail MSRP, so internal bulk cost should be lower: the materials lines are conservative.","wsMat":"Cricut insert cards retail at $19.99 / 30 (~$0.67 each). Retail MSRP, so internal bulk cost should be lower: the materials lines are conservative.","evMat":"Cricut insert cards retail at $19.99 / 30 (~$0.67 each). Retail MSRP, so internal bulk cost should be lower: the materials lines are conservative.","starter":"Cricut insert cards retail at $19.99 / 30 (~$0.67 each). Retail MSRP, so internal bulk cost should be lower: the materials lines are conservative.","platArpu":"Company-reported FY2025 average across all users; a new buyer cohort may spend less in year 1.","prodGM":"Company-reported FY2025 products margin (rounded); machine-only margin is not disclosed.","platGM":"Company-reported FY2025 platform margin (rounded).","matArpu":"Derived: $188.9M materials & accessories revenue ÷ 5.871M year-end users ≈ $32 per user per year. System-wide average, not a new-cohort figure.","adIntensity":"Derived: FY2025 advertising $59.8M ÷ revenue $708.78M = 8.44%.","usQ4Ad":"Estimate: 2025 US Q4 advertising ≈ $13.53M (source-book estimate from quarterly results) × 1.10 ≈ $14.88M. Cricut does not disclose quarterly US advertising, so this is the softest number in the spend-realism test.","usQ4Rev":"Estimate: 2025 US Q4 revenue ≈ $148.7M (source book, from quarterly results and the US share) × 1.10 ≈ $163.5M.","venue":"Unverified: no venue benchmark in the source book. Get two venue quotes per city.","stage":"Unverified: no AV benchmark in the source book. Get an AV supplier quote.","tables":"Unverified: no furniture-rental benchmark in the source book.","minScale":"Team rule: each activity runs at 40% or more of its planned capacity, so all four keep a visible brand presence.","growth":"Your target. Compare it with Cricut's record: Q4 2022 grew +2.84% quarter on quarter (Financial history).","envelope":"Your budget. The model compares it with the bottom-up cost and with estimated US Q4 advertising."};
+const AK=["A","3","4","5"];
+// [key, label, format, formula with {refs}; @ marks a raw input]
+const DEFS=[
+["target","New active users needed","n","ROUND({@users} × {@growth})"],
+["reqBuyers","Required campaign buyers","n","MAX(0, ({target} − {@bau}) ÷ {@realize})"],
+["spill","Spillover buyers","n","{reqBuyers} × {@spill}"],
+["trialLed","Trial-led buyers needed","n","{reqBuyers} − {spill}"],
+["u","Unique share of trials (1 − duplicate rate)","p","1 − {@dup}"],
+["capA","Planned capacity – Community (buyers)","n","ROUND(ROUND({@users} × {@hostRate}) × {@hostAct}) × {@sessPerHost} × {@invPerSess} × {@invToTrial} × {@pA}"],
+["cap3","Planned capacity – In-store demos (buyers)","n","{@dStores} × {@dDays} × {@footfall} × {@trafInv} × {@invPart} × {@partTrial} × {u} × {@p3}"],
+["cap4","Planned capacity – Workshops (buyers)","n","MIN({@regPerWs} × {@regAtt4}, {@capPerWs}) × {@wStores} × {@wPerStore} × {@attTrial4} × {u} × {@p4}"],
+["cap5","Planned capacity – Special events (buyers)","n","{@events} × {@capPerEvent} × {@attTrial5} × {u} × {@p5}"],
+["ucA","Cost per new buyer – Community","$2","({@hostKit} + {@hostShip} + {@hostInc}) ÷ ({@sessPerHost} × {@invPerSess} × {@invToTrial} × {@pA})"],
+["uc3","Cost per new buyer – In-store demos","$2","store-days per buyer × {@demoHrs} × {@retailRate} + participants per buyer × {@demoMat} + store-days per buyer ÷ {@dDays} × {@demoPosm}, where participants per buyer = 1 ÷ ({@p3} × {u} × {@partTrial}) and store-days per buyer = participants ÷ ({@invPart} × {@trafInv} × {@footfall})"],
+["uc4","Cost per new buyer – Workshops","$2","workshops per buyer × ({@instrHrs} × {@instrRate} + {@wsTools} ÷ {@wPerStore} + {@regPerWs} ÷ {@clickReg4} ÷ {@ctr4} × {@cpm} ÷ 1,000) + attendees per buyer × {@wsMat}, where attendees per buyer = 1 ÷ ({@p4} × {u} × {@attTrial4}) and workshops per buyer = attendees ÷ {perWs}"],
+["uc5","Cost per new buyer – Special events","$2","attendees per buyer ÷ {@capPerEvent} × {perEventFixed} + attendees per buyer × ({@evMat} + {@cpm} ÷ 1,000 ÷ ({@regAtt5} × {@clickReg5} × {@ctr5})), where attendees per buyer = 1 ÷ ({@p5} × {u} × {@attTrial5})"],
+["perEventFixed","Fixed cost per special event","$","{@venue} + {@stage} + {@tables} + {@evLog} + {@evMgmt} + {@evStaff} × {@evHrs} × {@evRate}"],
+// activity A
+["buyersA","New buyers – Community","n","{trialLed} × {sA}"],
+["trialsA","Trials – Community","n","{buyersA} ÷ {@pA}"],
+["inv","Non-owner invitations","n","{trialsA} ÷ {@invToTrial}"],
+["sessions","Hosting sessions","n","{inv} ÷ {@invPerSess}"],
+["activated","Active hosts","n","{sessions} ÷ {@sessPerHost}"],
+["recruited","Recruited hosts","n","{activated} ÷ {@hostAct}"],
+["impliedHostRate","Host recruitment rate needed","p3","{recruited} ÷ {@users}"],
+// B3
+["buyers3","New buyers – In-store demos","n","{trialLed} × {s3}"],
+["trials3","Trials – In-store demos","n","{buyers3} ÷ {@p3}"],
+["gross3","Gross demo trials","n","{trials3} ÷ {u}"],
+["part","Demo participants","n","{gross3} ÷ {@partTrial}"],
+["dInv","Demo invitations","n","{part} ÷ {@invPart}"],
+["visits","Store visits reached","n","{dInv} ÷ {@trafInv}"],
+["storeDays","Store-days of demos","n","{visits} ÷ {@footfall}"],
+["stores3","Michaels stores running demos","n1","{storeDays} ÷ {@dDays}"],
+["partPerDay","Demos per store per day","n1","{part} ÷ {storeDays}"],
+// B4
+["buyers4","New buyers – Workshops","n","{trialLed} × {s4}"],
+["trials4","Trials – Workshops","n","{buyers4} ÷ {@p4}"],
+["gross4","Gross workshop trials","n","{trials4} ÷ {u}"],
+["att4","Workshop attendees","n","{gross4} ÷ {@attTrial4}"],
+["perWs","Attendees per workshop","n1","MIN({@regPerWs} × {@regAtt4}, {@capPerWs})"],
+["ws","Workshops","n","{att4} ÷ {perWs}"],
+["stores4","Michaels stores running workshops","n1","{ws} ÷ {@wPerStore}"],
+["reg4","Workshop registrations","n","{ws} × {@regPerWs}"],
+["clicks4","Workshop ad clicks","n","{reg4} ÷ {@clickReg4}"],
+["impr4","Workshop ad impressions","n","{clicks4} ÷ {@ctr4}"],
+// B5
+["buyers5Target","Buyers assigned – Special events","n","{trialLed} × {s5}"],
+["reqAtt5","Event attendees needed","n","{buyers5Target} ÷ ({@p5} × {@attTrial5} × {u})"],
+["nEvents","Special events to run","n","ROUNDUP({reqAtt5} ÷ {@capPerEvent})"],
+["perEvent","Attendees per event","n","ROUNDUP({reqAtt5} ÷ {nEvents})"],
+["att5","Event attendees","n","= {reqAtt5}"],
+["reg5","Event registrations","n","{att5} ÷ {@regAtt5}"],
+["clicks5","Event ad clicks","n","{reg5} ÷ {@clickReg5}"],
+["impr5","Event ad impressions","n","{clicks5} ÷ {@ctr5}"],
+["gross5","Gross event trials","n","{att5} × {@attTrial5}"],
+["trials5","Trials – Special events","n","{gross5} × {u}"],
+["buyers5","New buyers – Special events","n","{trials5} × {@p5}"],
+// totals
+["trials","Hands-on trials (all activities)","n","{trialsA} + {trials3} + {trials4} + {trials5}"],
+["buyers","New buyers (all sources)","n","{buyersA} + {buyers3} + {buyers4} + {buyers5} + {spill}"],
+["shortfall","Buyer shortfall","n","MAX(0, {reqBuyers} − {buyers})"],
+// costs
+["kits","Host kits","$","{activated} × {@hostKit}"],["ship","Host shipping","$","{activated} × {@hostShip}"],["incent","Host incentives","$","{activated} × {@hostInc}"],["recruit","Host recruitment & training","$","{@recruitFixed} (fixed, if hosts > 0)"],
+["costA","Direct cost – Community","$","{kits} + {ship} + {incent} + {recruit}"],
+["staff3","Demo retail staff","$","{storeDays} × {@demoHrs} × {@retailRate}"],["mat3","Demo materials","$","{part} × {@demoMat}"],["posm3","Demo tools & POSM","$","{stores3} × {@demoPosm}"],
+["cost3","Direct cost – In-store demos","$","{staff3} + {mat3} + {posm3}"],
+["instr","Workshop instructors","$","{ws} × {@instrHrs} × {@instrRate}"],["mat4","Workshop materials","$","{att4} × {@wsMat}"],["tools4","Workshop tools","$","{stores4} × {@wsTools}"],
+["cost4","Direct cost – Workshops","$","{instr} + {mat4} + {tools4}"],
+["media4","Workshop recruitment media","$","{impr4} × {@cpm} ÷ 1,000"],
+["venue","Event venues","$","{nEvents} × {@venue}"],["stageAV","Stage, AV & decoration","$","{nEvents} × {@stage}"],["furn","Tables & chairs","$","{nEvents} × {@tables}"],["logis","Event logistics","$","{nEvents} × {@evLog}"],["mgmt","Local management & permits","$","{nEvents} × {@evMgmt}"],
+["evStaffCost","Event staff","$","{nEvents} × {@evStaff} × {@evHrs} × {@evRate}"],["mat5","Event materials","$","{att5} × {@evMat}"],["poolCost","Event machine pool","$","{@pool} (fixed, if events > 0)"],
+["cost5","Direct cost – Special events","$","{venue} + {stageAV} + {furn} + {logis} + {mgmt} + {evStaffCost} + {mat5} + {poolCost}"],
+["media5","Event recruitment media","$","{impr5} × {@cpm} ÷ 1,000"],
+["starterCost","First-project starter materials","$","{buyers} × {@starter}"],["consult","Expert video consultations","$","{buyers} × {@consultTake} × {@consultMin} ÷ 60 × {@expertRate}"],["returns","Return handling","$","{buyers} × {@returnRate} × {@returnCost}"],["onboard","App onboarding","$","{@onboarding}"],
+["costC","First-project success (stage C)","$","{starterCost} + {consult} + {returns} + {onboard}"],
+["ampl","Amplification media","$","{@amplImpr} × {@cpm} ÷ 1,000"],["media","Total paid media","$","{media4} + {media5} + {ampl}"],
+["varA","Variable cost – Community","$","{kits} + {ship} + {incent}"],["fixA","Fixed cost – Community","$","{recruit}"],
+["var3","Variable cost – In-store demos","$","{staff3} + {mat3} + {posm3}"],["fix3","Fixed cost – In-store demos","$","none: every demo cost scales with store-days, participants or stores"],
+["var4","Variable cost – Workshops","$","{instr} + {mat4} + {tools4}"],["fix4","Fixed cost – Workshops","$","none: every workshop cost scales with workshops, attendees or stores"],
+["var5","Variable cost – Special events","$","{venue} + {stageAV} + {furn} + {logis} + {mgmt} + {evStaffCost} + {mat5}"],["fix5","Fixed cost – Special events","$","{poolCost}"],
+["varC","Variable cost – First-project success","$","{starterCost} + {consult} + {returns}"],
+["varCost","Variable cost (scales with volume)","$","{varA} + {var3} + {var4} + {var5} + {varC} + {media4} + {media5}"],
+["fixCost","Fixed cost (paid whatever the volume)","$","{recruit} + {poolCost} + {onboard} + {ampl} + {@laufey} + {@creative} + {@pr}"],
+["direct","Direct campaign cost","$","{varCost} + {fixCost}"],
+["centralCost","Central management","$","{direct} × {@central}"],["contCost","Contingency","$","{direct} × {@contingency}"],
+["overhead","Management & contingency","$","{centralCost} + {contCost}"],
+["actDirect","Direct cost of the four activities","$","{costA} + {cost3} + {cost4} + {cost5}"],
+["cogs","Cost of goods sold (Q4)","$","{incRev} − {incGP}"],["futureGP","Future gross profit from these buyers","$","{cohortValue} − {incGP}"],
+["sharedFixed","Shared fixed cost","$","{onboard} + {ampl} + {@laufey} + {@creative} + {@pr}"],
+["sharedVar","Shared variable cost","$","{media4} + {media5} + {varC}"],["total","Bottom-up campaign cost","$","{direct} + {overhead}"],["remaining","Budget left unallocated","$","{@envelope} − {total}"],
+["sharedCost","Shared costs (stage C, media, Laufey, creative, PR, management)","$","{costC} + {media} + {@laufey} + {@creative} + {@pr} + {centralCost} + {contCost}"],
+["gapPct","Gap vs budget A","p","({total} − {@envelope}) ÷ {@envelope}"],
+// revenue & value
+["machineRevTot","Incremental machine revenue","$","{buyers} × {@machineRev}"],["platRev","Incremental platform revenue (Q4)","$","{buyers} × {@platArpu} × {@revMonths} ÷ 12"],
+["incRev","Incremental Q4 revenue","$","{machineRevTot} + {platRev}"],
+["incGP","Incremental Q4 gross profit","$","{machineRevTot} × {@prodGM} + {platRev} × {@platGM}"],
+["gpLessCost","Q4 profit (loss): gross profit less campaign cost","$","{incGP} − {total}"],
+["incAd","Incremental advertising allowance","$","{incRev} × {@adIntensity}"],
+["q4Ad","Estimated US Q4 advertising","$","{@usQ4Ad} + {incAd}"],
+["adShare","Share of est. US Q4 advertising","p","{total} ÷ {q4Ad}"],
+["machineGP","Machine gross profit per buyer","$2","{@machineRev} × {@prodGM}"],
+["recGP","Annual recurring gross profit per buyer","$2","{@platArpu} × {@platGM} + {@matArpu} × {@prodGM}"],
+["cacBU","CAC (bottom-up)","$2","{total} ÷ {buyers}"],
+["clv","Discounted CLV per buyer","$2","{machineGP} + Σ(year y = 1 … {@horizon}) {recGP} × {@retention}^(y−1) ÷ (1 + {@discount})^y"],
+["ratioBU","CLV / CAC","x","{clv} ÷ {cacBU}"],
+["payback","Discounted payback","y","first year in which cumulative CLV ≥ {cacBU}; cumulative CLV starts at {machineGP} and adds {recGP} × {@retention}^(y−1) ÷ (1 + {@discount})^y each year"],
+["breakEvenBuyers","Break-even buyers","n","{total} ÷ {clv}"],
+["cohortValue","Lifetime value of the new buyers","$","{clv} × {buyers}"],
+["lifetimeLessCost","Lifetime net value","$","{cohortValue} − {total}"],
+["attCap4","Workshop attendance capacity","n","{ws} × {@capPerWs}"],
+["netChange","Projected net active-user change","n","{buyers} × {@realize} + {@bau}"],["projGrowth","Projected QoQ active growth","p2","{netChange} ÷ {@users}"],
+["trialImpr","Trial recruitment impressions","n","{impr4} + {impr5}"],["totalImpr","Total paid impressions","n","{trialImpr} + {@amplImpr}"],
+["sharedDirect","Shared campaign costs","$","{media} + {@laufey} + {@creative} + {@pr}"],
+["matRev","Potential Q4 materials revenue (excluded)","$","{buyers} × {@matArpu} × {@revMonths} ÷ 12"],["totalQ4Rev","Projected total US Q4 revenue","$","{@usQ4Rev} + {incRev}"],
+["envToAd","Budget A ÷ est. Q4 advertising","p","{@envelope} ÷ {q4Ad}"],["revToCost","Q4 revenue ÷ bottom-up cost","x","{incRev} ÷ {total}"],
+["firstYearGP","First-year undiscounted gross profit","$2","{machineGP} + {recGP}"],["cacEnv","CAC (budget A)","$2","{@envelope} ÷ {buyers}"],["ratioEnv","CLV / CAC (budget A)","x","{clv} ÷ {cacEnv}"]];
+for(let y=1;y<=10;y++)DEFS.push(["clvY"+y,`Cumulative discounted CLV, year ${y}`,"$2",y===1?"{machineGP} + {recGP} ÷ (1 + {@discount})":`{clvY${y-1}} + {recGP} × {@retention}^${y-1} ÷ (1 + {@discount})^${y}`]);
+const DX=Object.fromEntries(DEFS.map(d=>[d[0],{l:d[1],f:d[2],e:d[3]}]));
+AK.forEach((a,i)=>DX["rev"+a]={l:`Incremental Q4 revenue – ${ACT_NAMES[i].split(" · ")[1]}`,f:"$",e:`{buyers${a==="5"?"5":a}} × ({@machineRev} + {@platArpu} × {@revMonths} ÷ 12)`});
+DX.affG={l:"Highest growth budget A can fund",f:"p2",e:()=>!R?.aff?"":R.aff.by==="capacity"?"capacity-bound: A covers every buyer the planned capacity can deliver":R.aff.by==="fixed"?"A does not cover the fixed campaign costs":"largest growth whose cost-optimal plan costs ≤ {@envelope} (bisection)"};
+ACT_NAMES.forEach((n,i)=>{const a=AK[i],nm=n.split(" · ")[1];
+  DX["s"+a]={l:`Share of trial-led buyers – ${nm}`,f:"p",e:()=>S.mode==="auto"?`{alloc${a}} ÷ {trialLed}`:`entered in Step 3 (Option 2)${i===3?": 100% − the other three":""}`};
+  DX["alloc"+a]={l:`Buyers allocated – ${nm}`,f:"n",e:`solved together with the other three activities: maximise hands-on trials = Σ buyers × trials per buyer ({tpbA}, {tpb3}, {tpb4}, {tpb5}) subject to Σ buyers = {trialLed}, {floor${a}} ≤ buyers ≤ {cap${a}}, cost per buyer ({ucA}, {uc3}, {uc4}, {uc5}) and bottom-up cost ≤ {@envelope}`};
+  DX["tpb"+a]={l:`Trials per new buyer – ${nm}`,f:"n1",e:`1 ÷ {@p${a}}`};
+  DX["floor"+a]={l:`Minimum that always runs – ${nm}`,f:"n",e:`{cap${a}} × {@minScale} (scaled down together if the floors exceed {trialLed})`}});
+const SPECX=Object.fromEntries(SPEC.filter(s=>s.length>1).map(s=>[s[0],s]));
+function fixOf(r,I){return r.recruit+r.poolCost+r.onboard+r.ampl+I.laufey+I.creative+I.pr}
+function V(k){
+  if(k[0]==="@")return S.I[k.slice(1)];
+  const o=R&&R.opt,i=AK.indexOf(k.slice(-1));
+  if(k==="u")return 1-S.I.dup;
+  if(k==="gapPct")return (R.total-S.I.envelope)/S.I.envelope;
+  if(k==="adShare")return R.total/R.q4Ad;
+  const vf={varA:R.kits+R.ship+R.incent,fixA:R.recruit,var3:R.cost3,fix3:0,var4:R.cost4,fix4:0,var5:R.cost5-R.poolCost,fix5:R.poolCost,varC:R.starterCost+R.consult+R.returns,overhead:R.centralCost+R.contCost,remaining:S.I.envelope-R.total};
+  if(k in vf)return vf[k];
+  if(k==="cogs")return R.incRev-R.incGP;if(k==="futureGP")return R.cohortValue-R.incGP;
+  if(k==="actDirect")return R.costA+R.cost3+R.cost4+R.cost5;if(k==="sharedFixed")return R.onboard+R.ampl+S.I.laufey+S.I.creative+S.I.pr;if(k==="sharedVar")return R.media4+R.media5+R.starterCost+R.consult+R.returns;
+  if(/^rev[A345]$/.test(k))return R.actBuyers[AK.indexOf(k[3])]*(S.I.machineRev+S.I.platArpu*S.I.revMonths/12);
+  if(k=="sharedDirect")return R.media+S.I.laufey+S.I.creative+S.I.pr;if(k==="affG")return R.aff?R.aff.g:NaN;if(/^clvY\d+$/.test(k))return R.clvYears[+k.slice(4)-1];
+  if(k==="fixCost")return fixOf(R,S.I);if(k==="varCost")return R.direct-fixOf(R,S.I);
+  if(k==="sharedCost")return R.costC+R.media+S.I.laufey+S.I.creative+S.I.pr+R.centralCost+R.contCost;
+  if(k==="perEventFixed"){const I=S.I;return I.venue+I.stage+I.tables+I.evLog+I.evMgmt+I.evStaff*I.evHrs*I.evRate}
+  if(/^(cap|uc|alloc|floor)[A345]$/.test(k)){const I2=S.I;if(k.startsWith("cap"))return capsOf(I2)[i];if(k.startsWith("uc"))return unitCosts(I2)[i];return o?o[k.startsWith("alloc")?"alloc":"floors"][i]:NaN}
+  if(/^s[A345]$/.test(k))return R[k];
+  if(/^tpb[A345]$/.test(k))return 1/S.I["p"+k[3]];
+  return R[k];
+}
+function fmtOf(k){if(k[0]==="@"){const s=SPECX[k.slice(1)],v=S.I[k.slice(1)];return s[4]==="p"?(v<.01?"p3":"p2"):s[4]==="$"?(v<1000?"$2":"$"):"n1"}return DX[k]?.f||"n"}
+function lab(k){return k[0]==="@"?SPECX[k.slice(1)][1]:DX[k]?.l||k}
+function chip(k){return`<span class="ref${k[0]==="@"?" inp":""}"><span>${esc(lab(k))}</span><b>${esc(F(V(k),fmtOf(k)))}</b></span>`}
+function fx(e){return esc(e).replace(/\{(@?\w+)\}/g,(m,k)=>chip(k))}
+function fxOf(k){const d=DX[k];return typeof d.e==="function"?d.e():d.e}
+function fxPlain(k){return fxOf(k).replace(/\{(@?\w+)\}/g,(m,r)=>`${lab(r)} ${F(V(r),fmtOf(r))}`)}
+
+/* ---------- drill-down: one modal, (+) rows expand each term down to its source ---------- */
+let MD=null;
+function modal(){
+  let ov=$("ov");if(!MD){ov&&ov.remove();return}
+  if(!ov){ov=document.createElement("div");ov.id="ov";ov.className="ov";ov.innerHTML=`<div class="md" role="dialog" aria-modal="true" aria-labelledby="mdT"><div class="mh"><span class="mhint">Tap <b>+</b> to open a term; gold rows are source inputs.</span><button type="button" class="x" id="mdClose">Close</button></div><div class="mb" id="mdB"></div></div>`;document.body.append(ov);
+    ov.addEventListener("click",e=>{if(e.target===ov)closeMd()})}
+  $("mdB").innerHTML=MD();$("mdB").scrollTop=0;$("mdClose").focus();
+}
+function show(h){tipHide();MD=h;modal()}
+function closeMd(){MD=null;modal()}
+const FIXSET=new Set(["sharedFixed","fixA","fix3","fix4","fix5","fixCost",...["recruit","poolCost","onboard","ampl","@laufey","@creative","@pr"]]);
+const VARSET=new Set(["sharedVar","varA","var3","var4","var5","varC","varCost","kits","ship","incent","staff3","mat3","posm3","instr","mat4","tools4","media4","venue","stageAV","furn","logis","mgmt","evStaffCost","mat5","media5","starterCost","consult","returns"]);
+const KU={};
+function trow(k){const t=FIXSET.has(k)?'<em class="tag f">Fixed</em>':VARSET.has(k)?'<em class="tag v">Variable</em>':"",u=k[0]==="@"&&SPECX[k.slice(1)][2]!=="%"?SPECX[k.slice(1)][2]:KU[k]||"";
+  return`<div class="tn"><button type="button" class="tr${k[0]==="@"?" inp":""}" data-tg="${k}" data-x="${k}" aria-expanded="false"><i aria-hidden="true">+</i><span>${esc(lab(k))}${t}</span><b>${esc(F(V(k),fmtOf(k)))}${u?`<small> ${esc(u)}</small>`:""}</b></button><div class="tk" hidden></div></div>`}
+function refsOf(e){return[...new Set([...e.matchAll(/\{(@?\w+)\}/g)].map(m=>m[1]))]}
+function tbody(k){if(k[0]==="@")return srcCard(k.slice(1));const e=fxOf(k);return`<div class="fxl">= ${fx(e)}</div>${refsOf(e).map(trow).join("")}`}
+function toggle(b){const box=b.nextElementSibling,open=box.hidden;if(open&&!box.innerHTML)box.innerHTML=tbody(b.dataset.tg);box.hidden=!open;b.setAttribute("aria-expanded",open);b.querySelector("i").textContent=open?"−":"+"}
+function clsOf(c){return/actual/i.test(c)?"ca":/Verified/.test(c)?"cv":/Derived|Estimate/.test(c)?"ce":"cp"}
+function evHtml(x){const v=EV[x];return v?`<div class="ev"><b>${esc(v[0])}</b>: ${esc(v[1])} <small>(${esc(v[2])})</small><br><a href="${v[4]}" target="_blank" rel="noopener">${esc(v[3])} ↗</a> <small>· ${esc(v[6])}. Limitation: ${esc(v[5])}</small></div>`:""}
+function srcCard(id){const s=SPECX[id],c=SRC[id]||["Planning assumption",""],ev=c[1]?c[1].split(","):[];
+  const w=whyOf(id),rn=w.rn;
+  return`<div class="srcc"><span class="cls ${clsOf(c[0])}">${esc(c[0])}</span><p><b>${w.t}:</b> ${esc(w.txt)}</p>${rn?`<p class="rng ${rn[0]}">${esc(rn[1])}</p>`:""}${w.base?`<p>${esc(w.base)}</p>`:""}${ev.map(evHtml).join("")}<p class="aud"><b>Audit:</b> ${esc(AUD[id]||(ev.length?"Evidence is context for this assumption, not a direct measurement of it.":"No external benchmark: a team planning assumption to validate in a pilot or with a supplier quote."))}</p><p class="note">Change it in Detailed model → Inputs${["users","growth","envelope","spill"].includes(id)?" or in Steps 1–2":""}.</p></div>`}
+// explanation that follows the value entered: the team baseline keeps its reasoning; a changed value is judged against the evidence range
+const WHYF={
+  growth:v=>`${F(v,"p2")} means ${F(R.target)} extra active users in one quarter. Without a campaign Cricut added +0.10% (2023), −0.03% (2024) and −0.05% (2025) in Q4; its record was +2.84% in Q4 2022, so this target is ${F(v/Q4_2022,"p")} of the record. At this target the plan costs ${F(R.total,"$M")} (${V("gapPct")>0?"+":""}${F(V("gapPct"),"p")} vs budget A) at ${F(R.cacBU,"$2")} per new buyer, CLV/CAC ${F(R.ratioBU,"x")}${R.shortfall>0?`, and planned capacity falls ${F(R.shortfall)} buyers short`:""}.`,
+  envelope:v=>`${F(v,"$M")} is ${F(v/R.q4Ad,"p")} of estimated US Q4 advertising (${F(R.q4Ad,"$M")}), ${F(v/49.383e6,"p")} of Cricut's Q4 2025 global sales & marketing ($49.4M), ${F(v/159.412e6,"p")} of FY2025 S&M and ${F(v/708.78e6,"p2")} of FY2025 revenue. Cricut already spends ~22% of revenue on S&M, far above Gartner's 7.7% average, so this is an incremental hero budget. The bottom-up plan costs ${F(R.total,"$M")} (${V("gapPct")>0?"+":""}${F(V("gapPct"),"p")} vs A).`};
+function whyOf(id){const v=S.I[id],d=DEFAULTS[id],f=fmtOf("@"+id),rn=rangeNote(id),bad=!!rn&&rn[0]==="bad",base=WHY[id]||SPECX[id][5];
+  if(WHYF[id]&&R)return{t:bad?"Why not this value":"Why this value",txt:WHYF[id](v),rn,bad};
+  if(Math.abs(v-d)<=1e-9*Math.max(1,Math.abs(d)))return{t:"Why this value",txt:base,rn,bad};
+  return{t:bad?"Why not this value":"Your value",txt:`Changed from the team baseline ${F(d,f)} to ${F(v,f)}.${bad?"":" It stays inside the range the evidence supports."}`,base:`Why the baseline ${F(d,f)} was chosen: ${base}`,rn,bad}}
+function rangeNote(id){const v=S.I[id];
+  if(id==="growth"){const b=growthBand(v);return[b.l==="g"?"ok":b.l==="a"?"warn":"bad",`${b.name}: ${F(v,"p2")} is ${F(v/Q4_2022,"p")} of the +2.84% Q4 2022 record; ${b.txt}.`]}
+  if(id==="envelope"&&R){const x=v/R.q4Ad,b=spendBand(x);return[b.l==="g"?"ok":b.l==="a"?"warn":"bad",`${b.name}: ${F(x,"p")} of estimated US Q4 advertising (${F(R.q4Ad,"$M")}); ${b.txt}.`]}
+  const g=RNG[id];if(!g)return null;const f=SPECX[id][4]==="p"?(g[1]<.05?"p2":"p1"):fmtOf("@"+id),rg=`${F(g[0],f)}–${F(g[1],f)}`;
+  return v<g[0]-1e-9?["bad",`Below the supported range ${rg}: ${g[2]}`]:v>g[1]+1e-9?["bad",`Above the supported range ${rg}: ${g[3]}`]:["ok",`Within the supported range ${rg}.`]}
+function srcLinks(id){const c=SRC[id];if(!c||!c[1])return"";const seen=new Set();return c[1].split(",").map(x=>EV[x]).filter(v=>v&&!seen.has(v[4])&&seen.add(v[4])).map(v=>` <a href="${v[4]}" target="_blank" rel="noopener">${esc(v[3])} ↗</a>`).join("")}
+function head(t,v,u){return`<h3 id="mdT">${esc(t)}</h3><div class="mbig">${esc(v)}${u?` <small style="font-size:16px;color:var(--mute)">${esc(u)}</small>`:""}</div>`}
+const KEYWHY={
+  gpLessCost:()=>R.gpLessCost<0?`A Q4 loss is expected: this is an acquisition campaign. In Q4 each buyer returns only the machine margin (${F(R.machineGP,"$2")}) and ~${S.I.revMonths} months of subscription. The spend buys future value: a hands-on trial leads to a successful first project, then Cricut Access subscriptions (89% margin) and materials, about ${F(R.recGP,"$2")} gross profit per buyer a year. The cohort pays back ${R.payback===0?"at purchase":typeof R.payback==="number"?"in year "+R.payback:"after year 10"} and adds ${F(R.lifetimeLessCost,"$M")} over ${Math.round(S.I.horizon)} years, growing the active base that drives Cricut's recurring revenue.`:"Already profitable in Q4: gross profit covers the whole campaign cost.",
+  lifetimeLessCost:()=>R.lifetimeLessCost>=0?`Pays back: the buyers' discounted gross profit over ${Math.round(S.I.horizon)} years exceeds the campaign cost by ${F(R.lifetimeLessCost,"$M")} (CLV/CAC ${F(R.ratioBU,"x")}).`:`Does not pay back within ${Math.round(S.I.horizon)} years: lower the growth target or costs, or raise conversion.`,
+  futureGP:()=>`After Q4, each buyer keeps paying for subscriptions and materials: ${F(R.recGP,"$2")} gross profit a year, ${F(S.I.retention,"p")} still active each year, discounted at ${F(S.I.discount,"p")}.`,
+  cogs:()=>"Cost of the machines and platform delivered in Q4: machines carry a 26% products margin, the platform 89%."};
+function openX(k){show(()=>head(lab(k),F(V(k),fmtOf(k)),k[0]==="@"?SPECX[k.slice(1)][2].replace(/^%$/,""):KU[k])+(KEYWHY[k]?`<div class="whyb" style="--c:${V(k)<0?"var(--r)":"var(--green)"}"><b>Why this number?</b><p>${esc(KEYWHY[k]())}</p></div>`:"")+tbody(k))}
+const AF=[["activated","sessions","inv","trialsA","buyersA","recruited","impliedHostRate"],["visits","dInv","part","trials3","buyers3","gross3","storeDays","stores3","partPerDay"],["impr4","clicks4","reg4","att4","trials4","buyers4","gross4","perWs","ws","stores4"],["impr5","clicks5","reg5","att5","trials5","buyers5","buyers5Target","reqAtt5","nEvents","perEvent","gross5"]];
+const AV=[["kits","ship","incent"],["staff3","mat3","posm3"],["instr","mat4","tools4"],["venue","stageAV","furn","logis","mgmt","evStaffCost","mat5"]],AFX=[["recruit"],[],[],["poolCost"]],AMED=[[],[],["media4"],["media5"]];
+const STG=[[["activated","Active hosts","hosts"],["sessions","Hosting sessions","sessions"],["inv","Invitations","people"],["trialsA","Trials","trials"],["buyersA","New buyers","buyers"]],[["visits","Store visits","visits"],["dInv","Invitations","people"],["part","Participants","people"],["trials3","Trials","trials"],["buyers3","New buyers","buyers"]],[["impr4","Ad impressions","impressions"],["clicks4","Clicks","clicks"],["reg4","Registrations","people"],["att4","Attendees","people"],["trials4","Trials","trials"],["buyers4","New buyers","buyers"]],[["impr5","Ad impressions","impressions"],["clicks5","Clicks","clicks"],["reg5","Registrations","people"],["att5","Attendees","people"],["trials5","Trials","trials"],["buyers5","New buyers","buyers"]]];
+STG.flat().forEach(s=>KU[s[0]]=s[2]);Object.assign(KU,{recruited:"hosts",gross3:"trials",storeDays:"store-days",stores3:"stores",partPerDay:"people / day",gross4:"trials",perWs:"people / workshop",ws:"workshops",stores4:"stores",buyers5Target:"buyers",reqAtt5:"people",nEvents:"events",perEvent:"people / event",gross5:"trials",target:"users",reqBuyers:"buyers",spill:"buyers",trialLed:"buyers",trials:"trials",buyers:"buyers",shortfall:"buyers",breakEvenBuyers:"buyers"});
+AK.forEach(a=>["s","alloc","floor","cap"].forEach(p=>{if(p!=="s")KU[p+a]="buyers"}));
+function shareWhy(i){
+  const r=R,I=S.I,o=r.opt||optimise(I).opt,x=r.actBuyers[i],tp=o.tpb[i],uc=o.uc[i],lo=o.floors[i],hi=o.caps[i];
+  const cap=[`${F(I.hostRate*I.users)} hosts recruited`,`${F(I.dStores)} stores × ${I.dDays} days`,`${F(I.wStores)} stores × ${I.wPerStore} classes`,`${I.events} events × ${F(I.capPerEvent)} visitors`][i];
+  const most=o.tpb.every(t=>t<=tp+1e-9),fewest=o.tpb.every(t=>t>=tp-1e-9),cheap=o.uc.every(u=>u>=uc-1e-9),dear=o.uc.every(u=>u<=uc+1e-9);
+  const y=`${F(tp,"n1")} trials per buyer${most?" (most)":fewest?" (fewest)":""}, ${F(uc,"$")} per buyer${cheap?" (cheapest)":dear?" (dearest)":""}`;
+  if(!r.opt){const o2=optimise(I),s2=o2.trialLed?o2.opt.alloc[i]/o2.trialLed:0;return`You set ${F(r.trialLed?x/r.trialLed:0,"p")}; Option 1 would give ${F(s2,"p")}. ${y}. ${x>hi+0.5?`Needs ${F(x)} buyers but capacity is ${F(hi)} (${cap}), so it is not deliverable.`:"Deliverable within capacity."}`}
+  if(x>=hi*0.99-0.5)return`${y}. Filled to capacity: ${F(hi)} buyers (${cap})${x<hi-0.5?`, less ${F(hi-x)} kept for another activity's minimum`:""}. More would need more ${["hosts","stores or days","stores or classes","events"][i]}.`;
+  if(x<=lo+0.5)return`${y}. Kept at the ${F(I.minScale,"p")} minimum (${F(lo)} buyers) for its brand role and so results can be measured; the others give more trials for the money.`;
+  return`${y}. Takes the remaining ${F(x)} buyers (of ${F(hi)} possible) once higher-yield activities are full${o.binding==="budget"?"; budget A stops it going higher":""}.`;
+}
+function mixStatus(i){const r=R,o=r.opt;if(!o)return"set by you";const x=r.actBuyers[i];return x>=o.caps[i]*0.99-0.5?"full capacity":x<=o.floors[i]+0.5?"at the minimum":"takes the remainder"}
+function openMix(){
+  show(()=>{const r=R,o=r.opt,sh=r.actBuyers.map(b=>r.trialLed?b/r.trialLed:0);
+    return head("Why this activity mix?",sh.map(x=>F(x,"p")).join(" · "),"of trial-led buyers")+`<div class="fig pie" id="mixPie" style="height:300px"><svg></svg></div>
+    <ul class="mixl">${[0,1,2,3].map(i=>`<li style="--c:${COL[i]}"><b>${esc(ACT_NAMES[i])} · ${F(sh[i],"p")} <em>${mixStatus(i)}</em></b><span>${esc(shareWhy(i))}</span></li>`).join("")}</ul>
+    <h4>The logic</h4><ol class="mixo"><li><b>Goal:</b> the most hands-on trials, the campaign's primary objective.</li><li><b>Rules:</b> buyers add up to ${F(r.trialLed)}; each activity between ${F(S.I.minScale,"p")} of capacity and full capacity; cost within budget A.</li><li><b>Solved together</b> (linear programme), not one activity after another.</li>${o?`<li><b>Result:</b> ${F(r.trials)} trials for ${F(r.total,"$M")}; the cheapest mix would give ${F(o.minCost.trials)} trials for ${F(o.minCost.total,"$M")}.</li>`:`<li><b>Option 2:</b> you set the shares; each line compares yours with Option 1.</li>`}</ol>`});
+  requestAnimationFrame(()=>pie("mixPie",[0,1,2,3].map(i=>[ACT_NAMES[i].split(" · ")[1],R.actBuyers[i],COL[i],0,F(R.actBuyers[i]),`data-act="${i}"`]),["Trial-led buyers",F(R.trialLed)]));
+}
+function openAct(i){
+  show(()=>{const a=AK[i],al=S.mode==="auto"?["s"+a,"alloc"+a,"floor"+a,"cap"+a,"uc"+a]:["s"+a],r=R;
+    return head(ACT_NAMES[i],F(r.actTrials[i]),"trials")+`<div class="whyb" style="--c:${COL[i]}"><b>Why ${F(r.trialLed?r.actBuyers[i]/r.trialLed:0,"p")} of trial-led buyers?</b><p>${esc(shareWhy(i))}</p><button type="button" class="mixb" data-mix>See the whole mix ›</button></div><p class="note">${F(r.actBuyers[i])} new buyers · direct cost ${F(r.actCost[i],"$")} · ${esc(statusOf(r,S.I,i)[1])}</p><h4>Allocation</h4>${al.map(trow).join("")}<h4>Funnel</h4>${AF[i].map(trow).join("")}<h4>Costing</h4><p class="sub">Variable cost</p>${AV[i].map(trow).join("")}${trow("var"+a)}<p class="sub">Fixed cost</p>${AFX[i].length?AFX[i].map(trow).join(""):'<p class="note">None: nothing in this activity is paid regardless of volume.</p>'}${trow("fix"+a)}<p class="sub">Total</p>${trow("cost"+a)}${AMED[i].length?`<p class="note">Paid recruitment media for this activity sits in shared paid media (variable):</p>${AMED[i].map(trow).join("")}`:""}`});
+}
+function openYear(y){
+  show(()=>{const r=R,cum=y?r.clvYears[y-1]:r.machineGP,v=cum*r.buyers;
+    return head(y?`Year ${y}: value vs cost`:"At purchase (Q4): value vs cost",F(v-r.total,"$M"),"net")+`<div class="fxl">= value per buyer <span class="ref"><b>${esc(F(cum,"$2"))}</b></span> × <span class="ref"><span>new buyers</span><b>${esc(F(r.buyers))}</b></span> − <span class="ref"><span>campaign cost</span><b>${esc(F(r.total,"$"))}</b></span></div><p class="note">Value per buyer = machine gross profit at purchase${y?` + Σ (year 1 … ${y}) recurring gross profit × retention^(year − 1) ÷ (1 + discount)^year`:""}. ${v>=r.total?"The cohort has paid back the campaign by this point.":`Still ${F(r.total-v,"$M")} short of the campaign cost.`}</p>${["machineGP","recGP","@retention","@discount","buyers","total"].map(trow).join("")}`});
+}
+function openRisk(){
+  show(()=>{const{c,lvl,ko}=assess(R,S.I);
+    return`<h3 id="mdT">Feasibility risk: ${lvl}</h3><p style="font-size:17px">${esc(takeaway(R,S.I,lvl,ko,c))}</p><p class="note">Critical if any deal-breaker fails: budget above 55% of estimated US Q4 advertising, a buyer gap above 15% of target or scale beyond Michaels' store count (or 3× plan), CLV/CAC below 1.0×, growth beyond Cricut's +2.84% record. High if any other test is red. Otherwise the ambers add up: 3 or more is Moderate.</p><ul class="checks" style="grid-template-columns:minmax(0,1fr)">${c.map(x=>`<li><span class="dot ${x.l}"></span><span><b>${x.ko?"Deal-breaker · ":""}${esc(x.t)}</b>${esc(x.x)}</span></li>`).join("")}</ul>`});
+}
+
+/* ---------- hover summary that follows the pointer ---------- */
+const tip=document.createElement("div");tip.id="tip";tip.hidden=true;document.body.append(tip);let tipEl=null;
+function tipHide(){tip.hidden=true;tipEl=null}
+function tipHtml(el){
+  if(el.dataset.tip){const L=el.dataset.tip.split("\n");return`<b>${esc(L[0])}</b>${L.slice(1).map(l=>`<div>${esc(l)}</div>`).join("")}<div class="th">Click for details</div>`}
+  if(el.dataset.act){const i=+el.dataset.act,r=R,a=AK[i];return`<b>${esc(ACT_NAMES[i])}</b><div class="tv">${F(r.actTrials[i])} trials</div><div>${F(r.actBuyers[i])} new buyers (${F(r.actBuyers[i]/r.buyers,"p")} of all)</div><div>Direct cost ${F(r.actCost[i],"$")}: variable ${F(V("var"+a),"$")} · fixed ${F(V("fix"+a),"$")}</div><div>Cost per new buyer ${F(r.actBuyers[i]?r.actCost[i]/r.actBuyers[i]:0,"$2")}</div><div class="th">Click for funnel and costing</div>`}
+  const k=el.dataset.x,v=F(V(k),fmtOf(k)),u=(k[0]==="@"?SPECX[k.slice(1)][2]:KU[k]||"").replace(/^%$/,"");
+  if(k[0]==="@"){const c=SRC[k.slice(1)]||["Planning assumption",""],e=c[1]?EV[c[1].split(",")[0]]:null;const id=k.slice(1),wo=whyOf(id),rn=wo.rn,w=wo.t+": "+wo.txt.split(/(?<=[.!?])\s+(?=[A-Z0-9$€£+−-])/)[0];return`<b>${esc(lab(k))}</b><div class="tv">${esc(v)} <small>${esc(u)}</small></div><div>${esc(c[0])}${e?` · ${esc(e[3])}`:""}</div><div class="tf">${esc(w.length>260?w.slice(0,257)+"…":w)}</div>${rn?`<div class="tr2 ${rn[0]}">${esc(rn[1])}</div>`:""}<div class="th">Click for the full reasoning and sources</div>`}
+  let f=fxPlain(k);if(f.length>240)f=f.slice(0,237)+"…";
+  return`<b>${esc(lab(k))}</b><div class="tv">${esc(v)} <small>${esc(u)}</small></div>${KEYWHY[k]?`<div class="tw2">${esc(KEYWHY[k]())}</div>`:""}<div class="tf">= ${esc(f)}</div><div class="th">${el.dataset.sg!=null?"Click to show or hide this group; + on each line opens it down to the source":el.dataset.tg?"Click + to open it down to the source":"Click to break it down"}</div>`}
+document.addEventListener("pointermove",e=>{
+  if(e.pointerType!=="mouse"||MD){if(!tip.hidden)tipHide();return}
+  const el=e.target.closest("[data-tip],[data-x],[data-act]");
+  if(!el||!R){if(!tip.hidden)tipHide();return}
+  if(el!==tipEl){tipEl=el;tip.innerHTML=tipHtml(el);tip.hidden=false}
+  const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+16,y=e.clientY+18;
+  if(x+w>innerWidth-8)x=e.clientX-w-12;if(y+h>innerHeight-8)y=e.clientY-h-12;
+  tip.style.left=Math.max(8,x)+"px";tip.style.top=Math.max(8,y)+"px"});
+addEventListener("scroll",tipHide,{passive:true});
+
+/* ---------- charts ---------- */
+function drawBE(){
+  const fig=$("beFig"),s=$("beSvg");if(!R||!fig.clientWidth)return;
+  const W=fig.clientWidth,H=fig.clientHeight,r=R,I=S.I,n=10,yrs=[r.machineGP,...r.clvYears].map(v=>v*r.buyers);
+  const m={l:62,r:16,t:22,b:40},max=Math.max(r.total,yrs[n])*1.1,min=0;
+  const X=y=>m.l+(W-m.l-m.r)*y/n,Y=v=>H-m.b-(H-m.t-m.b)*(v-min)/(max-min);
+  let be=null;for(let y=0;y<n;y++){if(yrs[y]<r.total&&yrs[y+1]>=r.total){be=y+(r.total-yrs[y])/(yrs[y+1]-yrs[y]);break}}if(yrs[0]>=r.total)be=0;
+  const pts=yrs.map((v,y)=>`${X(y).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
+  const ticks=[0,.25,.5,.75,1].map(t=>max*t);
+  const hz=Math.round(I.horizon);
+  let h=ticks.map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${F(v,"$M")}</text>`).join("");
+  h+=[...Array(n+1).keys()].filter(y=>W>=520||y%2===0).map(y=>`<text x="${X(y)}" y="${H-m.b+18}" text-anchor="middle" font-size="12" fill="var(--mute)">${y===0?"Q4":"Yr "+y}</text>`).join("");
+  h+=`<polygon points="${X(0)},${Y(r.total)} ${pts} ${X(n)},${Y(r.total)}" fill="var(--green)" opacity=".10"/>`;
+  h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(r.total)}" y2="${Y(r.total)}" stroke="var(--berry)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="${W-m.r}" y="${Y(r.total)-8}" text-anchor="end" font-size="13" font-weight="600" fill="var(--berry)">Campaign cost ${F(r.total,"$M")}</text>`;
+  h+=`<line x1="${X(hz)}" x2="${X(hz)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--mute)" stroke-dasharray="3 4"/><text x="${X(hz)+6}" y="${m.t+12}" font-size="12" fill="var(--mute)">${hz}-yr CLV horizon</text>`;
+  h+=`<polyline points="${pts}" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linejoin="round"/>`+yrs.map((v,y)=>`<circle cx="${X(y)}" cy="${Y(v)}" r="${y===hz?5:3}" fill="var(--green)"/>`).join("");
+  h+=`<text x="${X(Math.min(n,hz))-6}" y="${Y(yrs[hz])-12}" text-anchor="end" font-size="13" font-weight="700" fill="var(--green)">Net ${F(yrs[hz]-r.total,"$M")} by year ${hz}</text>`;
+  if(be!=null){const bx=X(be),by=Y(r.total);h+=`<circle cx="${bx}" cy="${by}" r="8" fill="var(--gold)" stroke="var(--bg)" stroke-width="3"/><text x="${bx+12}" y="${by+22}" font-size="14" font-weight="700" fill="var(--ink)">Break-even ≈ ${be===0?"at purchase":"year "+be.toFixed(1)}</text>`}
+  const cw=(W-m.l-m.r)/n;
+  h+=yrs.map((v,y)=>`<rect class="hv" x="${Math.max(m.l-cw/2,X(y)-cw/2)}" y="${m.t}" width="${cw}" height="${H-m.t-m.b}" data-year="${y}" data-tip="${esc(`${y===0?"At purchase (Q4 2026)":"Year "+y}\nCohort value ${F(v,"$M")} (${F(v/r.buyers,"$2")} per buyer × ${F(r.buyers)})\nCampaign cost ${F(r.total,"$M")}\nNet ${F(v-r.total,"$M")}${v>=r.total?" · paid back":""}`)}"/>`).join("");
+  s.innerHTML=`<style>text{paint-order:stroke;stroke:var(--bg);stroke-width:4px}</style>`+h;
+  $("beNote").innerHTML=`<p class="lgk"><span><i class="sw2" style="background:var(--green)"></i>Value of the ${F(r.buyers)} buyers, cumulative</span><span><i class="sw2 dash"></i>Campaign cost ${F(r.total,"$M")}</span><span><i class="sw2 dot"></i>Break-even</span><span><i class="sw2 vl2"></i>${hz}-year CLV horizon</span></p><p><b>Reading it:</b> pays back ${be==null?"after year 10":be===0?"at purchase":"in year "+Math.ceil(be)}; ${F(r.breakEvenBuyers)} buyers would be enough to break even over ${hz} years.</p><p class="sm">Value = machine margin at purchase + subscription & materials margin each year (${F(I.retention,"p")} retention, ${F(I.discount,"p")} discount). Hover a year for its numbers.</p>`;
+}
+function pie(id,parts,center){
+  const fig=$(id),s=fig.querySelector("svg");if(!fig.clientWidth)return;
+  const W=fig.clientWidth,H=fig.clientHeight,tot=parts.reduce((t,p)=>t+p[1],0)||1,cx=W/2,cy=H/2,Rr=Math.max(50,Math.min(H/2-36,W/2-128)),ri=Rr*.58;
+  let a0=-Math.PI/2,h="";const labs=[];
+  parts.forEach(p=>{const a1=a0+p[1]/tot*2*Math.PI,lg=a1-a0>Math.PI?1:0,pt=(a,r)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
+    if(p[1]>0){const[x0,y0]=pt(a0,Rr),[x1,y1]=pt(a1,Rr),[x2,y2]=pt(a1,ri),[x3,y3]=pt(a0,ri);
+      const at=p[5]?` class="sl" tabindex="0" role="button" aria-label="${esc(p[0])}: ${esc(p[4])}" ${p[5]}`:"";
+      h+=p[1]>=tot-1e-9?`<circle cx="${cx}" cy="${cy}" r="${(Rr+ri)/2}" fill="none" stroke="${p[2]}" stroke-width="${Rr-ri}"${at}/>`:`<path d="M${x0} ${y0}A${Rr} ${Rr} 0 ${lg} 1 ${x1} ${y1}L${x2} ${y2}A${ri} ${ri} 0 ${lg} 0 ${x3} ${y3}Z" fill="${p[2]}" stroke="var(--bg)" stroke-width="2"${p[3]?` stroke-dasharray="4 3"`:""}${at}/>`;
+      const am=(a0+a1)/2,[ax,ay]=pt(am,Rr+4);labs.push({ax,ay,side:Math.cos(am)>=0?1:-1,y:cy+(Rr+22)*Math.sin(am),p})}
+    a0=a1});
+  [1,-1].forEach(sd=>{const L=labs.filter(l=>l.side===sd).sort((a,b)=>a.y-b.y);for(let i=1;i<L.length;i++)L[i].y=Math.max(L[i].y,L[i-1].y+34);const over=L.length?L[L.length-1].y-(H-14):0;if(over>0)L.forEach(l=>l.y-=over);for(let i=L.length-2;i>=0;i--)L[i].y=Math.min(L[i].y,L[i+1].y-34);
+    L.forEach(l=>{const lx=cx+sd*(Rr+18),tx=cx+sd*(Rr+24),an=sd>0?"start":"end";h+=`<polyline points="${l.ax},${l.ay} ${lx},${l.y} ${tx-sd*2},${l.y}" fill="none" stroke="var(--mute)"/><text x="${tx}" y="${l.y-3}" text-anchor="${an}" font-size="13" font-weight="600" fill="var(--ink)">${esc(l.p[0])}</text><text x="${tx}" y="${l.y+13}" text-anchor="${an}" font-size="13" fill="var(--mute)">${esc(l.p[4])} · ${F(l.p[1]/tot,"p")}</text>`})});
+  h+=`<text x="${cx}" y="${cy-4}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(center[0])}</text><text x="${cx}" y="${cy+18}" text-anchor="middle" font-size="20" font-weight="700" fill="var(--ink)" font-family="Outfit,sans-serif">${esc(center[1])}</text>`;
+  s.innerHTML=`<style>text{paint-order:stroke;stroke:var(--bg);stroke-width:4px}</style>`+h;
+}
+function drawPies(){
+  if(!R)return;const r=R,I=S.I,nm=["Community","Demos","Workshops","Events"];
+  pie("pieB",[["Spillover",r.spill,SPILL,0,F(r.spill),'data-x="spill"'],...nm.map((n,i)=>[n,r.actBuyers[i],COL[i],0,F(r.actBuyers[i]),`data-act="${i}"`])],["New buyers",F(r.buyers)]);
+  const sh=V("sharedCost"),left=I.envelope-r.total;
+  pie("pieC",[...nm.map((n,i)=>[n,r.actCost[i],COL[i],0,F(r.actCost[i],"$M"),`data-act="${i}"`]),["Shared & media",sh,"#5b6e66",0,F(sh,"$M"),'data-x="sharedCost"'],...(left>0?[["Unallocated",left,"var(--line)",1,F(left,"$M"),'data-x="remaining"']]:[])],left>=0?[`Budget A`,F(I.envelope,"$M")]:[`Over A by ${F(-left/I.envelope,"p")}`,F(r.total,"$M")]);
+}
+function drawScale(){
+  const fig=$("gScale"),s=fig.querySelector("svg");if(!R||!fig.clientWidth)return;
+  const W=fig.clientWidth,H=fig.clientHeight,mx=.032,m={l:16,r:16},X=g=>m.l+(W-m.l-m.r)*Math.min(g,mx)/mx,P=Q4_2022,y0=58,bh=22;
+  const bands=[[0,BEST,"Organic","#9aa8a2"],[BEST,.36*P,"Achievable","#1b8a63"],[.36*P,.55*P,"Stretch","#d9a521"],[.55*P,P,"Aggressive","#e07a3a"],[P,mx,"Beyond record","#b5223a"]].map((b,i)=>[...b,i<4]);
+  let h=bands.map(b=>`<rect x="${X(b[0])}" y="${y0}" width="${X(b[1])-X(b[0])}" height="${bh}" fill="${b[3]}" opacity=".85" data-tip="${esc(`${b[2]} band\n${F(b[0],"p2")} to ${b[4]?F(b[1],"p2"):"above"} quarter-on-quarter growth\n${F(b[0]/P,"p")}–${b[4]?F(b[1]/P,"p"):"…"} of the 2022 peak`)}" style="cursor:help"/>${X(b[1])-X(b[0])>64?`<text x="${(X(b[0])+X(b[1]))/2}" y="${y0+bh+16}" text-anchor="middle" font-size="12" fill="var(--mute)">${b[2]}</text>`:""}`).join("");
+  h+=[0,.01,.02,.03].map(g=>`<text x="${X(g)}" y="${y0+bh+32}" text-anchor="middle" font-size="11" fill="var(--mute)">${F(g,"p1")}</text>`).join("");
+  h+=`<line x1="${X(P)}" x2="${X(P)}" y1="${y0-6}" y2="${y0+bh+6}" stroke="var(--ink)" stroke-width="3"/><text x="${X(P)}" y="${y0+bh+48}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">2022 peak +2.84%</text>`;
+  const sc=SCN||[];const pins=sc.map((x,i)=>[x.I.growth,["Break-even","Scenario 2","Scenario 3"][i]]);
+  pins.sort((a,b)=>a[0]-b[0]);let lastX=-99,row=0;
+  pins.forEach(p=>{const x=X(p[0]);row=x-lastX<90?1-row:0;lastX=x;const ty=row?14:34;h+=`<line x1="${x}" x2="${x}" y1="${ty+4}" y2="${y0+bh}" stroke="var(--ink)" stroke-width="2"/><circle cx="${x}" cy="${y0+bh/2}" r="9" fill="var(--bg)" stroke="var(--ink)" stroke-width="2.5" data-tip="${esc(`${p[1]}: ${F(p[0],"p2")} growth\n${F(p[0]/P,"p")} of the +2.84% 2022 peak · ${growthBand(p[0]).name}`)}" style="cursor:help"/><text x="${x}" y="${ty}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">${p[1]} ${F(p[0],"p2")}</text>`});
+  s.innerHTML=`<style>text{paint-order:stroke;stroke:var(--bg);stroke-width:4px}</style>`+h;
+}
+let drawAll=()=>{drawBE();drawPies();drawScale();SHC.forEach(f=>f())};
+const roFig=new ResizeObserver(()=>drawAll());["beFig","pieB","pieC","gScale"].forEach(id=>roFig.observe($(id)));
+
+/* ---------- overview ---------- */
+function renderOverview(){
+  const r=R,I=S.I,{lvl}=assess(r,I);
+  const rc={Low:"var(--g)",Moderate:"var(--a)",High:"var(--r)",Critical:"#6e0e1d"}[lvl];$("riskBox").style.background=rc;$("riskLvl").textContent=lvl==="Critical"?"Critical · not feasible":lvl;
+  $("k_trials").textContent=F(r.trials);$("k_buyers").textContent=F(r.buyers);$("k_rev").textContent=F(r.incRev,"$M");
+  $("k_tmix").innerHTML=r.actTrials.map((t,i)=>`<i style="width:${t/r.trials*100}%;background:${COL[i]}" title="${esc(ACT_NAMES[i])}"></i>`).join("");
+  const lv={gapPct:budgetLevel(r.gapPct),adShare:spendBand(V("adShare")).l,ratioBU:econLevel(r.ratioBU),payback:r.payback===0||r.payback<=2?"g":r.payback<=4?"a":"r",lifetimeLessCost:r.lifetimeLessCost>=0?"g":"r"};
+  const B=(k,l,c,dot)=>`<div class="br${c?" "+c:""}"><span>${dot?`<i class="bd" style="background:${dot}"></i>`:""}${l||esc(lab(k))}</span><button type="button" data-x="${k}"${lv[k]?` class="pill ${lv[k]}"`:""}>${esc(F(V(k),fmtOf(k)))}</button></div>`;
+  const mxB=Math.max(I.envelope,r.total),vc=V("varCost"),fc=V("fixCost"),oh=V("overhead"),w=v=>F(v/mxB*100,"n1")+"%";
+  $("bt").innerHTML=`<div class="bcard"><h4>Budget</h4>${B("@envelope","Expected budget (A)","a0")}
+    <div class="bbar" role="img" aria-label="Variable ${F(vc,"$M")}, fixed ${F(fc,"$M")}, management ${F(oh,"$M")} against budget A ${F(I.envelope,"$M")}"><i style="width:${w(vc)};background:#2fae7f" data-x="varCost"></i><i style="width:${w(fc)};background:#d9a521" data-x="fixCost"></i><i style="width:${w(oh)};background:#6f8fd6" data-x="overhead"></i><b class="bmark" style="left:${w(I.envelope)}" title="Budget A"></b></div>
+    ${B("varCost","Variable cost","","#2fae7f")}${B("fixCost","Fixed cost","","#d9a521")}${B("overhead","Management & contingency","","#6f8fd6")}${B("total","Bottom-up cost","big")}${B("gapPct","Gap vs A")}${B("adShare","Share of est. US Q4 advertising")}${B("cacBU")}</div>
+    <div class="bcard lv"><h4>Lifetime value</h4>${B("clv",`Discounted CLV (${Math.round(I.horizon)} yrs)`,"big")}${B("ratioBU")}${B("payback")}${B("breakEvenBuyers")}${B("lifetimeLessCost")}${B("gpLessCost","Q4 gross profit less cost")}</div>`;
+  const PL=(sg,k,l,sub,c)=>{const v=V(k),neg=sg==="−"||c==="note";return`<div class="pr${c?" "+c:""}${c==="res"?(v<0?" neg":" pos"):""}"><b class="sg2">${sg}</b><span>${l}${sub?`<small>${sub}</small>`:""}</span><button type="button" data-x="${k}">${neg?"−":""}${esc(F(Math.abs(v)*(neg?1:Math.sign(v)||1),"$"))}</button></div>`};
+  const n=(k,l,cls)=>`<div class="tnode ${cls||""}"><small>${l}</small><button type="button" data-x="${k}">${esc(F(V(k),fmtOf(k)))}</button></div>`;
+  const mx=i=>Math.max(...STG[i].map(s=>V(s[0])||1));
+  $("tower").innerHTML=`<div class="tw">${n("@envelope","Budget A","in")}${n("@growth","Growth B (QoQ)","in")}${n("@users","US active users, Q3","in")}</div><div class="vl"></div>
+  <div class="tw">${n("target","New active users needed","main")}</div><div class="vl"></div>
+  <div class="tw">${n("spill",`Spillover buyers (${F(I.spill,"p")})`)}${n("trialLed",`Trial-led buyers (${F(1-I.spill,"p")})`,"tl")}</div><div class="vl"></div><div class="hl"></div><div style="height:30px"></div>
+  <div class="acts">${ACT_NAMES.map((nm,i)=>`<div class="actc" style="--c:${COL[i]}"><button type="button" class="acth" data-act="${i}"><b>${esc(nm)}</b><span class="shr"><b class="pc">${F(r.trialLed?r.actBuyers[i]/r.trialLed:0,"p")}</b> of trial-led buyers · why &amp; details ›</span></button><div class="stg sh"><span>Stage</span><span>Volume</span><span>Unit</span></div>${STG[i].map(([k,l,u])=>{const v=V(k),w=8+92*Math.log10(Math.max(v,1))/Math.log10(mx(i)+1);return`<div class="stg${l==="Trials"?" trial":""}"><span>${l}</span><button type="button" data-x="${k}">${esc(F(v))}</button><em>${u}</em><i style="width:${w}%"></i></div>`}).join("")}<div class="acost"><span>Variable cost</span><button type="button" data-x="var${AK[i]}">${esc(F(V("var"+AK[i]),"$"))}</button><em>USD</em><span>Fixed cost</span><button type="button" data-x="fix${AK[i]}">${esc(F(V("fix"+AK[i]),"$"))}</button><em>USD</em><span class="dt">Direct cost</span><button type="button" class="dt" data-x="cost${AK[i]}">${esc(F(r.actCost[i],"$"))}</button><em class="dt">USD</em><span class="rv">Q4 revenue</span><button type="button" class="rv" data-x="rev${AK[i]}">${esc(F(V("rev"+AK[i]),"$"))}</button><em class="rv">USD</em></div></div>`).join("")}</div>
+  <div class="vl"></div><div class="tw">${n("trials","Total hands-on trials","main")}${n("buyers","Total new buyers")}</div><div class="vl"></div>
+  <div class="pl"><h4>Campaign P&amp;L: Q4 2026, then lifetime payback</h4>
+  ${PL("+","incRev","Incremental Q4 revenue","four activities + spillover buyers")}${PL("−","cogs","Cost of goods sold","machines at 26% margin, platform at 89%")}${PL("=","incGP","Q4 gross profit","","sub")}
+  ${PL("−","actDirect","Four activities' direct cost","community, demos, workshops, events")}${PL("−","sharedFixed","Shared fixed cost","Laufey · creative · PR · amplification · onboarding")}${PL("−","sharedVar","Shared variable cost","recruitment media · first-project support")}${PL("−","overhead","Management & contingency")}${PL("","total","Total bottom-up cost","sum of the four cost lines","note")}
+  ${PL("=","gpLessCost","Q4 profit (loss)","","res")}${PL("+","futureGP","Future gross profit from these buyers",`subscriptions & materials, years 1–${Math.round(I.horizon)}, discounted`)}${PL("=","lifetimeLessCost","Lifetime net value","","res")}</div>`;
+  drawBE();drawPies();
+}
+
+/* ---------- detailed model: groups with the total in the header, (+) lines, a chart on the right ---------- */
+const PAL=["#1b8a63","#b5223a","#2f6fb5","#d9a521","#5b6e66","#8a5bb5","#e07a3a","#3aa3a0","#9aa8a2"];
+let SHC=[];
+// [title, header key, header unit, line keys, chart title, chart spec]
+function groupsFor(sh){
+  const r=R,I=S.I,act=(i,v)=>[ACT_NAMES[i].split(" · ")[1],v,COL[i],`data-act="${i}"`],ks=(L)=>L.map((k,i)=>[lab(k),V(k),PAL[i%PAL.length],`data-x="${k}"`,fmtOf(k)]);
+  const funnel=i=>["bars",STG[i].map(([k,l,u],j)=>[`${l} (${u})`,V(k),COL[i],`data-x="${k}"`,"n"]),{log:1}];
+  if(sh==="funnel")return[
+    ...(r.opt?[["Option 1 · simultaneous allocation (most trials within A)","trialLed","buyers",[...AK.flatMap(a=>["tpb"+a,"uc"+a,"floor"+a,"cap"+a,"alloc"+a]),...(r.aff?["affG"]:[])],"Allocated buyers vs planned capacity (pale)",["bars",AK.map((a,i)=>[ACT_NAMES[i].split(" · ")[1],V("alloc"+a),COL[i],`data-act="${i}"`,"n",V("cap"+a)])]]]:[]),
+    ["Target & spillover","reqBuyers","buyers",["target","reqBuyers","spill","trialLed"],"Required buyers by route",["pie",[["Spillover",r.spill,SPILL,`data-x="spill"`],["Trial-led",r.trialLed,"#1b8a63",`data-x="trialLed"`]],["Required buyers",F(r.reqBuyers)]]],
+    ["A / Community and peer-led","trialsA","trials",["buyersA","trialsA","inv","sessions","activated","recruited","impliedHostRate"],"Funnel volume by stage (log scale)",funnel(0)],
+    ["B3 / Michaels in-store demo","trials3","trials",["buyers3","trials3","gross3","part","dInv","visits","storeDays","stores3","partPerDay"],"Funnel volume by stage (log scale)",funnel(1)],
+    ["B4 / Michaels workshops","trials4","trials",["buyers4","trials4","gross4","att4","perWs","ws","stores4","reg4","clicks4","impr4"],"Funnel volume by stage (log scale)",funnel(2)],
+    ["B5 / Special events","trials5","trials",["buyers5Target","reqAtt5","nEvents","perEvent","reg5","clicks5","impr5","gross5","trials5","buyers5"],"Funnel volume by stage (log scale)",funnel(3)],
+    ["Consolidated acquisition","trials","trials",["trials","buyers","shortfall","netChange","projGrowth","trialImpr","totalImpr"],"Hands-on trials by activity",["pie",r.actTrials.map((t,i)=>act(i,t)),["Trials",F(r.trials)]]]];
+  if(sh==="budget"){const pk=(L,c)=>["pie",ks(L).map(x=>[x[0].replace(/ – .*/,""),x[1],x[2],x[3]]),c];return[
+    ["A / Community and peer-led","costA","",["kits","ship","incent","recruit"],"Cost mix",pk(["kits","ship","incent","recruit"],["Stage A",F(r.costA,"$M")])],
+    ["B3 / In-store demo","cost3","",["staff3","mat3","posm3"],"Cost mix",pk(["staff3","mat3","posm3"],["B3",F(r.cost3,"$M")])],
+    ["B4 / Card-making workshops","cost4","",["instr","mat4","tools4"],"Cost mix",pk(["instr","mat4","tools4"],["B4",F(r.cost4,"$M")])],
+    ["B5 / Special events","cost5","",["venue","stageAV","furn","logis","mgmt","evStaffCost","mat5","poolCost"],"Cost mix",pk(["venue","stageAV","furn","logis","mgmt","evStaffCost","mat5","poolCost"],["B5",F(r.cost5,"$M")])],
+    ["C / First-project success","costC","",["starterCost","consult","returns","onboard"],"Cost mix",pk(["starterCost","consult","returns","onboard"],["Stage C",F(r.costC,"$M")])],
+    ["Shared campaign costs","sharedDirect","",["media4","media5","ampl","@laufey","@creative","@pr"],"Cost mix",pk(["media4","media5","ampl","@laufey","@creative","@pr"],["Shared",F(V("sharedDirect"),"$M")])],
+    ["Direct cost by behaviour","direct","",["varCost","fixCost"],"Variable vs fixed",["pie",[["Variable",V("varCost"),"#1b8a63",`data-x="varCost"`],["Fixed",V("fixCost"),"#d9a521",`data-x="fixCost"`]],["Direct cost",F(r.direct,"$M")]]],
+    ["Total campaign investment","total","",["direct","centralCost","contCost","total","@envelope","remaining"],"Where budget A goes",["pie",[["Direct cost",r.direct,"#1b8a63",`data-x="direct"`],["Management",r.centralCost,"#2f6fb5",`data-x="centralCost"`],["Contingency",r.contCost,"#d9a521",`data-x="contCost"`],...(r.remaining>0?[["Unallocated",r.remaining,"var(--line)",`data-x="remaining"`]]:[])],r.remaining>=0?["Budget A",F(I.envelope,"$M")]:["Over A",F(-r.remaining,"$M")]]]]}
+  return[
+    ["Q4 revenue and advertising","incRev","",["buyers","machineRevTot","platRev","matRev","incRev","totalQ4Rev","incGP","incAd","q4Ad","envToAd","revToCost","gpLessCost"],"Q4 revenue and profit vs campaign cost",["bars",ks(["machineRevTot","platRev","incRev","incGP","total"])]],
+    ["Gross-profit CLV inputs and unit economics","cacBU","",["machineGP","recGP","firstYearGP","cacEnv","cacBU"],"Gross profit per buyer vs CAC",["bars",ks(["machineGP","recGP","firstYearGP","cacEnv","cacBU"])]],
+    ["Discounted CLV by year","clv","",[...Array(10)].map((_,y)=>"clvY"+(y+1)),"Cumulative CLV per buyer vs CAC (line)",["bars",[...Array(10)].map((_,y)=>[`Year ${y+1}`,r.clvYears[y],y+1===Math.round(I.horizon)?"#1b8a63":"#9fc9b6",`data-x="clvY${y+1}"`,"$2"]),{ref:[r.cacBU,"CAC "+F(r.cacBU,"$2")]}]],
+    ["Lifetime value, break-even and evaluation","lifetimeLessCost","",["clv","ratioEnv","ratioBU","payback","breakEvenBuyers","cohortValue","lifetimeLessCost"],"Cohort value vs campaign cost",["bars",ks(["cohortValue","total","lifetimeLessCost"])]]];
+}
+function bars(id,items,o={}){
+  const fig=$(id);if(!fig||!fig.clientWidth)return;const W=fig.clientWidth,n=items.length,rh=(fig.clientHeight-(o.ref?26:8))/n,top=o.ref?24:4;
+  const lw=Math.min(210,W*.42),mc=Math.floor((lw-10)/6.4),vw=W<420?78:96,bw=W-lw-vw-8,mx=Math.max(...items.map(x=>Math.max(Math.abs(x[1]),x[5]||0)),o.ref?o.ref[0]:0)||1;
+  const sc=v=>o.log?Math.log10(Math.abs(v)+1)/Math.log10(mx+1):Math.abs(v)/mx;
+  let h=items.map((x,i)=>{const y=top+i*rh,bh=Math.min(22,rh*.62),by=y+(rh-bh)/2,neg=x[1]<0;
+    return`<g class="sl" tabindex="0" role="button" aria-label="${esc(x[0])}: ${esc(F(x[1],x[4]))}" ${x[3]}><rect x="0" y="${y}" width="${W}" height="${rh}" fill="transparent"/>${x[5]?`<rect x="${lw}" y="${by}" width="${bw*sc(x[5])}" height="${bh}" rx="4" fill="${x[2]}" opacity=".22"/>`:""}<rect x="${lw}" y="${by}" width="${Math.max(2,bw*sc(x[1]))}" height="${bh}" rx="4" fill="${neg?"var(--berry)":x[2]}"/><text x="${lw-8}" y="${by+bh/2+4}" text-anchor="end" font-size="12" fill="var(--ink)">${esc(x[0].length>mc?x[0].slice(0,mc-1)+"…":x[0])}</text><text x="${W-2}" y="${by+bh/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="${neg?"var(--berry)":"var(--ink)"}">${esc(F(x[1],x[4]))}</text></g>`}).join("");
+  if(o.ref){const x=lw+bw*sc(o.ref[0]);h+=`<line x1="${x}" x2="${x}" y1="14" y2="${fig.clientHeight}" stroke="var(--berry)" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/><text x="${x}" y="11" text-anchor="middle" font-size="12" font-weight="700" fill="var(--berry)">${esc(o.ref[1])}</text>`}
+  fig.querySelector("svg").innerHTML=`<style>text{paint-order:stroke;stroke:var(--bg);stroke-width:3px}</style>`+h;
+}
+function renderGroups(sh){
+  const G=groupsFor(sh);SHC=[];
+  $("sheetG").innerHTML=G.map(([t,tk,tu,L,ct,ch],n)=>{const H=ch[0]==="pie"?(innerWidth<560?Math.max(150,ch[1].length*34+8):300):Math.max(150,ch[1].length*34+(ch[2]?.ref?26:8));
+    SHC.push(()=>ch[0]==="pie"&&$("shc"+n).clientWidth<440?bars("shc"+n,ch[1].map(x=>[x[0],x[1],x[2],x[3],sh==="funnel"?"n":"$"])):ch[0]==="pie"?pie("shc"+n,ch[1].map(x=>[x[0].length>18?x[0].slice(0,17)+"…":x[0],x[1],x[2],0,sh==="funnel"?F(x[1]):F(x[1],x[1]>=1e6?"$M":"$"),x[3]]),ch[2]):bars("shc"+n,ch[1],ch[2]));
+    return`<section class="sg"><button type="button" class="sgh" data-sg data-x="${tk}" aria-expanded="true"><i aria-hidden="true">−</i><span>${esc(t)}</span><b>${esc(F(V(tk),fmtOf(tk)))}${tu?`<small> ${tu}</small>`:""}</b></button><div class="sgb"><div class="sgr">${L.map(trow).join("")}</div><div class="sgc"><p class="sgt">${esc(ct)}</p><div class="fig" id="shc${n}" style="height:${H}px"><svg aria-hidden="false"></svg></div></div></div></section>`}).join("");
+  G.forEach((_,n)=>roFig.observe($("shc"+n)));SHC.forEach(f=>f());
+}
+
+/* ---------- three scenarios: break-even growth plus two the team sets ---------- */
+let SCN=null;
+function breakEvenG(){
+  const net=g=>scenRun({...S.I,growth:g}).lifetimeLessCost;let lo=null,hi=null,prev=1e-4;
+  if(net(prev)>=0)return prev;
+  for(let g=.0005;g<=.06;g+=.0005){if(net(g)>=0){lo=prev;hi=g;break}prev=g}
+  if(hi==null)return NaN;for(let k=0;k<24;k++){const m=(lo+hi)/2;net(m)>=0?hi=m:lo=m}return hi;
+}
 function renderScenarios(){
-  const sc=runScenarios(),{best}=recommend(sc),cur=S.I.growth,mx=Math.max(2,...sc.map(x=>x.r.ratioBU));
-  const lab={g:"OK",a:"Stretch",r:"Breaks"};
-  $("scenT").innerHTML=sc.map(x=>{const r=x.r,I=x.I,isCur=Math.abs(I.growth-cur)<1e-9;return`<tr class="${x===best?"best ":""}${isCur?"cur":""}"><td class="num" style="text-align:left">${F(I.growth,"p1")}${isCur?" (yours)":""}</td><td><span class="st ${x.gb.l}">${x.gb.name}</span></td><td class="num">${F(r.target)}</td><td class="num">${F(r.total,"$M")}</td><td class="num st ${x.bud}">${x.over>0?"+":""}${F(x.over,"p")}</td><td class="num st ${x.sp.l}" title="${x.sp.name}">${F(spendShare(r.total,r),"p")}</td><td><div class="cbar"><i class="${r.ratioBU>=1.2?"t":""}" style="width:${Math.max(2,r.ratioBU/mx*100)}px"></i><span class="st ${x.econ}">${F(r.ratioBU,"x")}</span></div></td><td class="num">${r.payback===0?"0":r.payback} yrs</td><td class="st ${x.cap}">${x.dv.ko?"Breaks":{g:"OK",a:"Stretch",r:"Gap"}[x.cap]}</td><td class="st ${x===best?"g":x.ok&&x.cap!=="r"?"a":"r"}">${x===best?"Recommended":!x.ok?"Not advised":x.cap==="r"?"High risk":!x.fitsA?"Possible, over A":x.cap==="a"?"Possible, beyond plan":"Possible"}</td></tr>`}).join("");
-  if(!best){$("reco").innerHTML=`<h4>No scenario passes every test</h4><p>${sc.map(x=>`${F(x.I.growth,"p1")} ${x.fails.join(" and ")}`).map(esc).join("; ")}. Lower B, raise A, or revisit conversion and capacity inputs.</p>`;return}
-  const r=best.r,I=best.I,hi=sc.filter(x=>x.I.growth>I.growth),lo=sc.filter(x=>x.I.growth<I.growth);
-  const why=[`It adds ${F(r.target)} US active users for ${F(r.total,"$M")} (${best.over>0?F(best.over,"p")+" over":F(-best.over,"p")+" under"} A) with CLV/CAC of ${F(r.ratioBU,"x")} (break-even 1.0×) and payback in ${r.payback} years. That cost is ${F(spendShare(r.total,r),"p")} of estimated US Q4 advertising (${best.sp.name.toLowerCase()}).`,
-    best.cap==="g"?`It fits the execution footprint planned in Inputs: ${statusOf(r,I,1)[1]}; ${statusOf(r,I,2)[1]}; ${statusOf(r,I,3)[1]}.`:`It needs more scale than planned in Inputs: ${[1,2,3].map(i=>statusOf(r,I,i)[1]).join("; ")}.`,
-    `As growth it is "${best.gb.name.toLowerCase()}": ${(I.growth/BEST).toFixed(1)}× Cricut's best quarter since 2023, against a Q3→Q4 2022 record of +2.84%.`];
-  if(hi.length){const n=hi[0],rs=[];
-    if("gar".indexOf(n.sp.l)>"gar".indexOf(best.sp.l))rs.push(`it would take ${F(spendShare(n.r.total,n.r),"p")} of estimated US Q4 advertising (${n.sp.name.toLowerCase()})`);
-    if(!n.fitsA)rs.push(`it costs ${F(n.r.total,"$M")}, ${F(n.over,"p")} above A. That is inside the 5% alert tolerance, but with the contingency reserve at ${F(S.I.contingency,"p")}, a plan that spends past A has no buffer left for cost overruns`);
-    if(n.cap!=="g")rs.push(n.r.shortfall>0?`its planned capacity falls ${F(n.r.shortfall)} buyers (${F(n.r.shortfall/n.r.reqBuyers,"p")}) short, so the team would need extra stores or events beyond the plan`:`it needs more scale than planned (${n.dv.txt.replace(/^[^:]*: /,"").replace(/\. .*$/,"")})`);
-    n.fails.forEach(f=>rs.push(f));
-    why.push(rs.length?`${F(n.I.growth,"p1")} adds ${F(n.r.target-r.target)} more users and a CLV/CAC of ${F(n.r.ratioBU,"x")}, but ${rs.join("; ")}.`:`${F(n.I.growth,"p1")} also fits; it was not chosen only because ${F(I.growth,"p1")} is listed as the higher scenario.`)}
-  if(lo.length){const l=lo[lo.length-1];why.push(`${F(l.I.growth,"p1")} is safer but earns a lower CLV/CAC (${F(l.r.ratioBU,"x")}) because fixed costs are spread over fewer buyers${l.over<-.05?`, and it leaves ${F(-l.over,"p")} of A unused`:""}.`)}
-  $("reco").innerHTML=`<h4>Recommended: ${F(I.growth,"p1")} growth${Math.abs(I.growth-cur)<1e-9?" (your current B)":""}</h4>${why.map(w=>`<p>${esc(w)}</p>`).join("")}<p class="note">Rule: the highest growth whose bottom-up cost fits inside A (the 5% tolerance is for rounding alerts, not planned spend), whose activities fit the stores, hosts and events planned in Inputs (within 5%, as with the budget), whose cost stays at or below 45% of estimated US Q4 advertising, whose CLV/CAC is above break-even and which stays within Cricut's Q3→Q4 record. If none fits A and the plan, the rule relaxes in that order.</p>`;
+  const be=breakEvenG(),gs=[be,S.scen[0]/100,S.scen[1]/100];
+  SCN=gs.map(g=>{const I2={...S.I,growth:isFinite(g)?g:0};return evalScen(scenRun(I2),I2)});
+  const cand=SCN.slice(1),{best}=recommend([...cand].sort((a,b)=>a.I.growth-b.I.growth));
+  if(!$("scards").dataset.built){$("scards").dataset.built=1;$("scards").innerHTML=[0,1,2].map(i=>`<div class="sc" id="scc${i}"><h4>${["Break-even point","Scenario 2","Scenario 3"][i]}<span id="scb${i}"></span></h4><div class="bv">${i?`<label class="sr" for="sc${i-1}" style="position:absolute;left:-9999px">Scenario ${i+1} growth %</label><input id="sc${i-1}" type="number" step="0.1" min="0" data-sc="${i-1}" value="${S.scen[i-1]}"> %`:`<span id="sbe"></span>`}</div><dl id="scd${i}"></dl></div>`).join("")}
+  SCN.forEach((x,i)=>{const r=x.r,I=x.I;
+    $("scc"+i).className="sc"+(x===best?" best":"");
+    if(!i)$("sbe").textContent=isFinite(gs[0])?F(gs[0],"p2"):"not reached";
+    $("scb"+i).innerHTML=`<span class="chip" style="background:var(--${x.gb.l})">${x.gb.name}</span>`;
+    const row=(l,v,c)=>`<dt>${l}</dt><dd${c?` class="st ${c}"`:""}>${v}</dd>`;
+    $("scd"+i).innerHTML=row("Share of 2022 peak",F(I.growth/Q4_2022,"p"))+row("New active users",F(r.target))+row("Hands-on trials",F(r.trials))+row("New buyers",F(r.buyers))+row("Bottom-up cost",F(r.total,"$M"))+row("Gap vs A",(x.over>0?"+":"")+F(x.over,"p"),x.bud)+row("Share of est. Q4 ads",F(spendShare(r.total,r),"p"),x.sp.l)+row("CLV / CAC",F(r.ratioBU,"x"),x.econ)+row("Lifetime net value",F(r.lifetimeLessCost,"$M"))+row("Payback",r.payback===0?"at purchase":r.payback+" yrs")+row("Capacity",x.dv.ko?"Breaks":{g:"OK",a:"Stretch",r:"Gap"}[x.cap],x.cap)+row("Verdict",x===best?"Recommended":!x.ok?"Not advised":i===0?"Floor: no profit":x.cap==="r"?"High risk":!x.fitsA?"Possible, over A":"Possible",x===best?"g":x.ok?"a":"r");
+  });
+  drawScale();
+  const bE=SCN[0];
+  if(!best){$("reco").innerHTML=`<h4>No scenario passes every test</h4><p>${esc(SCN.slice(1).map(x=>`${F(x.I.growth,"p1")} ${x.fails.join(" and ")||"misses a test"}`).join("; "))}.</p>`;return}
+  const r=best.r,I=best.I,why=[
+    `${F(I.growth,"p2")} is ${F(I.growth/Q4_2022,"p")} of Cricut's +2.84% Q4 2022 peak, which puts it in the ${best.gb.name.toLowerCase()} band: ${best.gb.txt}.`,
+    `It delivers ${F(r.trials)} hands-on trials and ${F(r.buyers)} new buyers for ${F(r.total,"$M")} (${best.over>0?F(best.over,"p")+" over":F(-best.over,"p")+" under"} A, ${F(spendShare(r.total,r),"p")} of estimated US Q4 advertising), returning ${F(r.ratioBU,"x")} over the customer lifetime.`,
+    isFinite(gs[0])?`The break-even point is ${F(gs[0],"p2")}: below it the fixed costs (Laufey, creative, onboarding, amplification) are not recovered, so any target must sit well above it. ${F(I.growth,"p2")} clears it by ${((I.growth-gs[0])*100).toFixed(2)} percentage points.`:"No growth level up to 6% recovers the campaign's fixed costs with these inputs."];
+  SCN.slice(1).filter(x=>x!==best).forEach(x=>why.push(`${F(x.I.growth,"p2")}: ${x.fails.length?x.fails.join("; "):x.I.growth>I.growth?[!x.fitsA&&`costs ${F(x.over,"p")} more than A`,x.cap!=="g"&&x.dv.txt.split(". ")[0].toLowerCase(),x.gb.l!=="g"&&x.gb.l!==best.gb.l&&`moves into the ${x.gb.name.toLowerCase()} band`].filter(Boolean).join("; ")||"also fits, but was not the highest that passes every test":`safer, but fewer trials (${F(x.r.trials)}) and a lower lifetime return (${F(x.r.ratioBU,"x")}) because fixed costs are spread over fewer buyers`}.`));
+  $("reco").innerHTML=`<h4>Recommended: ${F(I.growth,"p2")} growth${Math.abs(I.growth-S.I.growth)<1e-9?" (your current B)":""}</h4>${why.map(w=>`<p>${esc(w)}</p>`).join("")}<p class="note">Rule: the highest target whose cost fits inside A, whose activities fit the planned stores, hosts and events (within 5%), whose cost stays at or below 45% of estimated US Q4 advertising, whose CLV/CAC is above 1.0× and which stays below the 2022 peak.</p>`;
 }
-function renderScenIn(){if($("scenIn").dataset.built)return;$("scenIn").dataset.built=1;$("scenIn").innerHTML=`<span>Scenario growth B (%):</span>`+S.scen.map((v,i)=>`<input type="number" step="0.1" min="0" id="sc${i}" data-sc="${i}" value="${v}" aria-label="Scenario ${i+1} growth">`).join("")}
-function renderGrowth(){
-  const I=S.I,r=R,gb=growthBand(I.growth),box=$("gDetail");box.style.borderLeftColor=`var(--${gb.l})`;
-  box.innerHTML=`<b>+${F(I.growth,"p2")} QoQ: ${gb.name}</b><ul>
-  <li>${(I.growth/BEST).toFixed(1)}× Cricut's best quarter since 2023 (+${F(BEST,"p2")}, Q2→Q3 2026); the three Q3→Q4 seasons before were flat (−0.05% to +0.10%).</li>
-  <li>${F(I.growth/YOY,"p")} of the whole trailing-year growth (+${F(YOY,"p2")}, Q3 2025→Q3 2026) in one quarter.</li>
-  <li>${I.growth<=Q4_2022?"Within":"Above"} the best Q3→Q4 season shown, +2.84% in 2022.</li>
-  <li>It is net growth: buyers must also offset churn. Organic change is set to ${F(I.bau)} users and realization to ${F(I.realize,"p")}.</li>
-  <li>Funding: this B needs ${F(r.total,"$M")}, ${F(spendShare(r.total,r),"p")} of estimated US Q4 advertising (${spendBand(spendShare(r.total,r)).name.toLowerCase()}).</li>
-  <li>Plan support: ${r.shortfall>0?`the funnel falls ${F(r.shortfall)} buyers short`:`the funnel delivers the ${F(r.reqBuyers)} buyers`} at CLV/CAC ${F(r.ratioBU,"x")}.</li></ul><p class="note">${gb.txt}</p>`;
-}
+
+function basisHtml(id){const w=whyOf(id);return`<b>${w.t}:</b> ${esc(w.txt)}${w.rn?` <span class="rng ${w.rn[0]}">${esc(w.rn[1])}</span>`:""}${w.base?`<br><small>${esc(w.base)}</small>`:""}${srcLinks(id)}`}
 function renderModel(){
   const sh=S.sheet,names={inputs:"Inputs",funnel:"Funnel",budget:"Budget",fin:"Financials & CLV"};
   $("sheets").innerHTML=Object.entries(names).map(([k,n])=>`<button type="button" data-sheet="${k}" aria-pressed="${k===sh}">${n}</button>`).join("");
-  $("sheetHint").textContent=sh==="inputs"?"Yellow cells are editable; percentages are entered as %. Every sheet and the overview recalculate live.":"Values recalculate from Inputs. The formula column shows how each line is built.";
-  const T=$("sheetT");T.className="sheet";
-  if(sh==="inputs"&&sheetBuilt==="inputs")return;
+  $("sheetHint").textContent=sh==="inputs"?"Yellow cells are editable; percentages are entered as %. Every sheet and the overview recalculate live.":"Each group shows its total in the header. Tap − / + to hide or show a group, + on a line to open its formula down to the source, and hover any line or chart bar for a summary.";
+  const T=$("sheetT");T.className="sheet";T.parentElement.hidden=sh!=="inputs";$("sheetG").hidden=sh==="inputs";
+  if(sh==="inputs"&&sheetBuilt==="inputs"){SPEC.forEach(s=>{const b=$("b_"+s[0]);if(b)b.innerHTML=basisHtml(s[0])});return}
   sheetBuilt=sh;
-  if(sh==="inputs"){T.innerHTML=`<thead><tr><th>Metric / assumption</th><th class="num">Value</th><th>Unit</th><th>Basis / interpretation</th></tr></thead><tbody>${SPEC.map(s=>s.length===1?`<tr class="sec"><td colspan="4">${s[0]}</td></tr>`:`<tr><td class="lbl"><label for="in_${s[0]}">${s[1]}</label></td><td class="num"><input id="in_${s[0]}" data-k="${s[0]}" type="number" step="any" min="0"></td><td class="unit">${s[2]}</td><td class="basis">${s[5]}${s[0]==="users"?` <a href="${SEC}" target="_blank" rel="noopener">SEC 10-Q</a>`:""}</td></tr>`).join("")}</tbody>`;syncInputs();return}
+  if(sh==="inputs"){T.innerHTML=`<thead><tr><th>Metric / assumption</th><th class="num">Value</th><th>Unit</th><th>Basis / interpretation</th></tr></thead><tbody>${SPEC.map(s=>s.length===1?`<tr class="sec"><td colspan="4">${s[0]}</td></tr>`:`<tr><td class="lbl"><label for="in_${s[0]}">${s[1]}</label></td><td class="num"><input id="in_${s[0]}" data-k="${s[0]}" type="number" step="any" min="0"></td><td class="unit">${s[2]}</td><td class="basis" id="b_${s[0]}">${basisHtml(s[0])}</td></tr>`).join("")}</tbody>`;syncInputs();return}
   if(!R){T.innerHTML="";return}
-  const rows=rowsFor(R,S.I)[sh]();
-  T.innerHTML=`<thead><tr><th>Metric</th><th class="num">Value</th><th>Formula</th></tr></thead><tbody>${rows.map(x=>x.length===1?`<tr class="sec"><td colspan="3">${x[0]}</td></tr>`:`<tr><td class="lbl">${x[0]}</td><td class="num">${F(x[1],x[2])}</td><td class="fx">${esc(x[3])}</td></tr>`).join("")}</tbody>`;
+  renderGroups(sh);
 }
 function render(){
   try{localStorage.setItem("q4planner",JSON.stringify(S))}catch(e){}
@@ -692,12 +1208,13 @@ function render(){
   R=ERR.length?null:runPlan(S.I,sf.all.map(x=>x/100));if(R&&S.mode==="auto")R.aff=affordable(S.I);
   renderMix();
   $("errs").innerHTML=ERR.map(esc).join("<br>");
-  if(R){renderSteps();renderOverview();renderGrowth();renderScenIn();renderScenarios()}else["o_target","o_spill","o_trial"].forEach(id=>$(id).textContent="–");
+  if(R){renderSteps();renderOverview();renderScenarios()}else["o_target","o_spill","o_trial"].forEach(id=>$(id).textContent="–");
   const tab=location.hash==="#model"?"model":"overview";
   $("t_overview").setAttribute("aria-selected",tab==="overview");$("t_model").setAttribute("aria-selected",tab==="model");
   $("p_overview").hidden=tab!=="overview"||!R;$("p_model").hidden=tab!=="model";if(tab!=="model")sheetBuilt=null;
   if(tab==="model")renderModel();
   syncInputs();
+  if(MD&&R)modal();else if(!R)closeMd()
 }
 
 /* ---------- events ---------- */
@@ -705,23 +1222,46 @@ document.addEventListener("input",e=>{const t=e.target;
   if(t.dataset.k){const v=parseFloat(t.value);if(!isFinite(v))return;S.I[t.dataset.k]=SKIND[t.dataset.k]==="p"?v/100:v;render()}
   else if(t.dataset.sc){const v=parseFloat(t.value);if(isFinite(v)&&v>0){S.scen[+t.dataset.sc]=v;render()}}
   else if(t.dataset.sh){const v=parseFloat(t.value);S.shares[+t.dataset.sh]=isFinite(v)&&v>=0?v:0;render()}});
-document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-tg]");if(g){toggle(g);return}
+  if(e.target.closest("[data-mix]")&&R){openMix();return}
+  const sg=e.target.closest("[data-sg]");if(sg){const op=sg.getAttribute("aria-expanded")!=="true";sg.setAttribute("aria-expanded",op);sg.nextElementSibling.hidden=!op;sg.querySelector("i").textContent=op?"−":"+";return}
+  const h=e.target.closest("[data-x],[data-act],[data-year]");
+  if(h&&R){if(h.dataset.x)openX(h.dataset.x);else if(h.dataset.act)openAct(+h.dataset.act);else openYear(+h.dataset.year);return}
+  const b=e.target.closest("button");if(!b)return;
+  if(b.id==="riskBox"&&R){openRisk();return}
+  if(b.id==="mdClose"){closeMd();return}
   if(b.dataset.sheet){S.sheet=b.dataset.sheet;render()}
   else if(b.id==="m_auto"||b.id==="m_manual"){S.mode=b.id==="m_auto"?"auto":"manual";render()}
   else if(b.id==="t_overview"||b.id==="t_model"){location.hash=b.id==="t_model"?"model":"overview"}
   else if(b.id==="resetBtn"){S.I={...DEFAULTS};sheetBuilt=null;render()}});
 addEventListener("hashchange",render);
-$("facts").innerHTML=FACTS.map(f=>`<tr><td>${f[0]}</td><td class="num">${f[1]}</td><td>${f[2]}</td></tr>`).join("");
+addEventListener("keydown",e=>{if(e.key==="Escape"){tipHide();if(MD)closeMd()}else if((e.key==="Enter"||e.key===" ")&&e.target.matches?.(".sl")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
+const FURL=["https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","https://www.sec.gov/Archives/edgar/data/1828962/000182896226000010/crct-20251231.htm","https://investor.cricut.com/financial-information/quarterly-results/","https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/",SEC,"https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/",SEC,"https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/","https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/","https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/","https://investor.cricut.com/news-releases/news-release-details/cricut-inc-reports-third-quarter-2026-financial-results/","https://www.locationscloud.com/intelligence-reports/michaels-usa/","https://www.michaels.com/class/cricut-crafting-vinyl-project-for-beginners-720612284046186"];
+$("facts").innerHTML=FACTS.map((f,i)=>`<tr><td>${f[0]}</td><td class="num">${f[1]}</td><td>${f[2]}${FURL[i]?` <a href="${FURL[i]}" target="_blank" rel="noopener">Source ↗</a>`:""}</td></tr>`).join("");
 
 /* snowflakes: paper-cut, six arms stamped with <use> */
 {const s=$("flakes");let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
  let h=`<defs><g id="arm"><path d="M0 0V-40M0-14l-8-8M0-14l8-8M0-27l-6-6M0-27l6-6" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></g><g id="flake">${[0,60,120,180,240,300].map(a=>`<use href="#arm" transform="rotate(${a})"/>`).join("")}</g></defs>`;
- for(let i=0;i<16;i++)h+=`<use href="#flake" opacity="${(.12+rnd()*.22).toFixed(2)}" transform="translate(${(rnd()*100).toFixed(1)}%,${(rnd()*100).toFixed(1)}%) scale(${(.3+rnd()*.7).toFixed(2)})"/>`;
+ for(let i=0;i<22;i++){const d=(14+rnd()*16).toFixed(1);h+=`<g class="fall" style="animation-duration:${d}s;animation-delay:-${(rnd()*d).toFixed(1)}s"><use href="#flake" opacity="${(.12+rnd()*.25).toFixed(2)}" transform="translate(${(rnd()*100).toFixed(1)}%,${(rnd()*100).toFixed(1)}%) scale(${(.25+rnd()*.6).toFixed(2)})"/></g>`}
  s.innerHTML=h.replace(/translate\(([\d.]+)%,([\d.]+)%\)/g,(m,x,y)=>`translate(${x*12},${y*2.6})`);s.setAttribute("viewBox","0 0 1200 260");s.setAttribute("preserveAspectRatio","xMidYMid slice")}
 
 render();
 
-
+/* Christmas music: three public-domain carols played by a small Web Audio synth, so there are no audio files to load */
+{const SONGS=[["Jingle Bells",190,"E5 1,E5 1,E5 2,E5 1,E5 1,E5 2,E5 1,G5 1,C5 1.5,D5 .5,E5 4,F5 1,F5 1,F5 1.5,F5 .5,F5 1,E5 1,E5 1,E5 .5,E5 .5,E5 1,D5 1,D5 1,E5 1,D5 2,G5 2,E5 1,E5 1,E5 2,E5 1,E5 1,E5 2,E5 1,G5 1,C5 1.5,D5 .5,E5 4,F5 1,F5 1,F5 1.5,F5 .5,F5 1,E5 1,E5 1,E5 .5,E5 .5,G5 1,G5 1,F5 1,D5 1,C5 4,R 2"],
+  ["We Wish You a Merry Christmas",160,"D5 1,G5 1,G5 .5,A5 .5,G5 .5,F#5 .5,E5 1,E5 1,E5 1,A5 1,A5 .5,B5 .5,A5 .5,G5 .5,F#5 1,D5 1,D5 1,B5 1,B5 .5,C6 .5,B5 .5,A5 .5,G5 1,E5 1,D5 .5,D5 .5,E5 1,A5 1,F#5 1,G5 2,R 2"],
+  ["Deck the Halls",150,"G5 1.5,F5 .5,E5 1,D5 1,C5 1,D5 1,E5 1,C5 1,D5 .5,E5 .5,F5 .5,D5 .5,E5 1.5,D5 .5,C5 1,B4 1,C5 2,G5 1.5,F5 .5,E5 1,D5 1,C5 1,D5 1,E5 1,C5 1,D5 .5,E5 .5,F5 .5,D5 .5,E5 1.5,D5 .5,C5 1,B4 1,C5 2,D5 1.5,E5 .5,F5 1,D5 1,E5 1.5,F5 .5,G5 1,D5 1,E5 .5,F#5 .5,G5 1,A5 .5,B5 .5,C6 1,B5 1,A5 1,G5 2,G5 1.5,F5 .5,E5 1,D5 1,C5 1,D5 1,E5 1,C5 1,A5 .5,A5 .5,A5 .5,A5 .5,G5 1.5,F5 .5,E5 1,D5 1,C5 2,R 2"]];
+ const SEMI={C:0,D:2,E:4,F:5,G:7,A:9,B:11},hz=n=>{const m=n.match(/^([A-G])(#?)(\d)$/);return 440*2**((SEMI[m[1]]+(m[2]?1:0)+12*(+m[3]+1)-69)/12)};
+ let ctx,bus,timer,cur=0,on=false;
+ const bell=(out,t,f,d)=>{for(const[mul,vol,type]of[[1,.9,"triangle"],[2,.25,"sine"],[.5,.3,"sine"]]){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=f*mul;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+Math.min(1.4,d*.95+.25));o.connect(g).connect(out);o.start(t);o.stop(t+Math.min(1.5,d+.4))}};
+ function play(){const[,bpm,seq]=SONGS[cur],b=60/bpm;let t=ctx.currentTime+.08;bus=ctx.createGain();bus.gain.value=.16;bus.connect(ctx.destination);
+   for(const tok of seq.split(",")){const[n,d]=tok.split(" ");if(n!=="R")bell(bus,t,hz(n),d*b);t+=d*b}
+   timer=setTimeout(()=>on&&play(),(t-ctx.currentTime)*1000)}
+ function stop(){clearTimeout(timer);if(bus){const g=bus;g.gain.setTargetAtTime(0,ctx.currentTime,.04);setTimeout(()=>g.disconnect(),300);bus=null}}
+ const ui=()=>{$("mPlay").setAttribute("aria-pressed",on);$("mPlay").setAttribute("aria-label",on?"Pause Christmas music":"Play Christmas music");$("mPlay").firstChild.textContent=on?"❚❚":"▶";$("mName").textContent=SONGS[cur][0];document.querySelector(".jukebox").classList.toggle("on",on)};
+ $("mPlay").onclick=()=>{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();on=!on;on?play():stop();ui()};
+ $("mNext").onclick=()=>{stop();cur=(cur+1)%SONGS.length;if(on)play();ui()};ui()}
 }
 </script>
 </body>
